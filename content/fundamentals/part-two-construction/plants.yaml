@@ -1,0 +1,65 @@
+quiz:
+  - type: order
+    question: How do you build a leaf?
+    items: [One line for the movement, A simple shape around it, Waves and teeth on the edge, Veins that follow the surface]
+    why: Movement, shape, edge, surface. Each step holds on to the one before.
+  - type: truefalse
+    question: The more leaves you draw, the more convincing the plant.
+    answer: false
+    why: A few well-built leaves in front are enough. The rest can stay simple or be left out.
+  - type: choice
+    question: What do the veins of a leaf do where it bends?
+    options: [They stay straight, They bend along like contour lines, They disappear]
+    answer: 1
+    why: They lie on the surface. That makes them a free tool for showing the form.
+  - type: choice
+    question: A leaf looks stiff. Which step do you go back to?
+    options: [The veins, The edge, The flow line]
+    answer: 2
+    why: Stiffness begins in the first line. Draw it faster, and from the shoulder.
+homework:
+  title: Three plants
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: One page of leaves
+      steps:
+        - Twenty flow lines with simple shapes. At least five leaves fold over, at least three point toward you.
+        - Details on five of them.
+    - kind: drill
+      title: Two real plants
+      steps:
+        - From life if possible, otherwise from a good photo.
+        - Pot and stems as cylinders. Leave the construction visible.
+    - kind: creative
+      title: A plant that does not exist
+      steps:
+        - It eats something. Decide what, and let its shape show it.
+  rubric:
+    - { id: flow, check: The leaves move. They are not stiff flags., fix: "Do ten more flow lines, twice as fast. Then put a shape around the best three." }
+    - { id: hold, check: The waves on the edge hold on to the simple shape., fix: "Each wave starts on the simple line and comes back to it. Do not replace the line, add to it." }
+    - { id: stem, check: Stems have volume., fix: "Put small ellipses along the center line and connect them. Two parallel lines alone look like tape." }
+    - { id: select, check: I left things out on purpose., fix: "Cover half of the leaves with your hand. Better? Then draw it like that next time." }
+  reflect: ["Which leaf came alive, and what was different about it?", "What did you leave out?"]
+tutor:
+  welcome: "Plants hold still and never complain about the likeness. Enjoy it while it lasts."
+  tips:
+    - "The flow line may end with a small flick. Let it fly."
+    - "Draw the leaves in front first, then those behind them."
+    - "Turn the pot, not the drawing, if you get bored."
+  mistakes:
+    - { sign: "The leaves look flat.", fix: "Let some fold over and let one or two point at you. Then the veins follow the bend.", keywords: [flat, leaf, stiff, boring] }
+    - { sign: "The edge has a life of its own.", fix: "You drew it as one long zigzag. Work in single waves that return to the simple shape each time.", keywords: [zigzag, edge, serrated, teeth, wavy] }
+    - { sign: "You got lost in the leaves.", fix: "Pick the three in front. Finish those, then stop.", keywords: [lost, too many, overwhelmed, count] }
+  hints:
+    - about: drawing a leaf that folds over
+      keywords: [fold, twist, turn over, underside]
+      ladder:
+        - "Take a strip of paper and bend it. What do its two edges do at the fold?"
+        - "They cross, or one disappears behind the other. From there you see the underside."
+        - "Draw an S-shaped flow line. From the base, draw both edges up to the bend and let them meet there. Behind the fold, open them again on the other side. That second part is the underside. Give it one light layer of hatching, and it is clear at once."
+      review: demo
+  qa:
+    - { q: How do I draw a whole tree?, keywords: [tree, forest, bush], a: "Trunk and large branches are cylinders that fork. The crown is a group of balls and not a thousand leaves. Shadow side, light side, and a few leaves at the edge." }
+    - { q: Photo or real plant?, keywords: [photo, life, real, reference], a: "Real, if you can. You can walk around it and see how it is built. With photos you see only one side." }
+  praise: ["It is growing. That is the best thing I can say about a drawn plant.", "You left things out, and it got better. Remember that feeling."]

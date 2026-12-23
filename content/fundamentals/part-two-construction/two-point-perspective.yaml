@@ -1,0 +1,74 @@
+quiz:
+  - type: choice
+    question: Which lines stay parallel to each other on the paper in two-point perspective?
+    options: [All of them, Only the upright ones, The ones on the left side, None]
+    answer: 1
+    why: Uprights stay vertical. All the others run to one of the two points.
+  - type: choice
+    question: Your box looks like the prow of a ship. What is the cause?
+    diagram: vp-distance
+    options: [The horizon is too high, The points are too close together, The points are too far apart, The box is too large]
+    answer: 1
+    why: Points close together mean that you stand extremely close. Move them apart, off the page if necessary.
+  - type: truefalse
+    question: Two houses that face different directions still share one horizon.
+    answer: true
+    why: Each needs its own vanishing points, but all of them lie on the same horizon. Your eyes have one height.
+  - type: match
+    question: Where does it run?
+    pairs:
+      - { left: The top edge of a window in the left wall, right: To the left point }
+      - { left: The door frame, right: Vertical }
+      - { left: The gutter along the right wall, right: To the right point }
+    why: Ask which wall it belongs to. The answer is the point.
+homework:
+  title: From the corner
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: Ten boxes, two points
+      steps:
+        - Points at the outer edges of the paper or beyond.
+        - Three above the horizon, four below, three across it. A ruler is allowed for the first five.
+        - Divide one side of three boxes in half, using the diagonals.
+    - kind: creative
+      title: A small house with character
+      steps:
+        - Box, roof, door and at least three windows.
+        - One thing that should not be there. A chimney on the side, an octopus on the balcony.
+  rubric:
+    - { id: vertical, check: All uprights are vertical., fix: "Use the edge of the page as a check. The far edges of the walls like to lean." }
+    - { id: points, check: Every other line goes to one of the two points., fix: "Color the lines of the left side blue and those of the right side red. The odd one out will show itself." }
+    - { id: natural, check: The box does not look like a wedge., fix: "Move the points further apart. Tape another sheet to the side of the page if you need to." }
+    - { id: roof, check: The ridge of the roof sits above the middle of the wall., fix: "Draw the diagonals of the short wall and a vertical through the crossing. The peak lies on it." }
+    - { id: windows, check: Windows and doors follow the lines of their wall., fix: "Draw two light lines to the vanishing point first, for the upper and lower edge of all windows. Then put the windows between them." }
+  reflect: ["Where did you put your points, and would you do it again?", "What was easier than expected?"]
+tutor:
+  welcome: "One point was looking straight ahead. Now we walk around the corner."
+  tips:
+    - "The points are too close. I have not seen your drawing, but they are."
+    - "Color code: left lines blue, right lines red. It ends all confusion."
+    - "Look for horizontal lines. There should be only one, the horizon."
+  mistakes:
+    - { sign: "The box looks like a wedge.", fix: "Spread the points. At least one of them belongs outside the page.", keywords: [wedge, ship, distorted, stretched, sharp] }
+    - { sign: "The windows look stuck on.", fix: "They ignore the vanishing point of their wall. Draw guide lines for the top and bottom first.", keywords: [windows, stuck, door, crooked] }
+    - { sign: "The roof leans.", fix: "The peak is not above the real middle. Use diagonals and not a ruler.", keywords: [roof, peak, leans, gable, ridge] }
+  hints:
+    - about: which point a line goes to
+      keywords: [which point, left, right, line, where]
+      ladder:
+        - "Which wall does this line belong to?"
+        - "Imagine walking along that wall, away from the nearest corner. Do you walk to the left or to the right?"
+        - "The top of a window in the right wall: walking along that wall, you go right, so it aims at the right point. The window sill sticks out of the wall toward you: this short edge runs parallel to the other wall, so it goes to the left point."
+      review: demo
+    - about: drawing the roof
+      keywords: [roof, middle, peak, ridge, gable]
+      ladder:
+        - "Where is the middle of the wall below the peak? Not on the paper, but in space."
+        - "Two diagonals across that wall. They cross in the middle."
+        - "Draw both diagonals. Through the crossing, a vertical that goes up beyond the wall. Pick a height on it. Connect that point with both upper corners of the wall. From the peak, the ridge runs to the same vanishing point as the long wall."
+      review: demo
+  qa:
+    - { q: How do I draw if the points are off the page?, keywords: [off page, outside, far, no space], a: "Tape the page to the table and mark the points on tape beside it. On a screen, make the canvas larger and crop it later. With experience you will just estimate the lines, using your two outermost ones as a guide." }
+    - { q: When do I use one point and when two?, keywords: [when, one or two, difference, choose], a: "Look at the object. If one side faces you directly, one point. If you see it from the corner, two." }
+  praise: ["That house stands. The octopus is optional but welcome.", "Two points, one horizon, no wedge. You have got it."]

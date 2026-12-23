@@ -1,0 +1,83 @@
+---
+title: "Challenge: 60 cylinders"
+slug: cylinder-challenge
+description: Thirty cylinders around an axis, then thirty inside a box. The second half is where wheels, limbs and cups come from.
+track: fundamentals
+part: part-one-basics
+kind: challenge
+medium: both
+level: intermediate
+duration: 20
+order: 18
+prerequisites: [cylinders, boxes]
+skills: [form, ellipse]
+tags: [challenge, cylinders, boxes, minor axis]
+quiz: cylinder-challenge.yaml#quiz
+homework: cylinder-challenge.yaml#homework
+aiTutor: cylinder-challenge.yaml#tutor
+---
+
+<Concept>
+
+Cylinders look harmless until you need one to point in an exact direction: the wheel on *this* car, the arm on *this* shoulder. For that you have to place a round thing inside a box.
+
+The first half trains the ends: the same axis, the right degree, the right size. The second half trains the placement.
+
+<Fig name="cylinder-axis">First half: the axis, and two ellipses that sit straight on it. On the right, one of them does not.</Fig>
+
+A cylinder in a box touches the box at eight points. Each end is an ellipse inside a square seen at an angle, and it touches the middle of all four sides of that square.
+
+<Why q="Why does putting a cylinder into a box test the box as well?">
+
+A circle only fits into a square. If your box doesn’t have a square end, the ellipse inside it will be squashed or tilted, and its narrow side won’t line up with the axis. So the ellipse tells you what’s wrong with the box. The two check each other.
+
+</Why>
+
+</Concept>
+
+<Demonstration>
+
+**Half one: around an axis (30)**
+
+1. Draw a long, light axis.
+2. Draw both ellipses, the far one a little smaller and rounder.
+3. Connect the widest points.
+4. Mark the *real* minor axis of each ellipse in a second color. How far is it from your axis?
+
+**Half two: inside a box (30)**
+
+1. Draw a box in which two opposite ends look square. Estimate it, that’s part of the exercise.
+2. Draw the diagonals on both ends. They cross in the center of each end.
+3. Fit an ellipse into each end, so that it touches the middle of all four sides.
+4. Connect both ellipses.
+5. Check: the line between both centers has to cut the ellipses across their narrow side. If it doesn’t, the end wasn’t square.
+
+<Fig name="wheel">This is what you will use it for. A wheel is a short cylinder that has to point in one exact direction.</Fig>
+
+</Demonstration>
+
+<Think>
+
+<Predict q="The ellipse in the end of your box is tilted against the axis, although it touches all four sides. What is wrong?" options={["The ellipse", "The box: its end is a rectangle and not a square", "The axis"]} answer={1}>
+
+The ellipse did its best in the wrong room. If the end is too wide or too tall, there’s no circle that fits. Change the box and the ellipse will straighten itself out.
+
+</Predict>
+
+<Reflect q="Look at the last cylinder you drew. If it were a wheel, would it run true?">
+
+Imagine it turning. If the ends wobble like a bent bicycle wheel, one ellipse has the wrong tilt. This picture in your head is quicker than any measuring, and you can use it for every round thing you draw.
+
+</Reflect>
+
+</Think>
+
+<Practice>
+
+Warm up with the lab: set an angle, look at it closely, turn away, and draw it on paper from memory. Then compare.
+
+<CylinderLab />
+
+Do ten a day in groups of five, and check each group before the next one starts.
+
+</Practice>

@@ -1,0 +1,58 @@
+quiz:
+  - type: choice
+    question: Where do manga eyes usually sit?
+    options: [Above the middle of the head, A bit below the middle, Right under the hairline]
+    answer: 1
+    why: That leaves a large skull and a small face. It makes characters look young.
+  - type: truefalse
+    question: Hair starts a little outside the line of the ball.
+    answer: true
+    why: Hair has volume. Drawn right on the skull, it looks painted on.
+  - type: match
+    question: Which decision has which effect?
+    pairs:
+      - { left: Large eyes and a small chin, right: Young and cute }
+      - { left: Narrow eyes and a long jaw, right: Adult and cool }
+      - { left: Slanted eyebrows and a crooked mouth, right: Mischievous }
+    why: In manga, a character is the sum of a few clear decisions.
+homework:
+  title: A cast of four
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: One head from five directions
+      steps:
+        - Front, side, three quarters, from above and from below. Construction visible.
+    - kind: creative
+      title: Four characters
+      steps:
+        - "A child, a rival, a teacher and someone who hides something."
+        - Each must be recognizable by the outline of the hair alone.
+  rubric:
+    - { id: construct, check: There is a ball with contour lines under each head., fix: "Lay a new sheet or layer over it and look for the ball. If it does not fit, start with it next time." }
+    - { id: far, check: The far eye is narrower in three-quarter views., fix: "Shorten it by a third, and keep its height." }
+    - { id: differ, check: The four differ in more than hair., fix: "Change the jaw, the size of the eyes and their height. Then cover the hair and compare again." }
+    - { id: outline, check: You recognize each one by the black outline., fix: "Fill the head with black. If two of them look alike, give one a strange, large hair shape." }
+  reflect: ["Which feature changed the character most?", "Who of the four would you like to draw a story about?"]
+tutor:
+  welcome: "Yes, you may draw big eyes now. On a real skull, please."
+  tips:
+    - "Draw the eyelid first, thick. The rest of the eye hangs from it."
+    - "Mirror every head. With manga, the crooked eye is always the last thing you notice."
+    - "Hair comes from one point on the crown. Everything flows from there."
+  mistakes:
+    - { sign: "The eyes sit at different heights.", fix: "Draw the eye line as a contour line around the ball. Both eyes stand on it.", keywords: [eyes, crooked, uneven, height, level] }
+    - { sign: "The hair looks like a helmet.", fix: "Three to five large clumps with tips, and a few that break the outline.", keywords: [hair, helmet, wig, flat] }
+    - { sign: "All of your characters look the same.", fix: "You only change the hair. Change jaw, eyes and proportions as well.", keywords: [same, face, similar, characters] }
+  hints:
+    - about: drawing matching eyes
+      keywords: [eye, eyes, match, both, second eye]
+      ladder:
+        - "Which points can you compare? The inner corner, the highest point, the outer corner."
+        - "Draw both upper lids before you finish one eye."
+        - "Eye line. Four small marks: inner and outer corner, left and right. Between them there is room for one more eye. Then both arches of the lids, one after the other. Compare the highest points with a light horizontal line. Now both irises. Then the details, always changing between left and right."
+      review: demo
+  qa:
+    - { q: Should I learn realism first?, keywords: [realism, realistic, first, anatomy], a: "Learn the forms first. Boxes, balls, contour lines. That is enough to begin with manga. A bit of real anatomy later makes your style stronger." }
+    - { q: How do I find my own style?, keywords: [style, own, unique, find], a: "Draw a lot and copy from many people, not only one. Style is what is left of your habits when you stop thinking about it." }
+  praise: ["That head has a skull, and still huge eyes. Perfect.", "Four people I would recognize anywhere. Now give them a story."]

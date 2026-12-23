@@ -1,0 +1,77 @@
+quiz:
+  - type: choice
+    question: Where is the horizon?
+    options: [In the middle of the page, At the height of the viewer’s eyes, Where the ground is, As low as possible]
+    answer: 1
+    why: It moves with your eyes. That is why it tells us who is looking, and from what height.
+  - type: truefalse
+    question: In one-point perspective, upright lines stay vertical.
+    answer: true
+    why: Only the lines that lead into the distance go to the vanishing point.
+  - type: choice
+    question: You see the underside of a box. Where is the box?
+    options: [Below the horizon, Above the horizon, On the horizon]
+    answer: 1
+    why: It is above your eyes, so you look up at it.
+  - type: match
+    question: Which way does the line run?
+    pairs:
+      - { left: The edge of a ceiling leading away from you, right: To the vanishing point }
+      - { left: The side of a door frame, right: Vertical }
+      - { left: The lower edge of the back wall, right: Horizontal }
+    why: Three kinds of lines, three answers. Ask this for each new line.
+  - type: truefalse
+    question: Two adults of the same height stand on flat ground, one near and one far away. If your eyes are as high as theirs, both have their eyes on the horizon.
+    answer: true
+    why: Only their feet move up on the page with distance. This makes it easy to place a crowd.
+homework:
+  title: A place you could walk into
+  minutes: 50
+  tasks:
+    - kind: drill
+      title: Three rooms with different horizons
+      steps:
+        - The same simple room three times. Seen by a child, by an adult, and by someone on a ladder.
+        - One vanishing point each. A ruler is allowed.
+        - A table, a door and a lamp in each room.
+    - kind: creative
+      title: A corridor, a street or a tunnel
+      steps:
+        - One vanishing point. Repeating things that get smaller with distance, such as lamps, doors or trees.
+        - Put one person in it, eyes on the horizon.
+  rubric:
+    - { id: point, check: Every line that leads away hits the same point., fix: "Check with a ruler. Redraw the lines that miss. It is usually the furniture, not the walls." }
+    - { id: straight, check: Verticals are vertical and horizontals horizontal., fix: "Compare them with the edge of the paper. Leaning uprights make a room feel like a ship in a storm." }
+    - { id: horizon, check: The three rooms clearly differ in eye level., fix: "Look at the table. The child sees under it, the adult sees a bit of the top, the person on the ladder sees a lot of it." }
+    - { id: person, check: The person fits the size of the place., fix: "Put the eyes on the horizon, then draw the body down to the floor. Compare with the nearest door, which is a bit taller than a person." }
+  reflect: ["What changed in the feeling of the room when the horizon moved?", "Which line did you get wrong most often?"]
+tutor:
+  welcome: "Perspective scares people. It is one line and one dot. Come on."
+  tips:
+    - "Horizon first. Always. It is the one line that everything else obeys."
+    - "Not sure where a line goes? Ask: across, up, or away? Only 'away' goes to the point."
+    - "Draw the point as a fat dot, so that you do not lose it."
+  mistakes:
+    - { sign: "Your room looks like a stage set that is falling over.", fix: "Some uprights lean. Check them against the edge of the page.", keywords: [lean, falling, crooked, vertical, tilted] }
+    - { sign: "The furniture floats or does not match the floor.", fix: "It has a different vanishing point. In one-point perspective, everything that leads away shares one.", keywords: [float, furniture, table, match, different point] }
+    - { sign: "Things at the edge look stretched.", fix: "They are too far from the vanishing point. Keep important things closer to the middle, or draw them smaller.", keywords: [stretched, distorted, edge, side, wide] }
+  hints:
+    - about: where a line has to go
+      keywords: [line, where, direction, vanishing point, goes]
+      ladder:
+        - "In the real room, does this edge go across, up, or away from you?"
+        - "Across stays horizontal and up stays vertical. If it goes away from you, there is only one place it can aim at."
+        - "Example: the upper edge of a bookshelf on the left wall. It runs along the wall, away from you. So put the ruler on the vanishing point and on the front top corner of the shelf. Draw only the part between the front and the back of the shelf."
+      review: demo
+    - about: how deep something should be
+      keywords: [deep, depth, how far, length, back edge]
+      ladder:
+        - "If the tabletop looks too long, what could you compare it with?"
+        - "Depth looks shorter than you think. Start with about half of what you would like to draw."
+        - "Draw the front of the table. Run both lines to the vanishing point. Put the back edge at half the depth you had in mind, and look from a distance. For a square top, the diagonals help: draw it, compare it with a real table, and move the back edge until it feels square."
+      review: concept
+  qa:
+    - { q: Where do I put the horizon?, keywords: [where horizon, high, low, place horizon], a: "Ask who is looking. A standing adult sees over a table and under a lamp. A mouse has it near the floor. A bird has it high above the houses. If you have no idea, put it a bit above or below the middle." }
+    - { q: Can the vanishing point be outside the page?, keywords: [outside, off the page, off page], a: "Yes, and with two points it usually is. In one-point perspective it is nearly always inside the picture, because you are looking straight at it." }
+    - { q: Do I always have to construct like this?, keywords: [always, every drawing, ruler, construct], a: "No. After some practice you place a horizon, feel the point, and draw freehand. But you have to have done it properly a few times, or the feeling will be wrong." }
+  praise: ["You built a room out of a line and a dot. I would walk in.", "Everything hits the point. Space on paper. Good."]

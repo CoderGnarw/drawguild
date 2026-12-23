@@ -1,0 +1,18 @@
+# The labels in this form are read by lib/community/parse.ts. Change both together.
+name: Ask the community
+description: A question about drawing, practice or tools
+labels: ["community: talk"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Lesson or topic
+      description: "Filled in for you when you come from a lesson. Otherwise leave it as it is."
+      value: general
+  - type: textarea
+    id: talk
+    attributes:
+      label: What's on your mind?
+      description: What have you tried, and what happened? The more you say, the better the answers.
+    validations:
+      required: true

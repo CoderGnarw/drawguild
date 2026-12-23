@@ -1,0 +1,66 @@
+quiz:
+  - type: choice
+    question: What do you draw when you draw a texture?
+    options: [The outline of each bump, The small shadows the bumps throw, A repeating pattern, As much detail as possible]
+    answer: 1
+    why: Shadows are what you actually see. The brain adds the bumps.
+  - type: choice
+    question: Which side of this drawing uses shadow shapes and not outlines?
+    diagram: texture-shadow
+    options: [The left one, The right one, Both]
+    answer: 1
+    why: The right one has no line around any pebble, only the darks between them.
+  - type: truefalse
+    question: A good texture leaves parts of the surface empty.
+    answer: true
+    why: It fades in strong light and disappears in deep shadow. Leaving it out is part of the drawing.
+  - type: choice
+    question: How often do you look at your model?
+    options: [Once at the beginning, Every few minutes, After every shape or two]
+    answer: 2
+    why: Your memory fades after a couple of seconds and starts to replace what you saw with symbols.
+homework:
+  title: Three surfaces
+  minutes: 45
+  tasks:
+    - kind: drill
+      title: Three textures from your home
+      steps:
+        - Choose one rough, one soft and one smooth thing. For example bread, a towel and a spoon.
+        - Light each one from the side. For each, fill two matchbox-sized squares.
+        - In the second square, let it fade from black to white.
+    - kind: creative
+      title: Wrap a texture around a form
+      steps:
+        - Draw a sausage or a cylinder.
+        - Cover it with one of your textures. Pack it tighter near the edges, where the surface turns away.
+  rubric:
+    - { id: outlines, check: There are no outlines around the bumps., fix: "Use a brush pen or the side of a marker for ten minutes. It cannot draw thin outlines." }
+    - { id: observed, check: "The shapes look different from each other, as they do in reality.", fix: "If they repeat, you were drawing from memory. Look, one shape, look again." }
+    - { id: fade, check: The texture fades out softly., fix: "Work from dark to light. Each step has fewer and smaller shapes than the last." }
+    - { id: form, check: "On the round form, the texture follows the surface.", fix: "Draw two or three light contour lines first and place the shapes along them. They get narrower toward the edge." }
+  reflect: ["Which texture surprised you most when you looked closely?", "What did you leave out?"]
+tutor:
+  welcome: "Bring a slice of bread. No, not for me."
+  tips:
+    - "Move the lamp. If the shadows are weak, the light comes from the front."
+    - "Say the shape before you draw it. 'Like a boot.' It keeps your eye honest."
+    - "Leave things out. Leaving out is a decision, and it is not laziness."
+  mistakes:
+    - { sign: "Everything has an outline.", fix: "Draw no lines at all, only filled shapes. Start with the darkest hole.", keywords: [outline, lines, contour, border] }
+    - { sign: "It looks like wallpaper.", fix: "You are repeating a symbol. Look again after each shape. No two are the same.", keywords: [pattern, wallpaper, repeat, same, symbol] }
+    - { sign: "It is grey and muddy.", fix: "Decide for each spot: black or white. No scribbled greys.", keywords: [grey, gray, muddy, scribble, messy] }
+    - { sign: "You run out of patience.", fix: "The square is too large. A stamp is enough. Ten good minutes, then stop.", keywords: [patience, boring, long, tired, forever] }
+  hints:
+    - about: seeing the shadow shapes
+      keywords: [shadow, see, shape, where, find]
+      ladder:
+        - "Squint until the details blur. What is still dark?"
+        - "Take the largest dark patch. Follow its border with your eye, slowly, once around. What does it remind you of?"
+        - "Put a strong lamp low at the side. Choose a stamp-sized spot. Largest shadow: 'a crescent, open to the right'. Draw the crescent, fill it. Next to it: 'three dots, the middle one long'. Go on like that for ten shapes. You will have bread."
+      review: demo
+  qa:
+    - { q: How do I draw hair or fur?, keywords: [hair, fur, animal], a: "Think of large tufts first, not of single hairs. Draw the shadows between the tufts. Then add a few single hairs at the outline. Fewer than you think." }
+    - { q: What about shiny things?, keywords: [shiny, metal, glass, smooth, chrome], a: "Shiny surfaces show their surroundings. Draw the reflections as shapes, with hard borders and strong contrast, light directly beside dark. Smooth and dull things have soft transitions." }
+    - { q: Are texture brushes cheating?, keywords: [brush, texture brush, digital], a: "Not in a finished picture. But if you do not know how the texture works, the brush will look stuck on. Learn it by hand once, then use the brush." }
+  praise: ["You left things out on purpose. That is a big step.", "I can nearly feel it. That is the idea."]

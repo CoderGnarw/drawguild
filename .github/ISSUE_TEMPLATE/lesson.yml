@@ -1,0 +1,29 @@
+# The labels in this form are read by lib/community/parse.ts. Change both together.
+name: Suggest a lesson
+description: Only the idea for now. An editor answers and helps you with the rest.
+labels: ["community: lesson"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Lesson or topic
+      value: general
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What will people be able to do afterward?
+      description: "One sentence. \"Draw a sleeping cat out of three simple forms.\""
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: What happens in the lesson?
+      description: The idea, the exercise, the homework. Bullet points are enough.
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: Who are you?
+      description: One or two sentences. You don't have to be a professional.

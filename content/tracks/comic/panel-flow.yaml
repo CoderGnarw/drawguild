@@ -1,0 +1,60 @@
+quiz:
+  - type: choice
+    question: What makes clear which panels belong to one row?
+    options: [Numbers in the panels, "A wider gap between rows than between panels", The color of the frames]
+    answer: 1
+    why: Things that stand close together belong together. The eye understands that without a thought.
+  - type: match
+    question: What does the panel do?
+    pairs:
+      - { left: Many small panels, right: Speeds things up }
+      - { left: One very large panel, right: Makes the reader stop }
+      - { left: A close-up of the face, right: Shows a feeling }
+      - { left: A wide view of the place, right: Tells us where we are }
+    why: Size and distance are your clock and your camera.
+  - type: truefalse
+    question: Speech bubbles belong in the first small sketch.
+    answer: true
+    why: They lead the eye. If you add them at the end, they go where there is space left, not where they help.
+homework:
+  title: One page, no words
+  minutes: 90
+  tasks:
+    - kind: drill
+      title: Take a page apart
+      steps:
+        - Choose a comic page you like. Draw only its panels and bubbles, as empty shapes.
+        - Draw the path of your eye with a red line.
+    - kind: creative
+      title: A silent page
+      steps:
+        - Four to seven panels, no text. Somebody wants something and gets something else.
+        - Three thumbnails first. Then the page. Stick figures with good gestures are absolutely fine.
+  rubric:
+    - { id: order, check: Someone else read the panels in the right order., fix: "Ask them to follow with a finger. Where it hesitates, widen the gap between the rows or change the size of the panels." }
+    - { id: distance, check: I used at least three different distances., fix: "Take the most boring panel and go very close or very far." }
+    - { id: big, check: The most important moment has the most space., fix: "Give it the space of a neighbor. That one can become small and fast." }
+    - { id: silent, check: The story is clear without words., fix: "Ask someone to retell it. Add one panel exactly where they got lost." }
+  reflect: ["What did the reader add that you had not drawn?", "Which panel could you leave out?"]
+tutor:
+  welcome: "Stick figures are allowed. Confusing panels are not."
+  tips:
+    - "Thumbnails the size of a playing card. If the page does not work there, it does not work."
+    - "One thing per panel. Two things need two panels."
+    - "End a page with a question. Then the reader turns it."
+  mistakes:
+    - { sign: "Readers get lost.", fix: "There is a fork somewhere. A tall panel beside two stacked ones is the usual culprit.", keywords: [lost, order, confusing, which one, next] }
+    - { sign: "All the panels look the same.", fix: "Move the camera. Far, medium, close, from above.", keywords: [same, boring, camera, distance] }
+    - { sign: "The bubbles cover everything.", fix: "Plan them in the first sketch, and cut the text in half. It nearly always gets better.", keywords: [bubble, text, cover, space, words] }
+  hints:
+    - about: arranging the panels
+      keywords: [arrange, layout, panel, page, order]
+      ladder:
+        - "Which moment is the most important one on this page?"
+        - "Give it the largest panel. How many rows are left for the rest?"
+        - "Six moments, the last one is the strongest. First row: two panels, place and doorbell. Second row: three narrow ones, floor, hand, letter. Third row: one wide panel, the face. Narrow gaps inside the rows, wide ones between them. Nobody will get lost."
+      review: demo
+  qa:
+    - { q: Do I have to be able to draw people?, keywords: [people, stick figures, draw people, figures], a: "Not to begin with. Stick figures with clear gestures tell stories very well. Some famous webcomics never use anything else." }
+    - { q: What size should a page be?, keywords: [size, format, paper, dpi, resolution], a: "On paper, A4 is fine. Digitally, at least 300 dots per inch if you want to print it. For the first pages, whatever you have." }
+  praise: ["I followed it without thinking once. That is the goal.", "Not a word, and I understood everything. Strong page."]

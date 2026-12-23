@@ -1,0 +1,70 @@
+quiz:
+  - type: choice
+    question: Which three masses come first?
+    options: ["Head, body and tail", "Ribcage, pelvis and skull", "Front legs, belly and back legs"]
+    answer: 1
+    why: These are the stiff parts of the skeleton. Everything soft hangs between them.
+  - type: choice
+    question: What is the "backward knee" of a dog?
+    options: [Its knee, Its heel, Its elbow]
+    answer: 1
+    why: Dogs walk on their toes. The real knee sits higher, near the belly.
+  - type: truefalse
+    question: The ribcage takes up about half of the length of the body.
+    answer: true
+    why: It is nearly always larger than beginners draw it.
+  - type: order
+    question: Put the steps in order.
+    items: [Compare proportions, Ribcage and pelvis, Spine and belly, Legs from joint to joint, Ears and fur]
+    why: From the inside to the outside. Fur never saves a wrong skeleton.
+homework:
+  title: Four animals
+  minutes: 90
+  tasks:
+    - kind: drill
+      title: Three four-legged animals from photos
+      steps:
+        - One dog or cat, one with hooves, one of your choice.
+        - Start each one with a 60-second version. Only then the large one.
+        - Construction stays visible.
+    - kind: creative
+      title: A creature from two animals
+      steps:
+        - The skeleton of one, the surface of the other. A frog with the build of a horse, for example.
+        - All of its joints have to work.
+  rubric:
+    - { id: ribs, check: The ribcage is about half of the body length., fix: "Mark the chest and the rump, find the middle. The ribcage reaches from the chest to about there." }
+    - { id: joints, check: Knee and heel bend in the right directions., fix: "Knee forward, heel back. Compare with your own leg when you stand on tiptoe." }
+    - { id: neck, check: The neck grows out of the body., fix: "Start the cylinder inside the ribcage and not at its edge. Then find the seam." }
+    - { id: proportion, check: I compared head and body before I began., fix: "Count heads in the photo, and then in your drawing. Note both numbers at the edge." }
+  reflect: ["Which animal had the most surprising proportions?", "Which joint did you get wrong at first?"]
+tutor:
+  welcome: "Before you ask: that is not its knee. That is its heel."
+  tips:
+    - "One minute each, ten times, teaches more about animals than one hour once."
+    - "Draw the ribcage larger than you think. Then a little larger."
+    - "Animals in a zoo or on the sofa never hold still. Start a new sketch each time they move, and go back when they return."
+  mistakes:
+    - { sign: "The animal looks like a table.", fix: "Belly and back are too straight. Bend the spine and let the belly rise toward the hind legs.", keywords: [table, stiff, straight, box, tube] }
+    - { sign: "The legs look rubbery.", fix: "Fix the joints first. Between two joints a leg is straight, or nearly.", keywords: [rubber, noodle, bendy, legs, soft] }
+    - { sign: "The head sits on the body like a balloon.", fix: "The neck is missing its base. Push it deep into the ribcage.", keywords: [balloon, neck, head, attached, stick] }
+  hints:
+    - about: getting the legs to work
+      keywords: [leg, knee, heel, joint, hind, back leg]
+      ladder:
+        - "Stand on tiptoe and bend your knees a little. Now look at your leg from the side."
+        - "Which way does your knee point, and which way your heel? It is the same in the animal, only with a very long foot."
+        - "Hind leg of a dog: hip at the pelvis. From there forward and down to the knee, close to the belly. From there back and down to the heel, about a third of the leg height above the ground. From there straight down to the toes. Forward, back, down. Say it while you draw it."
+      review: concept
+    - about: proportions of an animal
+      keywords: [proportion, too big, too small, size, length, head]
+      ladder:
+        - "What could you use as a measure? Something that is clearly visible."
+        - "Use the head. How many times does it fit into the body?"
+        - "Measure the head in the photo from the nose to the back of the skull, with your pencil. Move this length along the body: about two and a half for a horse, for example. Do the same in your drawing. If you get two, make the body longer by half a head."
+      review: think
+  qa:
+    - { q: Do I have to learn anatomy?, keywords: [anatomy, bones, muscles, skeleton], a: "Not in full. Three masses, the joints and the large muscles at shoulder and thigh carry you a long way. Learn more when a drawing needs it." }
+    - { q: How do I draw fur?, keywords: [fur, hair, feathers], a: "At the edges and in the shadows, in tufts. The direction follows the form. Leave most of it empty." }
+    - { q: What about birds?, keywords: [bird, wing, feather, beak], a: "One large egg, a small ball, and a wing that is an arm with a very long hand. Draw the arm first, then the feathers in groups." }
+  praise: ["There is a skeleton in there. I can see it, and that is a compliment.", "A dragon is only a lizard with ambitions. You are ready for one."]

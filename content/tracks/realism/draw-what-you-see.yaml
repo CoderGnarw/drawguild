@@ -1,0 +1,60 @@
+quiz:
+  - type: choice
+    question: What do you look at while drawing a blind contour?
+    options: [Only at the paper, Only at the model, Back and forth]
+    answer: 1
+    why: The point is to look for five minutes without a break. The drawing is a by-product.
+  - type: truefalse
+    question: A good blind contour drawing has correct proportions.
+    answer: false
+    why: They are almost always off. It is good when the line has followed what was really there.
+  - type: choice
+    question: Why do you turn the reference upside down?
+    options: [To see it as shapes and not as things, To train your wrist, To make it more difficult]
+    answer: 0
+    why: What you do not recognize, you have to look at.
+homework:
+  title: A week of looking
+  minutes: 70
+  tasks:
+    - kind: drill
+      title: Five blind contours
+      steps:
+        - Hand, shoe, plant, a face, a crumpled piece of paper. Five minutes each.
+        - No looking. Really.
+    - kind: drill
+      title: One drawing upside down
+      steps:
+        - At least half an hour, a portrait if possible.
+    - kind: creative
+      title: Your hand, the right way up
+      steps:
+        - With everything you now see. Take 30 minutes.
+        - Compare it with the hand from your day-one drawing.
+  rubric:
+    - { id: blind, check: I did not look at the paper during the blind contours., fix: "Push the pen through a sheet of paper, so that it covers your hand. Then peeking does not help." }
+    - { id: slow, check: The line is slow and full of small discoveries., fix: "Half the speed. If five minutes feel long, you are doing it right." }
+    - { id: symbols, check: "In the last drawing, I find no symbols.", fix: "Check the fingernails. They are usually the first place where the symbol comes back." }
+  reflect: ["What did you see on your hand that you had never noticed?", "When did your brain try to take over?"]
+tutor:
+  welcome: "It will look terrible. If it looks good, you peeked."
+  tips:
+    - "Imagine that the pen touches the hand and not the paper."
+    - "Do not say 'nose'. Say 'dark triangle, tilted to the left'."
+    - "Keep the funny ones. They have better lines than most careful drawings."
+  mistakes:
+    - { sign: "You draw symbols.", fix: "Turn the reference around, or draw only the gaps. Then there is nothing to name.", keywords: [symbol, almond, cartoon, eye, looks like a child] }
+    - { sign: "You look at the paper too much.", fix: "Three seconds on the model for each second on the paper. Count for a while.", keywords: [paper, look, peek, too much] }
+    - { sign: "Your copy looks dead.", fix: "You copied everything with the same importance. Decide what matters and leave some of the rest open.", keywords: [dead, lifeless, stiff, copy, photo] }
+  hints:
+    - about: seeing shapes and not things
+      keywords: [see, shape, symbol, look, really]
+      ladder:
+        - "What is the name of the thing you are drawing? Forget it."
+        - "What shape is its darkest area? Where does its edge tilt?"
+        - "An eye. Forget 'eye'. There is a dark curved band, thicker on the left. Beneath it a grey disc, cut off at the top. Within it a black dot, and touching it a tiny white rectangle. To the right a small pink triangle. Draw these five shapes at the right distances. Now step back. An eye is looking at you."
+      review: concept
+  qa:
+    - { q: Is tracing a good exercise?, keywords: [trace, tracing, copy, projector], a: "To learn seeing, hardly. The tracing paper does the looking for you. As a check it is great: draw it freehand, then lay the photo on top." }
+    - { q: Does realism mean copying photos?, keywords: [photo, copy, hyperrealism, photorealism], a: "No. A camera sees everything as equally important. A good realistic drawing chooses. Work from life as often as you can." }
+  praise: ["Hideous and wonderful. You really looked.", "That is your hand. Not a hand. Yours."]

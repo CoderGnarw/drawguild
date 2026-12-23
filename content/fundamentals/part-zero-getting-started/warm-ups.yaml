@@ -1,0 +1,53 @@
+quiz:
+  - type: choice
+    question: What is the best use of your first five minutes?
+    options: [The drawing you care about most, The hardest new exercise, Easy movements on scrap paper]
+    answer: 2
+    why: Your first lines are your worst. Put them where they cannot hurt.
+  - type: truefalse
+    question: A warm-up only counts if the result looks good.
+    answer: false
+    why: Nobody looks at the result. It has done its job when your arm is loose and your head has arrived.
+  - type: order
+    question: Which order makes sense for a warm-up?
+    items: [Loose loops, Fast long lines without aiming, Lines from dot to dot, One small object]
+    why: From loose to precise. First move, then aim, then draw something real.
+homework:
+  title: Three days in a row
+  minutes: 30
+  tasks:
+    - kind: drill
+      title: Do the ten-minute warm-up on three days
+      steps:
+        - Same time, same place. Use the timer above.
+        - On each day, circle your best and your worst line. Then throw the page away.
+    - kind: creative
+      title: Follow each one with five minutes of whatever you like
+      steps:
+        - Anything at all. Notice whether it feels different from drawing cold.
+  rubric:
+    - { id: three, check: I did it on three days in a row., fix: "Missed one? Start again tomorrow without any drama. Make it shorter, five minutes, until it sticks." }
+    - { id: loose, check: I started loose and did not aim in the first minutes., fix: "Aiming with a cold arm makes you tense. Give the loops their full minute." }
+    - { id: thrown, check: I threw the pages away., fix: "If you want to keep them, you were performing. Next time use the back of an old letter." }
+  reflect: ["What time of day worked best?", "How did your lines change between minute one and minute ten?"]
+tutor:
+  welcome: "Musicians play scales. Runners stretch. You draw loops. Off you go."
+  tips:
+    - "No motivation? Do only the first minute. You may stop after that. You will not want to."
+    - "Rotate your exercises. Lines and ellipses today, lines and boxes tomorrow."
+    - "Warm up on the ugliest paper you can find."
+  mistakes:
+    - { sign: "Your warm-up takes forever.", fix: "It is a warm-up, not the workout. Ten minutes at most, then go and do the real thing.", keywords: [long, forever, whole time, too much time] }
+    - { sign: "You skip it when you are short of time.", fix: "Cut it to three minutes, but do not drop it. The ritual matters more than the length.", keywords: [skip, no time, busy, short] }
+  hints:
+    - about: building the habit
+      keywords: [habit, motivation, routine, every day, forget]
+      ladder:
+        - "What already happens every single day, without you having to think about it?"
+        - "Put the paper and pen exactly where that thing happens. Make starting easier than not starting."
+        - "Example: the kettle. Paper and pen live next to it. Kettle on, pen in hand, loops until it boils. That is three minutes, twice a day, without any willpower."
+      review: think
+  qa:
+    - { q: Do I need to warm up on a tablet?, keywords: [tablet, digital], a: "Yes, and even more so. Your hand has to find the screen again each time. The same routine works." }
+    - { q: What if I only have time for the warm-up?, keywords: [only warm-up, only time, five minutes], a: "Then that was your practice for today, and it counts. Tomorrow is another day." }
+  praise: ["Warm. Now use it, before it wears off.", "Three days. That is how a habit starts."]

@@ -1,0 +1,108 @@
+---
+title: How light works
+slug: light-logic
+description: One lamp, one ball, and five zones that always come in the same order. Once you know them, you can shade things you’ve never seen.
+track: fundamentals
+part: part-three-form-light
+medium: both
+level: beginner
+duration: 30
+order: 51
+prerequisites: [value-scales]
+skills: [light, value, form]
+tags: [light, shadow, form shadow, core shadow, sphere]
+resources:
+  - type: video
+    title: "Light and Shadow (10 Minutes to Better Painting, episode 6)"
+    url: https://www.youtube.com/watch?v=xcCJ2CU-bFw
+    source: Marco Bucci
+    license: Standard YouTube license
+  - type: video
+    title: "Basic rules of light and shadow"
+    url: https://www.youtube.com/watch?v=ljzaqOpQglg
+    source: Peonypaint
+    license: Standard YouTube license
+quiz: light-logic.yaml#quiz
+homework: light-logic.yaml#homework
+aiTutor: light-logic.yaml#tutor
+---
+
+<Concept>
+
+Many people shade by feeling: a bit dark at the edge, a bit light in the middle, done. That looks like a balloon. Light isn’t a feeling, though. It travels in straight lines, and it hits things or it doesn’t.
+
+So there’s a single question, for every spot on every form: **can this spot see the lamp?**
+
+- **Yes:** it belongs to the *light side*.
+- **No:** it belongs to the *shadow side*.
+
+The border between the two is called the <Term id="terminator">terminator</Term>. Everything else is fine-tuning.
+
+<Fig name="light-zones">The zones on a ball. They always come in the same order.</Fig>
+
+**On the light side:**
+
+- **Light.** The surface faces the lamp.
+- <Term id="highlight">Highlight</Term>. A small, bright reflection of the lamp. Only on smooth things.
+- <Term id="halftone">Halftone</Term>. The surface turns away from the lamp, step by step.
+
+**On the shadow side:**
+
+- <Term id="core-shadow">Core shadow</Term>. The darkest band, right behind the border.
+- <Term id="reflected-light">Reflected light</Term>. A little light that bounces back from the table. Lighter than the core shadow, but **always darker than anything on the light side**.
+
+And then there’s the **cast shadow**, which falls on the table. It comes from the ball but it isn’t part of it.
+
+<Why q="Why is the core shadow darker than the far edge of the ball?">
+
+The table is lit, too, and it throws some of that light back. The far edge of the ball faces the table, so it gets a little of it. The band just behind the border sees neither the lamp nor much of the table. Nothing lights it up, so it stays darkest.
+
+</Why>
+
+</Concept>
+
+<Demonstration>
+
+<Video id="V3WmrWUEIJo" title="Shading Light and Form: Basics" by="Proko" />
+
+You need: a lamp, an egg (a ball, an onion), white paper, and a dark room.
+
+1. **One lamp only.** All other lights off. This is the most important step.
+2. **Lamp to the upper left**, about an arm’s length away.
+3. **Find the border.** Follow it with your finger. It runs around the egg like a contour line.
+4. **Squint.** Now you see only two areas: light and shadow.
+5. **Find the darkest band** right behind the border.
+6. **Hold a white sheet** next to the shadow side. The reflected light gets brighter. Take it away, and it goes.
+7. **Move the lamp.** Behind the egg, right above it, very low. See how the border moves along.
+
+Do it for real. Ten minutes with a lamp and an egg teach you more than any text about it.
+
+</Demonstration>
+
+<Think>
+
+<Predict q="You move the lamp from the side to the front, right next to your head. What happens to the ball?" options={["It looks rounder", "It looks flatter", "Nothing changes"]} answer={1}>
+
+It looks flatter. Now almost everything you see also sees the lamp, and the shadow hides on the far side. That’s why photos with a flash look flat, and why artists love light from the side.
+
+</Predict>
+
+<Reflect q="On a cloudy day, where’s the lamp?">
+
+Everywhere. The whole sky glows evenly, so nearly every spot sees some light, and hard shadows vanish. That is <Term id="ambient-light">ambient light</Term>. It’s beautiful and hard to draw, so we practice with a single lamp for now.
+
+</Reflect>
+
+</Think>
+
+<Practice>
+
+Turn the lamp around the ball. Try to find the three settings: half moon, thin crescent, and full light.
+
+<LightLab form="ball" />
+
+Now the same with a box. Here there’s no soft transition. Each side has one value.
+
+<LightLab form="box" />
+
+</Practice>

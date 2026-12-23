@@ -1,0 +1,58 @@
+quiz:
+  - type: choice
+    question: What do you need to start this course?
+    options: [A sketching set with 12 pencil grades, Any pen and cheap paper, A drawing tablet, An easel]
+    answer: 1
+    why: A pen and cheap paper cover the first months completely.
+  - type: truefalse
+    question: Better paper helps beginners because it makes them more careful.
+    answer: false
+    why: Careful means fewer pages. Early on, the number of pages is what teaches you.
+  - type: match
+    question: When is it time to buy something?
+    pairs:
+      - { left: "My ink bleeds through this paper", right: "Buy heavier paper: you can name the problem" }
+      - { left: "Real artists use this brand", right: "Keep your money: that is advertising" }
+      - { left: "I will draw more with nicer pens", right: "Draw more first, then decide" }
+    why: A purchase helps when it solves a problem you have already met.
+homework:
+  title: Ready to work
+  minutes: 15
+  tasks:
+    - kind: drill
+      title: Set up your place
+      steps:
+        - Pick the spot, put pen and paper there, and leave them there overnight.
+        - Decide on a time. "After breakfast" works better than "when I have time".
+    - kind: creative
+      title: Fill a page without a plan
+      steps:
+        - Use the pen you picked. Cover the whole sheet in ten minutes.
+        - If you get stuck, draw the thing nearest to your left hand.
+  rubric:
+    - { id: place, check: Pen and paper are waiting in one place., fix: "Do it now, it takes one minute. Things you have to search for do not get used." }
+    - { id: time, check: You picked a time of day., fix: "Attach it to something you already do every day, such as coffee, the train, or brushing your teeth." }
+    - { id: full, check: The page is full., fix: "An empty corner means you stopped to think about quality. This page has no quality. Fill the corner." }
+  reflect: ["What usually stops you from starting?", "What did you already own that you had forgotten about?"]
+tutor:
+  welcome: "Put the credit card away. You are here to draw, not to shop."
+  tips:
+    - "Buy a new tool only when you can name the problem it solves."
+    - "Cheap paper makes brave artists. Use both sides."
+    - "The best pen is the one that is already on the table."
+  mistakes:
+    - { sign: "You keep researching tools.", fix: "Reading reviews feels like progress, but no page gets filled. Draw ten pages with what you have, then look again.", keywords: [review, research, best brand, which brand, compare] }
+    - { sign: "You save the good paper.", fix: "Good paper gets no better in a drawer. Use it badly today, so you can use it well next year.", keywords: [good paper, expensive, save, sketchbook, dare] }
+  hints:
+    - about: choosing between paper and a tablet
+      keywords: [tablet, paper, digital, decide, choose, ipad]
+      ladder:
+        - "What do you already own? Start the answer there."
+        - "What do you want to make in the end? Paintings on a wall and webcomics pull in different directions. Neither answer matters for the first two months."
+        - "Own a tablet: use it. Own nothing: pen and paper for eight weeks. If you still draw after that and miss undo and layers, look at the budget row in the tablet guide."
+      review: concept
+  qa:
+    - { q: Do I need different pencils?, keywords: [pencils, grades, hb, 2b, 4b], a: "Not yet. You need them for shading in Part Three, and even then two are enough: an HB and a 4B." }
+    - { q: Is a phone enough?, keywords: [phone, smartphone, finger], a: "For reading, the quizzes and trying the drills, yes. For real practice, draw on paper next to it. A phone screen is too small for lines from the shoulder." }
+    - { q: Can I use a pencil anyway?, keywords: [pencil allowed, only have a pencil, only pencil], a: "If it is all you have, of course. Put the eraser in another room." }
+  praise: ["Done, and it cost nothing. That was the best equipment lesson you will ever get.", "Everything is ready. No more excuses, which was the point."]

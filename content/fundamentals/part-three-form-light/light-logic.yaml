@@ -1,0 +1,72 @@
+quiz:
+  - type: choice
+    question: Which question decides between light and shadow?
+    options: ["Is the spot near the edge?", "Can the spot see the lamp?", "Is the object dark?", "Is the spot at the bottom?"]
+    answer: 1
+    why: Light travels straight. If the way to the lamp is free, the spot is in the light.
+  - type: order
+    question: Walk across the ball, from the lamp to the far side.
+    items: [Light, Halftone, Core shadow, Reflected light]
+    why: This order stays the same, whatever the object and wherever the lamp is.
+  - type: truefalse
+    question: Reflected light should stay darker than the halftones.
+    answer: true
+    why: It belongs to the shadow side. If it is too bright, the form falls apart.
+  - type: match
+    question: Match the word with the meaning.
+    pairs:
+      - { left: Terminator, right: Border between light and shadow }
+      - { left: Core shadow, right: Darkest band on the form }
+      - { left: Cast shadow, right: Shadow that falls on something else }
+      - { left: Highlight, right: Reflection of the lamp }
+    why: You do not have to say these words. You have to see the things they stand for.
+  - type: choice
+    question: Why does a flash photo look flat?
+    options: [The camera is bad, The light comes from the direction of the viewer, It is too dark]
+    answer: 1
+    why: Everything you see also sees the lamp. There is hardly any shadow to show the form.
+homework:
+  title: One lamp, one egg
+  minutes: 45
+  tasks:
+    - kind: drill
+      title: The same egg three times
+      steps:
+        - Lamp from the side, from above, from behind.
+        - Each time, first the outline, then the border of the shadow, then the shadow as one even area. Only then the halftones.
+        - Label the zones in one of the drawings.
+    - kind: creative
+      title: A face on the egg
+      steps:
+        - Draw your egg again and give it a character. The light should support the mood.
+        - Light from below for a horror story, from the side for a detective.
+  rubric:
+    - { id: border, check: Light and shadow are clearly separated., fix: "Squint at your drawing. If you cannot say where the shadow begins, darken the whole shadow side by one step." }
+    - { id: reflected, check: The reflected light is darker than the halftones., fix: "Cover everything but these two spots. If the reflected light wins, go over it once more." }
+    - { id: core, check: The darkest band lies just behind the border., fix: "It must not be at the outer edge. Move it inward and let it get a little lighter toward the edge." }
+    - { id: one, check: I used a single lamp., fix: "Do one egg again with the room really dark. The difference will surprise you." }
+  reflect: ["Which position of the lamp showed the form best?", "What did you see on the egg that you had not expected?"]
+tutor:
+  welcome: "One lamp, one egg, dark room. If anyone asks, tell them it is for school."
+  tips:
+    - "First ask 'can it see the lamp?'. Everything else can wait."
+    - "Shade the whole shadow side in one even tone first. You add the subtle things later."
+    - "Turn off the ceiling light. Really."
+  mistakes:
+    - { sign: "Your ball looks like a balloon or a button.", fix: "You made the edge dark all the way around. Only the side turned away from the lamp is dark.", keywords: [balloon, button, edge, outline, ring, all around] }
+    - { sign: "The reflected light is too bright.", fix: "It is part of the shadow. Make it darker until it no longer competes with the light side.", keywords: [reflected, too bright, bounce, rim, glow] }
+    - { sign: "The shadow is spotty.", fix: "Keep it simple. One even value first, then only the core shadow a bit darker.", keywords: [spotty, messy, shadow, patchy] }
+    - { sign: "There seem to be two suns.", fix: "Shadows on one object disagree. Draw an arrow for the light and check each area against it.", keywords: [two lights, direction, inconsistent, two suns, confused] }
+  hints:
+    - about: finding where the shadow begins
+      keywords: [border, terminator, where, shadow, begin, edge]
+      ladder:
+        - "Imagine being an ant on the ball. From which places could you see the lamp?"
+        - "Where you would see it just disappearing behind the curve, there is the border."
+        - "Draw an arrow from the lamp to the center of the ball. The border is a circle around the ball at a right angle to it, like an equator with the lamp at the North Pole. Seen from the side it is an ellipse. Draw that ellipse lightly. Everything behind it is shadow."
+      review: concept
+  qa:
+    - { q: What if there are two lamps?, keywords: [two lamps, several, more lights, second light], a: "Treat them one after the other. One is always the stronger one and makes the main shadows. For practice, stay with one." }
+    - { q: Are shadows black?, keywords: [black, shadow color, colour, dark], a: "Rarely. Some light nearly always bounces in. Keep pure black for the contact points and deep gaps." }
+    - { q: How do I shade from imagination?, keywords: [imagination, without reference, invent, mind], a: "Same question: can this spot see the lamp? If the form is built from boxes, cylinders and balls, you know the answer for each part." }
+  praise: ["You asked the right question, and the light answered.", "The zones are in the right order. Balls, apples, heads: they are all the same to you now."]

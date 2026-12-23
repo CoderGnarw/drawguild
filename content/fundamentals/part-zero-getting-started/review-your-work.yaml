@@ -1,0 +1,60 @@
+quiz:
+  - type: choice
+    question: Which sentence helps you with your next drawing?
+    options: ["It is ugly", "The table legs are different lengths", "I will never get this", "Pretty good, I guess"]
+    answer: 1
+    why: A place and a problem. You can fix table legs. You cannot fix "ugly".
+  - type: match
+    question: Match the trick with what it shows.
+    pairs:
+      - { left: Mirroring, right: Things that lean or sit too high }
+      - { left: Squinting, right: The big pattern of light and dark }
+      - { left: Turning it upside down, right: Shapes instead of things you recognize }
+      - { left: Waiting a day, right: Everything you had stopped noticing }
+    why: They all do the same job. They make the drawing look new.
+  - type: truefalse
+    question: When you check your homework, you should look at the weakest attempt first.
+    answer: true
+    why: That is where the next lesson is hiding. Enjoy the best one afterward.
+homework:
+  title: Three old drawings, new eyes
+  minutes: 20
+  tasks:
+    - kind: drill
+      title: Check three of your drawings
+      steps:
+        - Take three pages you have already made. Your day-one drawing is a good candidate.
+        - Mirror each one, look from across the room, turn it upside down.
+        - "Under each, write one line for 'what worked' and one for 'what to try next'."
+    - kind: creative
+      title: Redraw one of them
+      steps:
+        - Pick one and draw it again with only your 'what to try next' in mind.
+        - Put them side by side.
+  rubric:
+    - { id: worked, check: I found something that worked in every drawing., fix: "There is always something: one good line, a brave size, the fact that you finished. If you cannot find it, you are judging and not looking." }
+    - { id: specific, check: "Every 'try next' names a place in the drawing.", fix: "Point at it with your finger. If you cannot point at it, it is too vague." }
+    - { id: one, check: I wrote down one thing per drawing and not a list., fix: "Cross out all but the most important one. You can only change one thing at a time anyway." }
+  reflect: ["Which trick showed you the most?", "Was it harder to write down what worked or what to try next?"]
+tutor:
+  welcome: "I will be strict with your drawing. You are not allowed to be cruel to the person who made it."
+  tips:
+    - "Say it as if a friend had drawn it. You would never tell a friend 'garbage'."
+    - "Mirror early. Finding a crooked face after three hours is much worse than after five minutes."
+    - "Keep your pages in order. Going back three months is the best medicine there is."
+  mistakes:
+    - { sign: "You judge yourself instead of the drawing.", fix: "Cross out every sentence with 'I am' in it. Start again with 'The line' or 'The box'.", keywords: [i am bad, garbage, ugly, terrible, stupid] }
+    - { sign: "You find twenty mistakes.", fix: "Pick the biggest one. Fixing it will move half of the others anyway.", keywords: [everything wrong, many mistakes, twenty, list, all wrong] }
+    - { sign: "You cannot see any mistakes.", fix: "Then you have looked at it for too long. Mirror it, or wait until tomorrow.", keywords: [cannot see, looks fine, nothing wrong, no mistakes] }
+  hints:
+    - about: finding what is wrong
+      keywords: [wrong, mistake, off, find, see, what is wrong]
+      ladder:
+        - "Squint. What is the first thing that jumps out?"
+        - "Now ask where and how much. Too high, too long, too dark? By how much: a little, or double?"
+        - "Example: something is off with a drawn chair. Mirror it: it leans. Where? The back legs. How? They are longer than the front ones, although they are further away. So the next step is: back legs shorter. Done."
+      review: demo
+  qa:
+    - { q: Should I ask other people?, keywords: [feedback, others, ask, critique, friends], a: "Yes, after you have looked yourself. Ask a question they can answer: 'Does the box look solid?' and not 'Do you like it?'. The forum here has a template for that." }
+    - { q: What if I hate everything I draw?, keywords: [hate, everything, depressed, never good], a: "That usually means your eye improved faster than your hand. It is uncomfortable and it is progress. Compare with your oldest page, not with your dreams." }
+  praise: ["You looked closely and stayed fair. That is harder than drawing.", "Part Zero is done. You know how to work. Now let us give you something to work on."]

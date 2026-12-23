@@ -1,0 +1,64 @@
+quiz:
+  - type: choice
+    question: What does "value" mean in drawing?
+    options: [How expensive a picture is, How light or dark something is, How strong a color is, How detailed something is]
+    answer: 1
+    why: Only light or dark. A red and a green can have the same value.
+  - type: choice
+    question: Which of the two small squares is darker?
+    diagram: value-context
+    options: [The left one, The right one, They are the same]
+    answer: 2
+    why: They are identical. Your eye compares each one with its surroundings.
+  - type: truefalse
+    question: It is safer to shade everything lightly.
+    answer: false
+    why: Then everything ends up in the same pale grey. Set your darkest dark early and compare the rest with it.
+  - type: order
+    question: In which order do you make a value scale?
+    items: [Leave the lightest box empty, Fill in the darkest one, Find the middle, Fill in the steps between them]
+    why: First the two ends, then halves. That way the steps become equal.
+homework:
+  title: Five steps, three times
+  minutes: 40
+  tasks:
+    - kind: drill
+      title: Three value scales
+      steps:
+        - One with a soft pencil, smooth. One with hatching in pen. One with a tool of your choice.
+        - Five boxes each. Darkest second, middle third.
+        - Take a photo and turn it black and white, to check the steps.
+    - kind: creative
+      title: A place in three values
+      steps:
+        - Look out of the window and squint. Draw what you see as a small picture with only white, grey and black.
+        - No outlines, only areas.
+  rubric:
+    - { id: range, check: My darkest box is really dark., fix: "Put it beside the printed text of a book. If it is much paler, add two more layers or use a softer pencil." }
+    - { id: steps, check: The steps are even., fix: "Squint. If two boxes merge, make the darker one darker. Do not touch the lighter one." }
+    - { id: clean, check: The areas are even and not scratchy., fix: "Hold the pencil flatter, further back, and go over the area in a second direction." }
+    - { id: three, check: The small picture works with three values., fix: "If it is unreadable, two neighbors have the same value. Change one, even if reality disagrees." }
+  reflect: ["How dark did you dare to go?", "Which two values in your room were closer together than you had thought?"]
+tutor:
+  welcome: "Welcome to Part Three. Get your darkest pencil. No, darker."
+  tips:
+    - "Set the darkest dark early. Then all the others have something to compare with."
+    - "Squint. It costs nothing, and it is the best tool in this part."
+    - "Take a black and white photo of your work. It does not flatter you."
+  mistakes:
+    - { sign: "Everything is pale.", fix: "You are missing the lower third of the scale. Make one spot truly black, then look again.", keywords: [pale, light, weak, grey, foggy, washed out] }
+    - { sign: "The surface is shiny.", fix: "You pressed instead of layering. Use a softer pencil and several light layers.", keywords: [shiny, press, burnish, slick] }
+    - { sign: "It is patchy.", fix: "Shorter strokes, flatter pencil, a second direction on top. And patience.", keywords: [patchy, uneven, scratchy, streaks, blotchy] }
+  hints:
+    - about: judging a value correctly
+      keywords: [judge, how dark, which value, compare, match]
+      ladder:
+        - "Compared with what? Find the darkest and the lightest spot around it."
+        - "Make a hole in a piece of white paper and look at the spot through it. Now nothing around it can trick you."
+        - "Hold your value scale next to the spot and squint. Move it until one box melts into it. That is the value. For a white wall in shade, many people guess two and find out it is a three or a four."
+      review: concept
+  qa:
+    - { q: Why only five steps?, keywords: [five, steps, more, ten], a: "Because you can keep five apart. Many great pictures need only three. More steps are fine later, once these five are clean." }
+    - { q: Can I smudge with my finger?, keywords: [smudge, finger, blend, stump, smear], a: "Not for now. Skin leaves grease, and smudging hides whether the value is right. Learn to do it with layers. Then a paper stump, if you like." }
+    - { q: How do I see the value of a color?, keywords: [color, colour, red, blue, yellow], a: "Squint, or take a black and white photo. Pure yellow is lighter than most people think, pure blue and red are darker." }
+  praise: ["Real darks. Now we are talking.", "Five clean steps. Keep the scale, you will need it every day in this part."]

@@ -1,0 +1,59 @@
+quiz:
+  - type: choice
+    question: Where does a circle touch the square it fits into?
+    options: [In the corners, In the middle of each side, Nowhere]
+    answer: 1
+    why: At four points, one in the middle of each side. That is still true when the square is seen at an angle.
+  - type: choice
+    question: How do you find the center of a square seen at an angle?
+    options: [Measure half of each side, Draw both diagonals, Guess]
+    answer: 1
+    why: The diagonals cross in the center, whatever the angle. Halves measured with a ruler would ignore the distance.
+  - type: truefalse
+    question: A crooked ellipse often means that the box is wrong, not the ellipse.
+    answer: true
+    why: If the end of the box is not square, no ellipse sits properly in it. The ellipse only shows the mistake.
+homework:
+  title: Sixty cylinders
+  minutes: 180
+  tasks:
+    - kind: drill
+      title: Thirty around an axis
+      steps:
+        - Vary the length, the thickness and the direction. Ten of them point nearly at you.
+        - Mark the real minor axes in a second color after every five.
+    - kind: drill
+      title: Thirty inside a box
+      steps:
+        - Box with square ends, diagonals, ellipses, sides.
+        - Check whether the line between the centers cuts the ellipses across the narrow side.
+    - kind: creative
+      title: A tower of things from the kitchen
+      steps:
+        - Stack at least five cylindrical objects and draw the tower.
+  rubric:
+    - { id: axis, check: "In the last ten, the minor axes match the axis.", fix: "Turn the page until the axis points straight up before you draw the ellipses. It removes half of the difficulty." }
+    - { id: square, check: The ends of my boxes look square., fix: "Hold a real cube at the same angle, or look at the box lab. Sides that lead away from you look shorter than you think." }
+    - { id: touch, check: The ellipses touch all four sides., fix: "Mark the four middle points first, using the center from the diagonals. Then ghost through them." }
+    - { id: groups, check: I checked after each group., fix: "Do the check for the last two groups, then draw five more." }
+  reflect: ["Was your mistake more often the ellipse or the box?", "Which angle would you avoid if I let you?"]
+tutor:
+  welcome: "Sixty. The first thirty are practice, the second thirty are the point."
+  tips:
+    - "Long axis first, sticking out at both ends. It gives your eye something to follow."
+    - "A cube, not a box: practice drawing dice for ten minutes before the second half."
+    - "Do not fix a cylinder. Name the mistake and draw the next one."
+  mistakes:
+    - { sign: "The ellipses do not touch all sides.", fix: "Find the center with the diagonals, mark the middle of each side, and pass through the marks.", keywords: [touch, sides, fit, gap] }
+    - { sign: "The cylinder looks squashed.", fix: "The end of the box is a rectangle. Shorten the side that runs away from you.", keywords: [squashed, flat, wide, rectangle, stretched] }
+  hints:
+    - about: drawing a square at an angle
+      keywords: [square, cube, end, angle, box]
+      ladder:
+        - "Do all four sides of that end look equally long, if you allow for distance?"
+        - "Test it with an ellipse: does its narrow side point along the cylinder?"
+        - "Draw the end, then the ellipse inside. Suppose its narrow side points too far down. Then the end is too wide or too low. Move one side by a bit and try again. After ten of these you will feel a square."
+      review: demo
+  qa:
+    - { q: May I use an ellipse template?, keywords: [template, guide, stencil], a: "For the second half you may check with one. Draw freehand first." }
+  praise: ["Sixty. Wheels and arms will feel easier from now on, you will see.", "Every end runs true. Beautiful, in a nerdy way."]

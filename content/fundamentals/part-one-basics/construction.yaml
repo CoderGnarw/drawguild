@@ -1,0 +1,79 @@
+quiz:
+  - type: order
+    question: In which order do you build a teapot?
+    items: [The ball of the body, The cone of the spout and the sausage of the handle, The rim and the thickness of the lid, The painted flowers]
+    why: From big to small. Each step sits on the one before.
+  - type: truefalse
+    question: Construction lines should be faint and sketchy, so that you can change your mind.
+    answer: false
+    why: They may be light, but they must be clear. Vague forms cannot carry anything.
+  - type: choice
+    question: The label on your bottle looks crooked. The bottle itself leans. What do you fix?
+    options: [The label, The bottle, Both at the same time]
+    answer: 1
+    why: The label sits on the bottle. Fix the lowest layer first and the rest follows.
+  - type: match
+    question: Match the object with its largest form.
+    pairs:
+      - { left: A mug, right: Cylinder }
+      - { left: A toaster, right: Box }
+      - { left: An apple, right: Ball }
+      - { left: A carrot, right: Cone }
+    why: Find the largest form first. Everything else is attached to it or cut out of it.
+  - type: choice
+    question: What is the best test for whether you have understood an object?
+    options: [You can draw all of its details, You can draw it from another side, It looks like the photo]
+    answer: 1
+    why: Copying only needs one view. Turning it needs an understanding of the form.
+homework:
+  title: Three things, built from the inside
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: Three household objects, each from two sides
+      steps:
+        - Choose things made of more than one form. A watering can, a tape dispenser, a kettle.
+        - Big forms, attached forms, details. Leave the construction visible.
+        - Turn the object and draw it a second time.
+    - kind: creative
+      title: Invent a machine
+      steps:
+        - It does something useless. It is built only from boxes, cylinders, balls and cones.
+        - Everything has to be attached somewhere. Nothing floats.
+  rubric:
+    - { id: big, check: The large forms were there before any detail., fix: "Cover the details with your hand. If nothing solid is left, start again with one form only." }
+    - { id: solid, check: "The first forms look solid, with their hidden sides.", fix: "Draw through them. If the box or cylinder does not work, go back to that lesson for one page." }
+    - { id: attached, check: Attached parts sit on the surface and do not float., fix: "Mark the patch where the part touches before you draw the part." }
+    - { id: turned, check: "I can recognize the object from both sides, with the same proportions.", fix: "Compare the largest measurements: how many times does the width fit into the height, in both drawings?" }
+  reflect: ["Which form did you find first, and which one did you miss?", "What changed when you drew it from the second side?"]
+tutor:
+  welcome: "Everything so far was vocabulary. Today we form sentences."
+  tips:
+    - "Walk around the object before you draw it. Then pick it up."
+    - "If you feel the urge to draw a detail, check whether the big form is finished. It is not."
+    - "Leave the construction lines in. They are proof of your thinking and nothing to be ashamed of."
+  mistakes:
+    - { sign: "You started with the outline.", fix: "Stop, and ask what the largest solid inside is. Draw that one first, with its hidden sides.", keywords: [outline, contour, edge, flat] }
+    - { sign: "Parts look glued on.", fix: "Mark where they touch the surface. That patch follows the form underneath.", keywords: [glued, float, attached, handle, stuck] }
+    - { sign: "Details came too early.", fix: "Cover them and look at what is left. If it is not solid, no detail will save it.", keywords: [detail, early, eye, texture first] }
+    - { sign: "The proportions are off.", fix: "Compare before you build. How many times does the width fit into the height?", keywords: [proportion, too long, too wide, size] }
+  hints:
+    - about: finding the simple forms
+      keywords: [form, simple, which, break down, start, where]
+      ladder:
+        - "Squint at it, or imagine it wrapped in paper. What shape would the parcel have?"
+        - "Name the largest part. Is it closer to a box, a cylinder or a ball? Close is good enough."
+        - "Example, a hair dryer. Largest part: a short, thick cylinder for the body. Attached: a second cylinder pointing down, the handle. In front: a cone with its tip cut off, the nozzle. Behind: a flat disc, the grille. Four forms, and everyone can see what it is."
+      review: concept
+    - about: attaching a part
+      keywords: [attach, join, connect, handle, spout]
+      ladder:
+        - "Where exactly does it touch the big form? Show me the spot."
+        - "That spot is a small shape lying on the surface. If the surface is round, the shape bends with it."
+        - "For a handle on a mug: draw two small ovals on the side of the cylinder, one below the other, along a straight line down the surface. Then connect them with a bent sausage. It grows out of the wall and is no longer stuck on."
+      review: demo
+  qa:
+    - { q: Do professionals really do this?, keywords: [professional, really, always, artists], a: "Yes, though after some years much of it happens in their heads. When something difficult comes along, they put the boxes back on the paper." }
+    - { q: "What about things that are not simple, like a cat?", keywords: [animal, cat, organic, complex, person], a: "The same method, with softer forms. A cat is two balls connected by a bent sausage. That is where Part Two begins." }
+    - { q: My drawing is full of lines now. Is that bad?, keywords: [messy, lines, clean, visible], a: "Not for practice. For a clean version, put a new layer or a new sheet on top and draw only what you need." }
+  praise: ["You built it instead of copying it. Now you can turn it, bend it and invent new ones.", "That object has an inside. I am impressed, and I do not say that often."]

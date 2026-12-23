@@ -1,0 +1,64 @@
+quiz:
+  - type: order
+    question: Put the practice loop in order.
+    items: [Pick one goal, Try it, Look at what went wrong, Change one thing, Try again right away]
+    why: The looking and changing are what separate practice from repetition.
+  - type: truefalse
+    question: Drawing from a photo is cheating.
+    answer: false
+    why: Professionals do it all the time. Looking closely is how you learn what things are made of.
+  - type: choice
+    question: You have done only exercises for five weeks and drawing has stopped being fun. What went wrong?
+    options: [You need harder exercises, You dropped the half that is for fun, You are not made for this]
+    answer: 1
+    why: Half and half. Drawing for its own sake keeps you going, and that matters more than any exercise.
+  - type: choice
+    question: Which goal is best for one session?
+    options: [Get better at hands, Draw like my favorite artist, "Keep the thumb the right length, compared with the first finger"]
+    answer: 2
+    why: You can check it after every try. The other two are wishes.
+homework:
+  title: Your week on one page
+  minutes: 25
+  tasks:
+    - kind: drill
+      title: Plan one week
+      steps:
+        - Write down which days you will draw, and for how long. Be modest. Three times 20 minutes is a real plan.
+        - "Split each session: warm-up, one exercise with one goal, then free drawing."
+        - Hang the page where you draw.
+    - kind: creative
+      title: The bicycle test
+      steps:
+        - Draw a bicycle from memory. Five minutes. Then laugh.
+        - Look at a real one or a photo. Find three things you got wrong.
+        - Draw it again while looking.
+  rubric:
+    - { id: goal, check: Every exercise in my plan has one goal I can check., fix: "Rewrite the vague ones. 'Practice boxes' becomes 'the far edges get shorter'." }
+    - { id: fun, check: Half of the time in my plan is for fun., fix: "Add it now. It is not a reward for good behavior, it is part of the training." }
+    - { id: realistic, check: I could keep this plan even in a bad week., fix: "Cut it in half. A plan you keep is better than a plan you admire." }
+    - { id: bicycle, check: I found three concrete mistakes in the bicycle., fix: "Compare one part at a time: where the chain runs, what the frame connects to, how large the wheels are." }
+  reflect: ["What do you usually do when a drawing goes wrong?", "What was the most surprising thing about the bicycle?"]
+tutor:
+  welcome: "Hours do not teach you. Looking at what went wrong does."
+  tips:
+    - "Before you start, finish this sentence: 'Today I only watch...'"
+    - "When a drawing fails, write down three words about why. Three words, not a verdict about yourself."
+    - "Stop while it is still fun. You will come back sooner."
+  mistakes:
+    - { sign: "You practice everything at once.", fix: "Pick one thing. The rest is allowed to be terrible today.", keywords: [everything, too many, overwhelmed, all at once] }
+    - { sign: "You draw the same thing the same way.", fix: "Change something after each try: the angle, the speed, the size, the first line.", keywords: [stuck, plateau, no progress, same, not improving] }
+    - { sign: "You feel guilty when you draw for fun.", fix: "The fun half is on the plan. You are doing it right.", keywords: [guilty, fun, waste, lazy] }
+  hints:
+    - about: finding one goal
+      keywords: [goal, one thing, what to practice, choose]
+      ladder:
+        - "Look at your last drawing. What bothers you first?"
+        - "Now make it smaller. Not 'the hand is bad', but which part of the hand, and what about it?"
+        - "Example: 'My mug looks bad.' Why? 'The top looks bent.' Why? 'One side of the ellipse is pointy.' There it is: 'Both ends of the ellipse are equally round.' You can check that after every try."
+      review: demo
+  qa:
+    - { q: How much should I practice?, keywords: [how much, hours, per week, often, how long], a: "Regular beats long. Three times 20 minutes a week is a real start. Six hours a week is a lot. If you have less, do less, but keep the rhythm." }
+    - { q: Should I copy other artists?, keywords: [copy, copying, study, trace, tracing], a: "To learn, yes. Copy, and ask yourself at every step why they did it that way. If you show it, say whose drawing it was. Tracing trains your hand a little and your eye hardly at all." }
+    - { q: What if I miss a week?, keywords: [miss, break, pause, stopped, vacation], a: "Then you missed a week. Warm up, do something easy, and carry on. You lose less than you fear." }
+  praise: ["One goal, one loop, one step better. Keep that.", "You have a plan you can actually keep. That is rarer than talent."]

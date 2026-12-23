@@ -1,0 +1,89 @@
+quiz:
+  - type: choice
+    question: What usually causes a wobbly line?
+    options: [A weak or trembling hand, Correcting the line while drawing it, A cheap pen, Drawing too fast]
+    answer: 1
+    why: The bumps are tiny corrections. Plan first, then draw without steering.
+  - type: order
+    question: Put the ghosting routine in order.
+    items: [Place a dot at the start and at the end, Turn the paper to a comfortable angle, Rehearse the movement in the air, Touch down and draw in one stroke, Lift the pen and leave it alone]
+    why: All the thinking happens before the pen touches the paper. After that you only watch.
+  - type: truefalse
+    question: If a line misses the dot, you should draw a second one over it to fix it.
+    answer: false
+    why: A second line makes the mistake darker and teaches your hand that every line gets a retry. Leave it and make the next one better.
+  - type: match
+    question: Match what you see with its cause.
+    pairs:
+      - { left: The line shivers, right: You steered while drawing }
+      - { left: The line bends evenly, right: You turned from the wrist or elbow }
+      - { left: The line is smooth but misses, right: You need more practice at aiming }
+      - { left: Lines fray at both ends, right: You rushed the start }
+    why: Each mistake has its own cause, so each one needs its own fix. That is why you name it first.
+  - type: choice
+    question: While you draw the line, where do you look?
+    options: [At the tip of the pen, At the end dot, At the start dot]
+    answer: 1
+    why: Your hand goes where you look, as it does when you throw a ball. Watching the pen tip invites corrections.
+homework:
+  title: Two pages of lines
+  minutes: 40
+  tasks:
+    - kind: drill
+      title: One page of superimposed lines
+      steps:
+        - Eight strokes on top of each guide line.
+        - Four short lines, four medium ones, and at least two that cross the whole page.
+        - Finish with two wavy ones.
+    - kind: drill
+      title: One page of ghosted lines
+      steps:
+        - Scatter 40 pairs of dots in every direction. Include some directions you dislike.
+        - Ghost each one at least four times, then draw it once.
+        - No second attempts. None.
+    - kind: creative
+      title: Draw something that is only straight lines
+      steps:
+        - A fence, a pile of matches, a city at night, a spider web. Your choice.
+        - Use the routine for every single line. Nobody has to like the result, but every line must be planned.
+  rubric:
+    - { id: smooth, check: Most lines are free of wobble., fix: "Draw faster than feels safe and rehearse longer. If it still wobbles, you are drawing from the wrist. Lift your forearm slightly off the table and swing from the shoulder." }
+    - { id: single, check: Every line was drawn once. No repairs., fix: "Repairing is a habit, and it hides information from you. Do half a page more, and put the pen down after each line." }
+    - { id: straight, check: "Long lines stay straight instead of bending.", fix: "An even bend means your elbow was the hinge. Try to bend it slightly the other way for five lines. It feels wrong and looks right." }
+    - { id: start, check: Lines start exactly on the first dot., fix: "Slow down only the start. Place the pen on the dot, breathe out, then go." }
+    - { id: directions, check: You practiced every direction and not only the easy one., fix: "Mark your worst direction and do fifteen more in it. After that, remember that in a real drawing you may turn the page." }
+  reflect: [Which direction was the hardest for you?, "At what point did your lines get better, or worse?"]
+tutor:
+  welcome: "So. Lines. Everybody thinks they can skip this one."
+  tips:
+    - "Rehearse until the movement bores you. Then draw."
+    - "Breathe out while you draw the line. Holding your breath makes your shoulder stiff."
+    - "Ten good minutes beat an hour of half-asleep lines. Stop when you catch yourself not looking."
+    - "Turn the paper, not your body. There is no prize for difficult angles."
+  mistakes:
+    - { sign: "Your lines wobble.", fix: "You are correcting on the way. Rehearse longer, then draw faster than feels comfortable.", keywords: [wobble, shaky, not smooth, bumpy, uneven] }
+    - { sign: "Your lines bend into an arc.", fix: "The hinge is too close to the pen. Lock the wrist and move the whole arm from the shoulder.", keywords: [arc, bend, curved, not straight] }
+    - { sign: "You go past the end dot.", fix: "Overshooting is fine for now. Lift the pen when you reach the dot instead of braking on the paper.", keywords: [overshoot, too long, too far, past the dot] }
+    - { sign: "You draw over your lines.", fix: "One attempt per line. The mistake stays, and you learn from it. Repairs hide it.", keywords: [redraw, twice, second line, repair, sketchy, hairy, scratchy] }
+    - { sign: "Your hand hurts.", fix: "Stop now, shake it out, and hold the pen more loosely. Pain is never part of the exercise. If it stays, see a doctor.", keywords: [hurt, pain, cramp, ache, tired hand] }
+  hints:
+    - about: getting smooth lines
+      keywords: [smooth, wobble, straight line, better lines]
+      ladder:
+        - "Watch your hand while you draw. Does it move at one speed, or does it slow down somewhere?"
+        - "Slow means steering. Do six rehearsals in the air at the speed you want, and let the pen touch down on the seventh without changing speed."
+        - "Try this: two dots, one hand apart. Shoulder loose, wrist quiet. Swing left, right, left, right. Count: one, two, three, four, down. The line happens on 'down', in the same rhythm. Look at the end dot. Now do ten of them with the count."
+      review: demo
+    - about: hitting the target
+      keywords: [target, miss, accuracy, accurate, aim, dot, beside]
+      ladder:
+        - "Which way do you miss? Always the same side, or all over the place?"
+        - "Always the same side means the paper is at a bad angle for your arm. Turn it a little. All over the place means you need more rehearsal."
+        - "Pick one direction and draw ten lines in it. Mark each miss: left or right. If seven of ten miss to the right, turn the paper a few degrees to the left and do ten more. You just calibrated your arm."
+      review: demo
+  qa:
+    - { q: Can I use a ruler?, keywords: [ruler, straightedge], a: "In a finished technical drawing, of course. Not here. The point isn’t the straight line, it’s the arm that learns to make one." }
+    - { q: How many lines until I am good?, keywords: [how long, how many, when, weeks], a: "You will see a difference after about three pages. It feels natural after a few weeks of ten minutes a day. Don’t wait for perfect. Go on to the next lesson and keep lines as a warm-up." }
+    - { q: Does the stabilizer in my app count?, keywords: [stabilizer, smoothing, stabiliser], a: "Turn it off for practice. It does the exercise for you, and your arm learns nothing. For finished work, use it as much as you like." }
+    - { q: Should I use a pen or a pencil?, keywords: [fineliner, eraser, which pen, ballpoint], a: "A pen or fineliner for exercises, because it can’t be erased. Any ballpoint works. Pencil is fine if that is what you have, as long as the eraser stays in the drawer." }
+  praise: ["Good. Now do it again tomorrow. That is the whole secret.", "Clean work. You trusted your arm, and it shows. On to the next one."]

@@ -1,0 +1,50 @@
+# Put quotes around every text that contains a comma or a colon.
+quiz:
+  - type: choice
+    question: Something you can answer only if you understood the idea?
+    # The app shuffles the options, so the right one can stand anywhere.
+    options: [A typical misunderstanding, The right answer, Something plausible]
+    answer: 1 # counting starts at 0
+    why: One or two sentences. They appear after every answer, right or wrong.
+  - type: truefalse
+    question: A statement that sounds obvious but needs a second look.
+    answer: false
+    why: Say what is true instead.
+homework:
+  title: A short title
+  minutes: 30
+  tasks:
+    - kind: drill
+      title: The exercise
+      steps:
+        - "Ten of these, on paper or in any drawing program."
+    - kind: creative
+      title: Something of their own
+      steps:
+        - "The same skill, with a subject they choose."
+  # Three to seven points. A beginner has to be able to see each one alone.
+  rubric:
+    - { id: first-point, check: "Something you can see, not \"it looks good\".", fix: "What to do if it isn't there. One concrete step." }
+    - { id: second-point, check: The second thing to look for., fix: "The next step to fix it." }
+    - { id: third-point, check: The third thing to look for., fix: "The next step to fix it." }
+  reflect: ["One question about the work, not about talent."]
+tutor:
+  welcome: One dry, friendly sentence.
+  tips:
+    - A tip that saves time.
+    - Another one.
+  mistakes:
+    - { sign: What people see in their drawing., fix: "What they do about it.", keywords: [words, a beginner, would use] }
+    - { sign: A second typical mistake., fix: "What they do about it.", keywords: [other, words] }
+  hints:
+    - about: the hardest step
+      keywords: [stuck, step]
+      # Exactly three: a nudge, a clear pointer, a worked example.
+      ladder:
+        - A question that turns their eyes to the right spot.
+        - What to compare with what.
+        - "The whole step, shown on a different example than the homework."
+      review: demo
+  qa:
+    - { q: "A question people really ask?", keywords: [ask, question], a: "A short, honest answer." }
+  praise: ["Praise something specific."]

@@ -1,0 +1,56 @@
+---
+title: Setting up driver and pressure
+slug: tablet-settings
+description: Lines with corners, no pressure, a cursor in the wrong place. Set the tablet up once, and then forget about it.
+medium: digital
+kind: guide
+order: 3
+reviewed: 2026-12-23
+tiers:
+  - { tier: zero, pick: "The driver from the manufacturer’s website and the settings in your program", why: "Costs nothing and solves nine out of ten problems.", cost: "€0" }
+  - { tier: budget, pick: "A pack of replacement nibs", why: "Worn nibs scratch the surface and make your line rough.", cost: "About €5 to €10" }
+  - { tier: mid, pick: "A drawing glove with two fingers", why: "Your hand glides better and doesn’t trigger any touch input. An old sock with holes does it as well.", cost: "About €5 to €12" }
+  - { tier: pro, pick: "A paper-like film or felt nibs", why: "More friction, if smooth feels too slippery. The film wears nibs down faster.", cost: "About €10 to €30" }
+---
+
+## In this order
+
+1. **Uninstall old drivers.** Two drivers from different brands get in each other’s way. That’s the most common cause of all.
+2. **Install the driver** from the manufacturer’s website. Not the one from the CD, not one from a driver portal.
+3. **Restart.** Yes, really.
+4. **Match the proportions.** The option is called "Force proportions" or something similar.
+5. **Choose one monitor.** If you have two, map the tablet to just one.
+6. **Set the pressure curve.**
+7. **Assign the pen buttons,** or switch them off if you keep hitting them by accident.
+
+<Fig name="tablet-mapping">Without equal proportions, a circle on the tablet becomes an egg on the screen.</Fig>
+
+## The pressure curve
+
+Draw ten lines, from very light to very strong.
+
+- **You have to press hard until something appears:** make the curve *softer*.
+- **You’re at full width right away:** make it *harder*.
+- **Good** is when your normal writing pressure lands in the middle.
+
+In Krita, you’ll find it under *Settings → Configure Krita → Tablet Settings*. Many drivers have their own curve too. Change just one of them, or you’ll never find out which one is responsible.
+
+## When something doesn’t work
+
+| Problem | Usual cause | What to do |
+| --- | --- | --- |
+| No pressure at all | Wrong tablet interface | Windows: in Krita, switch between "WinTab" and "Windows Ink" in the tablet settings, then restart |
+| Circles come out as eggs | Proportions don’t match | Force proportions in the driver |
+| Lines have corners | The program can’t keep up | Smaller canvas, smaller brush, close other programs |
+| The line lags behind | Strong smoothing, or a weak computer | Lower the stabilizer |
+| A circle appears when you press | Windows gesture "press and hold" | Switch it off in the pen settings of Windows |
+| The cursor is beside the pen (display) | Not calibrated | Calibrate it in the driver, sitting as you normally do |
+| The line jitters when you draw slowly | Normal for many displays | Draw faster, from the shoulder. That’s healthier anyway |
+
+## macOS asks for permission
+
+After installation, macOS wants you to allow the driver under *Privacy & Security*, usually for *Accessibility* and *Input Monitoring*. Without this, the pen moves the cursor but doesn’t draw. Restart afterward.
+
+## Stabilizer: friend or crutch?
+
+Programs can smooth your lines. For clean line art, a little of it is fine. **For the drills, switch it off.** Otherwise the program is practicing, not you.

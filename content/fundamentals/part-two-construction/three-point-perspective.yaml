@@ -1,0 +1,62 @@
+quiz:
+  - type: choice
+    question: When do you need the third point?
+    options: [In every drawing, When you clearly look up or down, Only for round things, When the horizon is missing]
+    answer: 1
+    why: When you look straight ahead, uprights are close enough to vertical.
+  - type: match
+    question: Match the view with the third point.
+    pairs:
+      - { left: A frog looking at a tower, right: Far above }
+      - { left: A drone above a city, right: Far below }
+      - { left: A person looking straight ahead, right: Left out }
+    why: The uprights run together in the direction you are looking.
+  - type: truefalse
+    question: At least one of the three points usually lies outside the page.
+    answer: true
+    why: With all three on the page, the box becomes a pyramid.
+  - type: choice
+    question: You look up at a tower. What happens to the height of the floors as you go up?
+    options: [They look taller, They look shorter, They stay the same]
+    answer: 1
+    why: They are further away, and you see them more and more from below.
+homework:
+  title: Up and down
+  minutes: 50
+  tasks:
+    - kind: drill
+      title: Six boxes with three points
+      steps:
+        - Three seen from above, three from below.
+        - Vary the distance of the third point. Write next to each one whether it still looks natural.
+    - kind: creative
+      title: The same place, tiny or huge
+      steps:
+        - Choose a place. A staircase, a skyscraper, a kitchen.
+        - Draw it once as an ant would see it and once as a bird would.
+  rubric:
+    - { id: three, check: The uprights run together toward one point., fix: "Extend them. If they do not meet, take the middle one as your guide and tilt the others toward it, a little more the further out they are." }
+    - { id: natural, check: At least four of the six look natural., fix: "Move the third point further away. When in doubt, double the distance." }
+    - { id: feeling, check: The two views feel clearly different., fix: "Push it further. For the ant, the horizon lies almost at the bottom of the page. For the bird it is at the top or outside." }
+  reflect: ["When did it tip from dramatic to broken?", "Where would you use this in your own pictures?"]
+tutor:
+  welcome: "Third point. Use it like chili."
+  tips:
+    - "Put the third point further away than you want to. Then move it a little further still."
+    - "Hold your phone at the foot of a building and tilt it up. That is the whole lesson in a photo."
+    - "Boxes from Part One are three-point boxes. You have already drawn dozens of them."
+  mistakes:
+    - { sign: "Your tower looks like a pyramid.", fix: "The third point is too close. Put it outside the page.", keywords: [pyramid, pointed, too close, tapered, extreme] }
+    - { sign: "Everything leans to one side.", fix: "The third point is too far off center. Put it roughly above or below the middle.", keywords: [lean, side, tilted, falling] }
+  hints:
+    - about: placing the third point
+      keywords: [third point, place, where, how far]
+      ladder:
+        - "Do you look up or down? Then you know which side it is on."
+        - "How strong should it be? The closer, the more dramatic. Begin at about three times the height of the object."
+        - "Your tower is 10 cm tall on the page. Put the third point 30 cm above the ground line. Draw the middle edge and both outer edges toward it. Too weak? Move it to 20 cm. At 12 cm it falls apart. Now you know the range."
+      review: demo
+  qa:
+    - { q: Is there perspective with more than three points?, keywords: [four, five, more points, fisheye, curved], a: "Yes. Four- and five-point perspective bend straight lines, like a fisheye lens. Fun, and not needed for the basics." }
+    - { q: Is freehand allowed?, keywords: [freehand, ruler], a: "Yes, and you should try. Decide where the three points are, then ghost every line toward its point." }
+  praise: ["I looked up, and I felt small. That is what it is for.", "All three points are under control. Perspective is no longer a scary word."]

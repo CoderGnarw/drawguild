@@ -1,0 +1,65 @@
+quiz:
+  - type: choice
+    question: What does a contour line show?
+    options: [Where the shadow is, How the surface turns in space, The color of a thing, The edge of the paper]
+    answer: 1
+    why: It lies on the surface and follows it, like a rubber band.
+  - type: truefalse
+    question: Five good contour lines describe a form better than twenty.
+    answer: true
+    why: Twenty make it look like a barrel wrapped in string, and every crooked one works against the form.
+  - type: choice
+    question: What happens to the bands where a sausage points toward you?
+    options: [They become thinner, They open up into rounder ellipses, They disappear, They become straight]
+    answer: 1
+    why: You look into the form there, so you see more of the full circle.
+  - type: match
+    question: Match the problem with the fix.
+    pairs:
+      - { left: The form looks flat, right: Let the lines hook around at the edges }
+      - { left: The bands lean to one side, right: Check them against the center line }
+      - { left: The sausage looks like a bone, right: Keep the width even from end to end }
+    why: Hook, center line, simple shape. If all three are right, the form works.
+homework:
+  title: A page of sausages
+  minutes: 35
+  tasks:
+    - kind: drill
+      title: Twelve sausages with bands
+      steps:
+        - Keep them simple. Two equal ends, even width, one bend.
+        - Center line first. Then five or six bands each.
+        - Half of them with one end facing you, half with both ends turned away.
+    - kind: creative
+      title: Build an animal out of three sausages
+      steps:
+        - It can be a balloon dog, a caterpillar or something new.
+        - Wrap bands around every part before you add eyes or legs.
+  rubric:
+    - { id: simple, check: The sausages are simple. No pears and no bones., fix: "Draw two circles of the same size first and connect them with one sweep on each side." }
+    - { id: centered, check: The center line cuts every band in half., fix: "Turn the page so that the center line points at you. Check left against right for each band." }
+    - { id: hook, check: The bands curve around at the edges., fix: "Draw the whole ellipse in the air and let only the front half touch the paper." }
+    - { id: degree, check: The degree changes along the form., fix: "Decide which end faces you before you start. Open the bands a little more with each step toward it." }
+  reflect: ["When did a sausage start to look solid to you?", "Which was harder, the outline or the bands?"]
+tutor:
+  welcome: "Today we wrap rubber bands around sausages. It sounds silly. In Part Two you will build animals out of them."
+  tips:
+    - "Put a real rubber band around a cucumber or your wrist. Turn it and look."
+    - "Ghost the whole ellipse, but let the pen touch only on the front."
+    - "If the outline is complicated, the bands cannot save it. Keep it simple."
+  mistakes:
+    - { sign: "The form looks flat although it has lines.", fix: "The lines end too abruptly at the outline. Let them hook around.", keywords: [flat, not round, hook, edge] }
+    - { sign: "The bands are crooked.", fix: "They have to cross the center line at a right angle. Where the sausage bends, the bands turn with it.", keywords: [crooked, tilted, slanted, lean, angle] }
+    - { sign: "Your sausages look like bones or pears.", fix: "Keep the ends small and equal, and the tube even. Draw it in one sweep.", keywords: [bone, pear, shape, uneven, blob] }
+  hints:
+    - about: getting the bands right
+      keywords: [band, contour, curve, ellipse, wrap]
+      ladder:
+        - "Imagine being an ant that walks once around the sausage. What path would it take?"
+        - "The path is an ellipse. The center line has to cut its narrow side in half. Which way is the narrow side here?"
+        - "At one point on the center line, draw a short line straight across it. That is the long direction of the ellipse. Ghost a full ellipse around it, open or thin depending on where you are. Then draw only the front half, a little past both edges."
+      review: concept
+  qa:
+    - { q: Will these lines be visible in real drawings?, keywords: [finished, real drawing, visible, final], a: "Rarely as lines. But stripes, folds, scales, hair and hatching all follow the same paths. You learn the path here and use it everywhere." }
+    - { q: Which side of the ellipse do I draw?, keywords: [which side, front, back, top, bottom], a: "The side that faces you. If you look at the form from above, the front halves are the lower curves. If you look from below, the upper ones." }
+  praise: ["I could pick that up. Well, you could.", "Round. That is all we wanted today, and it is a lot."]

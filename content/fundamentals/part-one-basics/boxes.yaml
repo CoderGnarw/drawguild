@@ -1,0 +1,80 @@
+quiz:
+  - type: choice
+    question: How many directions do the twelve edges of a box have?
+    options: [Two, Three, Four, Twelve]
+    answer: 1
+    why: Three groups with four edges each. Before you draw a line, ask which group it belongs to.
+  - type: choice
+    question: What is wrong with this box?
+    diagram: box-diverge
+    options: ["The right side: B is too short", "The left side: A is further away than C, yet longer", "The top is missing", "Nothing"]
+    answer: 1
+    why: Edges of one group come together with distance. Between C and A they spread, so the far edge ended up longer than the near one.
+  - type: order
+    question: Put the Y method in order.
+    items: [Draw three lines from the nearest corner, Close the first side, Close the other two sides, Draw the hidden edges to the back corner, Extend the edges to check them]
+    why: You build away from the viewer. The check comes last, so it cannot make you timid.
+  - type: truefalse
+    question: The hidden edges are a waste of time when you draw boxes.
+    answer: false
+    why: They show whether the box really works in space. They are your built-in check.
+  - type: choice
+    question: Your hidden lines miss each other by a few millimeters. What do you do?
+    options: [Erase and start over, Bend one line so that they meet, Note it and draw the next box]
+    answer: 2
+    why: Small misses are normal. A bent line hides the information. The next box teaches you more than repairing this one.
+homework:
+  title: Twenty boxes
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: Twenty boxes, freely turned
+      steps:
+        - Five per page, about as large as a matchbox or bigger.
+        - Y method, hidden lines included. Ghost every line.
+        - After each page, extend the edges in a second color, away from the viewer.
+        - Mark every group that spreads.
+    - kind: creative
+      title: A pile of parcels
+      steps:
+        - Draw six boxes of different sizes that lean on each other or stack up.
+        - Add tape, labels and dents if you like. The boxes come first.
+  rubric:
+    - { id: converge, check: "In most boxes, the edges of each group come together away from me.", fix: "Before each new line, look at the other lines of its group. Then aim it a hair further inward than feels right." }
+    - { id: through, check: I drew the hidden edges in all of them., fix: "Do five more with the back side. Without it, you do not know if they work." }
+    - { id: lines, check: The lines are confident and drawn only once., fix: "Boxes make people careful again. Rehearse each edge like a ghosted line. A smooth miss is better than a wobbly hit." }
+    - { id: checked, check: I checked every page with a second color., fix: "Do it now, even though it is tedious. This is where the learning happens. Without it, you repeat the same mistake twenty times." }
+    - { id: variety, check: The boxes face in many different directions., fix: "Start with a different Y. Make one arm very short: that side now points almost straight at you." }
+  reflect: ["Which group of edges spreads most often?", "Which angle did you avoid?"]
+tutor:
+  welcome: "If I could teach you only one thing, it would be this. Boxes. Lots of them."
+  tips:
+    - "Before each line ask: which three others run in the same direction?"
+    - "Bigger is easier. Tiny boxes hide mistakes, and you want to see them."
+    - "Check in a second color after each page, not after all twenty."
+    - "Shoeboxes are free models. Put one in front of you and turn it."
+  mistakes:
+    - { sign: "The far side is larger than the near one.", fix: "One group spreads. Extend its edges, find the odd one out, and aim it further inward next time.", keywords: [spread, diverge, larger, exploding, far side, back bigger] }
+    - { sign: "The back corner does not close.", fix: "A small gap is normal. For a large one, check the groups one by one. One line usually belongs to nobody.", keywords: [back corner, close, meet, gap, hidden] }
+    - { sign: "Your boxes look stretched, as if seen through a keyhole.", fix: "The edges come together too fast. Let them run nearly parallel. Strong convergence is for huge or very close things.", keywords: [stretched, distorted, extreme, too much, dramatic] }
+    - { sign: "Your box looks flat.", fix: "The angles in your Y are probably too small. All three have to be larger than 90 degrees.", keywords: [flat, y, angles, square] }
+  hints:
+    - about: which direction a line should take
+      keywords: [direction, which way, next line, angle, edge]
+      ladder:
+        - "Which group does this line belong to? Point at the other lines of that group."
+        - "They all aim at the same far-off point. Where would two of them meet if you extended them?"
+        - "Put your pen on the corner. Look at the two lines of the same group that are already there. Imagine them running on until they cross, somewhere off the page. Ghost toward that point, then draw only the part you need."
+      review: demo
+    - about: finding a mistake in a box
+      keywords: [wrong, mistake, looks off, weird, check]
+      ladder:
+        - "Do not look at the box. Look at one group of four edges at a time."
+        - "Extend all four away from the viewer. Do they come together, stay parallel, or spread?"
+        - "Take the group that spreads. Three of its lines usually agree, and one does not. That one is the culprit. Draw the same Y again on fresh paper, and change only that line."
+      review: think
+  qa:
+    - { q: Do I need vanishing points for this?, keywords: [vanishing point, horizon, perspective], a: "Not yet. For now it is enough that each group comes together. In Part Two you will learn where exactly the lines meet." }
+    - { q: How many boxes until I can do it?, keywords: [how many, until, enough], a: "After about 50, most people stop making the big mistakes. The box challenge has 100. You do not have to do it now, but I would be proud." }
+    - { q: Can I just use a 3D program?, keywords: [3d, blender, software, model], a: "Professionals use them, and they still understand boxes, because someone has to draw everything around the model. Learn to turn a box in your head first." }
+  praise: ["Those stand on their own. You have just learned the most useful thing in this school.", "Solid. Literally."]

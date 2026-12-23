@@ -1,0 +1,68 @@
+quiz:
+  - type: match
+    question: How do the values change?
+    pairs:
+      - { left: Box, right: They jump at the edges }
+      - { left: Cylinder, right: In stripes along the form }
+      - { left: Ball, right: In rings around the light }
+      - { left: Cone, right: In stripes that meet at the tip }
+    why: The values follow the way the surface turns.
+  - type: choice
+    question: Where do you use a hard edge?
+    options: [On the turning side of an egg, On the corner of a table, On a cheek]
+    answer: 1
+    why: The surface turns suddenly there. Hard form, hard edge.
+  - type: truefalse
+    question: You begin with the subtle halftones and do the shadow last.
+    answer: false
+    why: First the shadow as one even area. Then you have a dark to compare every halftone with.
+  - type: order
+    question: What is the order of work?
+    items: [Construct the form, Mark the border of the shadow, Fill the shadow evenly, Add the halftones, Adjust the edges, Set the highlight]
+    why: Large decisions first. The highlight is a full stop at the end of the sentence.
+homework:
+  title: Four forms, two techniques
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: Box, cylinder, ball and cone in pencil
+      steps:
+        - All with the same light. At least as big as your fist.
+        - Use the whole scale from one to five.
+    - kind: drill
+      title: The same four with a pen
+      steps:
+        - Hatching only. No filling in, no blending.
+    - kind: creative
+      title: A rocket, a castle or a snowman
+      steps:
+        - Built from these four forms and shaded with one light.
+  rubric:
+    - { id: scale, check: "The drawing has real white, real dark and something in between.", fix: "Lay your value scale next to it. The missing number is usually five." }
+    - { id: edges, check: "The edges of the box are hard, those of the ball are soft.", fix: "Go over the edge of the box with a sharp pencil. On the ball, put one more layer across the border." }
+    - { id: follow, check: The strokes help the form and do not fight it., fix: "Pick one direction for each form. Around it, along it, or the same for all of them." }
+    - { id: same, check: All shadows agree on one light., fix: "Draw the arrow, then check form by form. The cone is often the odd one out." }
+  reflect: ["Which form was hardest to shade?", "Pencil or pen: which one suits you better, and why?"]
+tutor:
+  welcome: "Put the smudging finger away. You will not need it today."
+  tips:
+    - "Fill the shadow first, evenly and boringly. The rest is then nearly easy."
+    - "Three edges: hard, firm, soft. Use all of them, every time."
+    - "Put a sheet of paper under your hand. It keeps the grey where it belongs."
+  mistakes:
+    - { sign: "Everything looks like wax.", fix: "All of your edges are soft. Sharpen the ones where the form turns suddenly and where shadows are cast.", keywords: [wax, soft, blurry, plastic, soap, smooth] }
+    - { sign: "Black outlines around the shaded form.", fix: "Let the values do the separating. On the light side, darken the background a little instead of drawing a line.", keywords: [outline, line around, contour, border] }
+    - { sign: "The hatching looks chaotic.", fix: "One direction per layer, the same spacing, quick strokes. Do a stamp-sized patch first, for practice.", keywords: [hatching, chaotic, messy, lines, cross] }
+  hints:
+    - about: making smooth transitions
+      keywords: [smooth, transition, gradient, blend, soft]
+      ladder:
+        - "Where does your transition jump? Find the exact spot."
+        - "Do not make the light part darker. Work on the border: one light layer that covers both sides of it."
+        - "From dark to light in five passes: first pass over the whole area. The second stops one fifth earlier, the third two fifths earlier, and so on. Pressure stays the same all the time. You get five even steps, and with a last light pass over everything they melt together."
+      review: demo
+  qa:
+    - { q: Which pencils do I need?, keywords: [pencil, grade, hb, 4b, 2b], a: "An HB for the construction and the light tones, a 4B for the darks. Two are enough. If you want a third one, take a 2B." }
+    - { q: In which direction should I hatch?, keywords: [direction, hatch, which way, strokes], a: "Either always the same, which looks calm, or along the form, which looks round. Decide on one for each drawing." }
+    - { q: How do I do that on a tablet?, keywords: [tablet, digital, brush, soft brush, airbrush], a: "Use a hard brush and pick five greys. Lay them next to each other. Then soften only the edges that need it. The airbrush is a trap, because it makes everything wax." }
+  praise: ["Hard where it should be hard, soft where it should be soft. That is craft.", "Four forms, one light, no wax. Excellent."]
