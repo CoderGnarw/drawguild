@@ -42,7 +42,7 @@ Open <http://localhost:3000>. No settings needed. To write in the community loca
 
 ## Put it online
 
-**Vercel, free plan.** Import the repository and deploy. There is nothing to configure: the framework is detected, and the school works without any environment variables.
+**Vercel, free plan.** Import the repository and deploy. There is nothing to configure: `vercel.json` names the framework, and the school works without any environment variables.
 
 The community needs a few extra steps, because Vercel has no permanent disk. There, posts are kept as GitHub issues.
 
