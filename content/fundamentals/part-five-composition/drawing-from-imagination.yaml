@@ -1,0 +1,60 @@
+quiz:
+  - type: truefalse
+    question: Artists with a good imagination do not need references.
+    answer: false
+    why: They have looked at more than others, and they still look things up all the time.
+  - type: order
+    question: What is the order of the memory exercise?
+    items: [Look and describe how it is built, Cover the object, Draw from memory, Compare and correct, Draw it again]
+    why: The comparison shows you the gap. The second attempt closes it.
+  - type: choice
+    question: What helps you most to remember an object?
+    options: [Copying its outline exactly, Understanding which forms it is made of, Taking many photos of it]
+    answer: 1
+    why: A form can be turned and changed in your head. An outline cannot.
+  - type: choice
+    question: What makes an invented creature believable?
+    options: [As many spikes as possible, Parts that work as they do in real animals, That nobody has seen anything like it]
+    answer: 1
+    why: Real joints, real skin, real weight. Then you can get away with any amount of nonsense.
+homework:
+  title: Three things that do not exist
+  minutes: 75
+  tasks:
+    - kind: drill
+      title: A week of looking
+      steps:
+        - One object a day. Look, cover, draw, compare. Ten minutes.
+    - kind: creative
+      title: Three combinations
+      steps:
+        - Use the slot machine for each. Six thumbnails, then build the best one.
+        - Add two details from real references to each of them.
+  rubric:
+    - { id: compare, check: I corrected my memory drawings in a second color., fix: "Do it now for the last one. Without the comparison you only practice the mistake." }
+    - { id: works, check: "My inventions could work: joints bend, things stand.", fix: "Ask how it moves, eats, or is switched on. Fix the first thing that has no answer." }
+    - { id: real, check: Each one has details from a real reference., fix: "Look at two photos and take over one detail from each. It makes a bigger difference than an hour of ornaments." }
+    - { id: sizes, check: It has big and medium and small forms., fix: "Squint. If everything is the same size, make the largest form larger and leave some small ones out." }
+  reflect: ["What did you believe you knew, and did not?", "Which of the three deserves a second picture?"]
+tutor:
+  welcome: "An empty page is not the problem. An empty cupboard is. Let us fill it."
+  tips:
+    - "Keep a small book in your pocket. One object a day, badly drawn, well observed."
+    - "If you have no ideas, use two words and a die. Limits help."
+    - "Draw what you know better than others. That is where your originality lives."
+  mistakes:
+    - { sign: "It looks like a copy of something famous.", fix: "Go back to the source. Real animals and real machines, and not other people’s versions of them.", keywords: [copy, cliche, like everyone, unoriginal, famous] }
+    - { sign: "It falls apart into details.", fix: "Start again with three simple forms. If the big shape is interesting, you need few details.", keywords: [details, messy, chaos, falls apart] }
+    - { sign: "You have no ideas.", fix: "Do not wait for one. Six animals, six objects, a die. Off you go.", keywords: [no ideas, blank, empty, stuck, inspiration] }
+  hints:
+    - about: combining two things
+      keywords: [combine, mix, idea, invent, creature, design]
+      ladder:
+        - "Which large shape do the two have in common?"
+        - "Where could one of them take over the job of a part of the other?"
+        - "Snail and lamp. In common: a dome. The shell carries, the lampshade covers. So the shade becomes the shell. The feelers glow at the tips instead of having eyes. The slime trail becomes the cable, with a plug at its end. Three decisions, each with a reason, and nobody has seen it before."
+      review: demo
+  qa:
+    - { q: "Is it bad if I cannot see pictures in my head?", keywords: [see, mind, aphantasia, picture in head, visualize], a: "No. Some professionals cannot either. They think on paper: sketch, look, change. The thumbnail is their inner eye." }
+    - { q: May I use the ideas of others?, keywords: [inspiration, steal, others, ideas, style], a: "Take one thing each from many people, and mix it with what you have observed yourself. Taking everything from one person is a copy." }
+  praise: ["I have never seen that before, and I believe every part of it.", "Your cupboard is filling up. Keep looking."]

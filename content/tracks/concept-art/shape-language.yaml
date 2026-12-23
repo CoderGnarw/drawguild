@@ -1,0 +1,59 @@
+quiz:
+  - type: match
+    question: What does the shape say?
+    pairs:
+      - { left: Circle, right: Friendly and harmless }
+      - { left: Square, right: Strong and reliable }
+      - { left: Triangle, right: Fast and dangerous }
+    why: We know these from nature and from things around us. Designers use what we already feel.
+  - type: choice
+    question: What does the silhouette test check?
+    options: [Whether the anatomy is right, Whether a character is readable without details, Whether the colors match]
+    answer: 1
+    why: The black outline is what we see first and from furthest away.
+  - type: truefalse
+    question: A character should be made of only one basic shape.
+    answer: false
+    why: One should lead. A second one in a small dose makes the character more interesting.
+homework:
+  title: Design a character
+  minutes: 90
+  tasks:
+    - kind: drill
+      title: Twenty silhouettes
+      steps:
+        - One job, for example lighthouse keeper, thief or baker. Twenty versions, thumb-sized, black.
+        - One minute each. The strange ones usually begin at number ten.
+    - kind: creative
+      title: One character sheet
+      steps:
+        - Work out the best one. Front view, one pose in action, one object they always carry.
+        - Write three words about them next to it.
+  rubric:
+    - { id: read, check: "In solid black, we can tell who it is or what they do.", fix: "Move arms and tools away from the body, so that they stick out of the outline." }
+    - { id: lead, check: One basic shape clearly leads., fix: "Count the shapes. If they are balanced, replace half of the weaker ones." }
+    - { id: range, check: The twenty silhouettes are really different., fix: "Change the proportions brutally. Tiny head, giant coat, legs like stilts." }
+    - { id: words, check: Others describe the character with similar words., fix: "Ask someone for three words. If they do not fit yours, change the largest shape and not the details." }
+  reflect: ["Which number was the winner?", "Which shape do you always reach for?"]
+tutor:
+  welcome: "Before anyone sees the face, they have already decided. Let us use that."
+  tips:
+    - "Work with a marker or a fat brush. It makes details impossible."
+    - "Draw at least twenty. The first five are everybody’s."
+    - "Contradictions make characters. A mountain of a man with a tiny teacup."
+  mistakes:
+    - { sign: "The silhouette is a blob.", fix: "Everything important lies inside the outline. Turn the character, and bring hands and tools to the outside.", keywords: [blob, silhouette, unclear, unreadable] }
+    - { sign: "It looks generic.", fix: "Exaggerate one proportion until it feels wrong. Then go back by one step.", keywords: [generic, boring, normal, average] }
+    - { sign: "It is overloaded with details.", fix: "Cover the details. If the large shape is not interesting, no belt buckle will help.", keywords: [details, overloaded, too much, belts] }
+  hints:
+    - about: making a design say something
+      keywords: [design, character, shape, personality, idea]
+      ladder:
+        - "Give me three words about this character. Which one is the most important?"
+        - "Which basic shape fits that word? Make the body out of it."
+        - "'Patient, strict, secretly kind.' Strict is the most important: a square. Shoulders like a cupboard, coat like a door, square beard. Patient: heavy feet, broad stance. Secretly kind: one round thing, hidden, such as a small cat peeking out of the coat. Done. No details, and we already like them."
+      review: demo
+  qa:
+    - { q: "Does that work for places and machines, too?", keywords: [environment, building, vehicle, place, weapon, prop], a: "Yes. A friendly village has round roofs, a dark fortress is all spikes. Spaceships follow the same rules." }
+    - { q: Is it not a cliche?, keywords: [cliche, stereotype, obvious, always], a: "It is a common language. You can also use it to mislead people. A round, friendly villain is far more frightening once we find out." }
+  praise: ["Black on white, and I know who that is. Excellent.", "I would lend them money. Or run. Either way, the shape spoke."]

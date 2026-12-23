@@ -1,0 +1,66 @@
+quiz:
+  - type: truefalse
+    question: You need talent before it makes sense to start drawing.
+    answer: false
+    why: Some people start further ahead. Everybody who draws well got there by practicing. You can train both the seeing and the moving.
+  - type: match
+    question: Shape or form?
+    pairs:
+      - { left: A circle, right: "Shape: flat, only an outline" }
+      - { left: A ball with an equator line, right: "Form: round, it turns in space" }
+      - { left: A square with depth and three visible sides, right: "Form: a box" }
+    why: A shape lives on the paper. A form seems to sit inside it.
+  - type: choice
+    question: You draw a face and something looks off, but you cannot say what. What does that tell you?
+    options: [You have no talent, Your eye is already better than your hand, You should stop drawing faces]
+    answer: 1
+    why: Seeing the mistake is the first half of fixing it. The hand follows with practice.
+  - type: choice
+    question: How should you split your drawing time?
+    options: [Only exercises until you are good, Only things you enjoy, Half exercises and half drawing for fun]
+    answer: 2
+    why: Exercises build the skill. Drawing for fun is the reason to have it, and it keeps you going.
+homework:
+  title: Your day-one drawing
+  minutes: 20
+  tasks:
+    - kind: creative
+      title: Draw three things from memory
+      steps:
+        - A cup, a chair and your own hand. Five minutes each, no erasing.
+        - Do not look anything up. This is a snapshot of where you are today.
+        - Write the date on the page. Then keep it. You will want it in six months.
+    - kind: drill
+      title: Five balls, five boxes
+      steps:
+        - Turn five circles into balls with two curved lines each.
+        - Turn five squares into boxes.
+  rubric:
+    - { id: finished, check: All three things are on paper and finished., fix: "Unfinished usually means you started judging halfway. Set a timer for five minutes and keep the pen moving until it rings." }
+    - { id: dated, check: The page has today’s date on it., fix: "Write it on now. An old drawing without a date is just an old drawing. With a date it is proof." }
+    - { id: balls, check: The balls look round and not like targets., fix: "The two lines have to curve. Straight lines cut the circle flat like a pie. Imagine drawing on an orange." }
+    - { id: kind, check: You did not throw any of it away., fix: "Take it back out of the bin. Everyone’s first page looks like that. The people who improve are the ones who kept going after it." }
+  reflect: ["Which of the three was hardest, and what exactly was hard about it?", "What do you want to be able to draw in a year?"]
+tutor:
+  welcome: "Good, you started. That already puts you ahead of everyone who only talks about it."
+  tips:
+    - "Draw the three objects before you read any further. You can only take a day-one snapshot on day one."
+    - "Do not show your first page to people who will be 'honest'. Show it to yourself, in six months."
+    - "Short and often wins. Fifteen minutes a day beats three hours on Sunday."
+  mistakes:
+    - { sign: "Your ball looks flat.", fix: "The lines across it are too straight. Let them bulge, like rubber bands around an orange.", keywords: [flat, ball, circle, target, round] }
+    - { sign: "Your box looks twisted.", fix: "Check the connecting lines. All of them should run in the same direction.", keywords: [box, twisted, square, crooked] }
+    - { sign: "You compare yourself with others.", fix: "You are comparing your first page with someone’s thousandth. Compare it with your own page from last month.", keywords: [compare, others, everyone better, instagram, talent] }
+  hints:
+    - about: turning shapes into forms
+      keywords: [ball, form, box, volume, depth]
+      ladder:
+        - "What could you add inside the circle that would only make sense on a round thing?"
+        - "Think of a globe. It has lines on it. Which way do they bend, and why?"
+        - "Draw the circle. Start on its left edge, sag down through the middle, end on the right edge at the same height. Then do the same from top to bottom. Both lines curve, both end on the outline."
+      review: demo
+  qa:
+    - { q: Am I too old to start?, keywords: [old, age, late, too late], a: "No. As an adult you can understand why something works and practice it on purpose, and that saves a lot of time. What children do better is not caring about bad drawings. Copy that." }
+    - { q: How long until I am good?, keywords: [how long, months, years, good], a: "With half an hour a day, most people see a clear difference after two or three months. Simple things look solid after about half a year. 'Good' keeps moving away as you get closer. That is normal, and also the fun part." }
+    - { q: Can I skip the basics?, keywords: [skip, basics, boring, already know], a: "Nothing is locked here, so you can go anywhere. But try the line lesson for ten minutes first. If you find it easy, you lose ten minutes. Most people who skip it come back." }
+  praise: ["You have a day-one drawing. Most people never make one.", "Good start. Same time tomorrow?"]

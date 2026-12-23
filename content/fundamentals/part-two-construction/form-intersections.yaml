@@ -1,0 +1,69 @@
+quiz:
+  - type: match
+    question: What kind of seam is it?
+    pairs:
+      - { left: Box meets box, right: "Straight lines, with corners at the edges" }
+      - { left: Cylinder stands on a table, right: An ellipse }
+      - { left: Cylinder runs into another cylinder, right: A curve that bends like a saddle }
+    why: Flat and flat is straight, flat and round is a curve, round and round bends in space.
+  - type: truefalse
+    question: The seam lies on both surfaces at once.
+    answer: true
+    why: It belongs to neither form alone. That is what holds the two together.
+  - type: choice
+    question: Your seam crosses the edge of a box. What must happen there?
+    options: [It continues smoothly, It gets a corner, It stops]
+    answer: 1
+    why: The surface changes direction at the edge, and the line on it does too.
+  - type: choice
+    question: You are not sure where the seam runs. What is the best thing to do?
+    options: [Leave it out, Sketch it lightly and vaguely, "Decide, and draw it clearly", Look for the solution online]
+    answer: 2
+    why: A clear wrong answer can be checked and corrected. A vague one cannot.
+homework:
+  title: Two pages of collisions
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: Page one, boxes and one other form
+      steps:
+        - Eight pairs. Box with box, box with cylinder, box with ball.
+        - Both forms complete, the seam in a second color.
+        - In at least three of them, the seam crosses an edge.
+    - kind: drill
+      title: Page two, a cluster
+      steps:
+        - Six to eight forms that all push into each other. Similar size, nothing very long.
+        - Find as many seams as you can. Leave the rest.
+    - kind: creative
+      title: A robot made of collisions
+      steps:
+        - At least seven forms, each one pushed into its neighbor.
+  rubric:
+    - { id: complete, check: "Both forms were drawn completely, with hidden sides.", fix: "You cannot find a seam on a side that you have not drawn. Do four more pairs, see-through." }
+    - { id: corner, check: "Where a seam crosses an edge, it has a corner.", fix: "Go through your pairs and mark each crossing. No corner? Redraw the seam as two separate lines, one per side." }
+    - { id: clear, check: I drew my seams firmly even when unsure., fix: "Pick the vaguest three and decide. Then compare them with the lab." }
+    - { id: one, check: "They look like one solid thing, not like stacked paper.", fix: "Leave out the lines of each form inside the other one. Go over the seam a little thicker." }
+  reflect: ["Which pair made it click, or which one refuses to?", "How sure were you, from one to five? Look again in a month."]
+tutor:
+  welcome: "This one hurts a little. In the head. That is where it is working."
+  tips:
+    - "It is meant to be confusing. Do two pages, move on, and come back in a month."
+    - "Cut a potato. Then press a box corner into some clay. Seams are easier to hold than to imagine."
+    - "Keep the forms similar in size, and avoid long thin ones. They make everything harder."
+  mistakes:
+    - { sign: "The forms look stacked and not joined.", fix: "Remove the part of each form that lies inside the other one, and make the seam a bit bolder.", keywords: [stacked, paper, flat, cut out, overlap] }
+    - { sign: "Your seam ignores the edge of the box.", fix: "Treat each side of the box separately. One line on the top, one on the front, meeting at the edge.", keywords: [edge, corner, smooth, ignore] }
+    - { sign: "You are completely lost.", fix: "Normal. Go back to one box and one cylinder standing on top. Then push it over the edge, bit by bit, in the lab.", keywords: [lost, confused, understand, hard, difficult, do not get] }
+  hints:
+    - about: finding the seam
+      keywords: [seam, intersection, where, line, find]
+      ladder:
+        - "Look at only one side of the box. Does the other form touch it at all?"
+        - "If it does: is the other form flat or round at this spot? Straight line or curve?"
+        - "A cylinder lies halfway in the edge of a box. Top side: flat meets round along the length of the cylinder, so two straight lines. Front side: the cylinder is cut across, so a piece of an ellipse. Draw both parts and let them meet exactly on the edge. That is the full seam."
+      review: demo
+  qa:
+    - { q: Do I need this for characters?, keywords: [character, people, figure, manga, need], a: "Yes, more than you think. A neck goes into a chest, a sleeve around an arm, an ear into a skull. Characters whose parts merely overlap look like paper dolls." }
+    - { q: Is there a formula for the seam?, keywords: [formula, exact, math, correct, calculate], a: "There is one, and 3D programs calculate it. In a drawing it is enough that it looks convincing. You need the right kind of line in about the right place." }
+  praise: ["Those are joined. You could not pull them apart.", "You stayed with the hardest exercise in Part Two. Respect."]

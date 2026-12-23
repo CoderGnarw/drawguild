@@ -1,0 +1,68 @@
+quiz:
+  - type: choice
+    question: Circles come out as ovals on your screen. Which setting do you check?
+    options: [Brush size, Tablet mapping or proportions, Screen brightness, Layer opacity]
+    answer: 1
+    why: The tablet area and the screen have different proportions, so everything gets stretched.
+  - type: order
+    question: What is the right order for a new pen tablet?
+    items: [Remove old tablet drivers, Install the driver for your model and restart, Match the tablet area to the screen, Adjust the pressure curve, Draw a page of test lines]
+    why: Each step depends on the one before. There is no point in tuning pressure with the wrong driver.
+  - type: truefalse
+    question: You should turn the stabilizer off for line exercises.
+    answer: true
+    why: It does the exercise for you. For finished work, use it if you like.
+  - type: match
+    question: Match the word with what it does.
+    pairs:
+      - { left: Driver, right: Lets the computer understand the pen }
+      - { left: Pressure curve, right: Decides how hard you press for a dark line }
+      - { left: Layer, right: A clear sheet you can draw on separately }
+      - { left: Opacity, right: How see-through something is }
+    why: These four words cover most of what a beginner needs in any program.
+homework:
+  title: An honest tablet
+  minutes: 30
+  tasks:
+    - kind: drill
+      title: The coin test and the feather test
+      steps:
+        - Trace a coin in all four corners of the tablet and in the middle. All five must come out round.
+        - Draw 20 lines that start as light as a feather, get heavy, and end light.
+        - Change one setting at a time and note down what you changed.
+    - kind: creative
+      title: Sketch and ink one small thing
+      steps:
+        - Pick something on your desk. Sketch it loosely in blue.
+        - Lower the opacity of that layer, add a new one, and draw it cleanly on top.
+        - Export it as a PNG.
+  rubric:
+    - { id: round, check: Circles are round everywhere on the tablet., fix: "Turn on 'force proportions' in the driver. If it still fails, check that the tablet is mapped to one monitor and not to two." }
+    - { id: light, check: Light strokes show up without pressing., fix: "Make the pressure curve softer: lift its middle. Your hand should be able to do this for an hour without getting tired." }
+    - { id: stabilizer, check: The stabilizer is off., fix: "In Krita it is in the tool options of the brush, under 'Brush Smoothing'. Set it to 'None'. Other apps call it smoothing or stabilizer." }
+    - { id: layers, check: "Sketch and clean lines are on two different layers.", fix: "Look which layer is highlighted before every stroke. Everybody draws on the wrong one. Undo, switch, go on." }
+  reflect: ["Which setting made the biggest difference?", "How did it feel to look at the screen instead of your hand?"]
+tutor:
+  welcome: "A tablet with bad settings feels like drawing with a sausage. Let us rule that out before you blame yourself."
+  tips:
+    - "Change one setting at a time. Otherwise you never find out which one helped."
+    - "Write down your settings. Updates like to eat them."
+    - "One brush is enough for a month. A hard round one with pressure for size."
+  mistakes:
+    - { sign: "Light strokes disappear.", fix: "The pressure curve is too firm. Make it softer until a feather touch leaves a line.", keywords: [light strokes, disappear, press hard, thin, pressure] }
+    - { sign: "The pen draws in the wrong place.", fix: "Most likely the tablet is mapped to two monitors. Map it to one, or recalibrate the pen if you draw on a screen.", keywords: [offset, wrong place, cursor, monitor, calibrate] }
+    - { sign: "There is no pressure at all.", fix: "Check the driver first, then the program. In Krita on Windows, switch the tablet input setting between 'WinTab' and 'Windows Ink' and restart it.", keywords: [no pressure, same thickness, windows ink, wintab] }
+    - { sign: "A little circle appears when you pause.", fix: "That is the press-and-hold right-click of Windows. Turn it off in the Pen settings.", keywords: [circle appears, ring, right click, press and hold] }
+  hints:
+    - about: getting used to looking at the screen
+      keywords: [screen, coordination, looking, weird, strange, used to]
+      ladder:
+        - "Do not draw yet. Move the pen over the tablet and follow the cursor with your eyes."
+        - "Put a dot on the screen, look away, look back, and try to land on it at the first attempt. Do that thirty times."
+        - "Put five dots in a circle. Go round, touching each one, in a steady rhythm, for one minute. Then the other way. Do it before each session. After a week you will not think about it any more."
+      review: practice
+  qa:
+    - { q: Is Krita good enough?, keywords: [krita, photoshop, clip studio, procreate, good enough], a: "Yes. Professionals use it. Everything in this school works in Krita, and nothing here needs a paid program." }
+    - { q: Can I use a mouse?, keywords: [mouse, no tablet], a: "For the quizzes and labs, yes. For drawing, please use paper. A mouse moves from the wrist and has no pressure, and it teaches your arm the wrong things." }
+    - { q: Do I need a screen tablet?, keywords: [screen tablet, display, expensive tablet], a: "No. A small screenless one is fine for years. Your hands learn it in a week or two." }
+  praise: ["Honest circles, honest pressure. Now the mistakes are really yours, and that means you can fix them.", "Set up. Do not touch the settings for a month."]

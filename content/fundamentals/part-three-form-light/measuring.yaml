@@ -1,0 +1,61 @@
+quiz:
+  - type: choice
+    question: Which question helps with proportions?
+    options: ["How many centimeters is it?", "How many times does this fit into that?", "Does it look nice?"]
+    answer: 1
+    why: You compare. Then the size of your drawing does not matter.
+  - type: truefalse
+    question: While measuring with a pencil, you may bend your arm.
+    answer: false
+    why: Then the distance changes, and your unit with it. Straight arm, one eye closed.
+  - type: choice
+    question: What is negative space?
+    options: [A mistake, The empty shape between and around things, The shadow]
+    answer: 1
+    why: It has no name, so you draw what you see and not what you know.
+  - type: order
+    question: What is the order of a block-in?
+    items: [Mark the outer limits, Choose a unit and compare, Large shapes with straight lines, Check angles and gaps, Curves and details]
+    why: The large sizes carry everything. Details on a wrong base are lost work.
+homework:
+  title: Measured, not guessed
+  minutes: 50
+  tasks:
+    - kind: drill
+      title: Two objects, three times
+      steps:
+        - First without measuring. Then with measuring. Then from another side, again with measuring.
+        - Write your comparisons at the edge, for example "bottle is 3 cups high".
+    - kind: creative
+      title: A chair with a personality
+      steps:
+        - Draw a real chair using only the gaps.
+        - Then add what tells us who usually sits in it.
+  rubric:
+    - { id: compare, check: I wrote down at least three comparisons., fix: "Do it now for the last drawing and check it. The differences show you where you were guessing." }
+    - { id: limits, check: The drawing fits on the page without squeezing., fix: "Set the four outer marks first, and do not cross them." }
+    - { id: angles, check: "The slanted lines match the model.", fix: "Lay the pencil along the real edge, then move it over to the paper. Compare with the edge of the page." }
+    - { id: gaps, check: "The empty shapes match, too.", fix: "Pick the largest gap and compare its height with its width. Correct the things around it, not the gap." }
+  reflect: ["How large was the difference between the guessed and the measured drawing?", "What do you always draw too large?"]
+tutor:
+  welcome: "One eye closed, arm straight. Yes, you look like a cartoon. It works."
+  tips:
+    - "Measure large things first. Nobody needs the exact width of a button on a wrong jacket."
+    - "Use a boring part as your unit. You are more honest with boring parts."
+    - "Check twice with a different unit. If both agree, you may relax."
+  mistakes:
+    - { sign: "Your drawing runs off the page.", fix: "Mark the four outer limits before the first line and stay inside.", keywords: [off the page, too big, no space, runs out, fit] }
+    - { sign: "Measurements never agree.", fix: "Your arm bends, or you move your head. Lean back, straight arm, always the same eye.", keywords: [agree, different, measure, inconsistent, change] }
+    - { sign: "You measure everything and it gets stiff.", fix: "Three or four large comparisons are enough. Trust your eye for the rest.", keywords: [stiff, too much, everything, slow, mechanical] }
+  hints:
+    - about: getting proportions right
+      keywords: [proportion, too long, too short, size, ratio, wrong]
+      ladder:
+        - "What is the smallest clear length you can use as a unit?"
+        - "Count it in the model, then in your drawing. Which of the two numbers is larger?"
+        - "The cup is one unit wide. In reality the bottle is three and a half units high. In your drawing: two and a half. So the bottle needs one whole cup width more. Put the new upper mark there first, and only then draw the bottle again."
+      review: demo
+  qa:
+    - { q: Can I use a grid?, keywords: [grid, squares, transfer], a: "With a photo, yes, and it is an honest old method. It trains your eye less, though. Do both." }
+    - { q: Do I have to measure forever?, keywords: [forever, always, every time], a: "No. Your eye learns. After some months you will measure only when something feels wrong." }
+  praise: ["Those proportions hold. Your eye is getting honest.", "You measured the boring parts. Few people have the patience for that."]

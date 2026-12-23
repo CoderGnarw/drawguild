@@ -1,0 +1,54 @@
+quiz:
+  - type: choice
+    question: What happens to texture shapes near the edge of a ball?
+    options: [They get larger, They get narrower and move closer together, They stay the same]
+    answer: 1
+    why: You see them from the side there. This squeezing makes the ball look round.
+  - type: truefalse
+    question: A natural texture has shapes of different sizes.
+    answer: true
+    why: A few large ones, some medium ones, many small ones. Even sizes look like a printed pattern.
+  - type: order
+    question: What is the order for one texture?
+    items: [Choose a real surface, Light it from the side, Copy the shadow shapes, Write down what is typical, Wrap it around a form]
+    why: You understand it first and use it afterward.
+homework:
+  title: Twelve textures
+  minutes: 540
+  tasks:
+    - kind: drill
+      title: Twelve studies, each as large as a playing card
+      steps:
+        - At least eight from real things, up to four from photos.
+        - Shadow shapes only. Three words of description under each one.
+    - kind: creative
+      title: Twelve forms wearing them
+      steps:
+        - A sausage, a ball or a cylinder next to every study.
+        - Two of them may be nonsense. A furry teapot is a very good idea.
+  rubric:
+    - { id: twelve, check: All twelve have a study and a form., fix: "This challenge takes weeks. Hand in when you have them all. Two a week is a fine pace." }
+    - { id: shapes, check: I used shadow shapes and no outlines., fix: "Pick the one with the most lines and do it again with a thick marker." }
+    - { id: wrap, check: "On the forms, the texture gets narrower toward the edge.", fix: "Draw contour lines first. Then the squeezing happens almost by itself." }
+    - { id: rest, check: I left some areas empty., fix: "Cover part of the texture with white, or draw one more in which a third of the surface stays bare." }
+  reflect: ["Which texture was easier than expected, and which harder?", "What do you look at differently now?"]
+tutor:
+  welcome: "Twelve textures. By the fourth one you will be staring at tree bark in public."
+  tips:
+    - "Two a week. Texture needs patience, and patience runs out."
+    - "Smooth things count, too. A spoon is a texture made of reflections."
+    - "Take a photo of the light. The sun moves, your bread dries out."
+  mistakes:
+    - { sign: "The texture on the form looks flat.", fix: "The shapes have to narrow and crowd together near the outline. Follow your contour lines.", keywords: [flat, form, wrap, edge, sticker] }
+    - { sign: "You draw from memory after a while.", fix: "Pen down, look up. If the shapes begin to repeat, you have stopped looking.", keywords: [memory, repeat, same, pattern] }
+  hints:
+    - about: wrapping texture around a form
+      keywords: [wrap, form, round, sausage, edge]
+      ladder:
+        - "Imagine printing the texture on a stretchy sleeve and pulling it over the form. What happens at the edge?"
+        - "Everything becomes narrower there, and the gaps close. In the middle it stays as wide as in your study."
+        - "Draw five contour lines on the sausage. In the center strip, use shapes as in your study. One strip further out, make them half as wide. At the outline, only thin slivers. Finish with a few that break the outline."
+      review: demo
+  qa:
+    - { q: May I use photos?, keywords: [photo, picture, internet], a: "For up to four. Take large, sharp ones with light from the side. A real thing is better, because you can move the lamp." }
+  praise: ["Twelve surfaces, twelve small lessons in looking. You will never see a loaf of bread the same way again.", "Patience like that is rare. Well done."]

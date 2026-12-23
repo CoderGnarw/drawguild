@@ -1,0 +1,63 @@
+quiz:
+  - type: match
+    question: What do these words describe?
+    pairs:
+      - { left: Hue, right: The name of the color }
+      - { left: Value, right: How light or dark it is }
+      - { left: Saturation, right: How intense it is }
+    why: With these three, you can describe any color and correct it on purpose.
+  - type: choice
+    question: Brick and fire-engine red have the same hue. What is different?
+    options: [Mostly the saturation, Nothing, Only the material]
+    answer: 0
+    why: Brick is much greyer. And usually a little darker as well.
+  - type: choice
+    question: Which of the three dials matters most if a picture should be readable?
+    options: [Hue, Value, Saturation]
+    answer: 1
+    why: That is why black-and-white photos work. Only value is left, and we recognize everything.
+  - type: truefalse
+    question: Black is the best way to make a color darker.
+    answer: false
+    why: It often makes colors dirty and lifeless. A darker neighbor or a bit of the complementary color usually looks better.
+homework:
+  title: Few colors, good values
+  minutes: 90
+  tasks:
+    - kind: drill
+      title: Ten colors from life
+      steps:
+        - Mix ten colors you see at home. Write the correction next to each one, for example 'too bright, a bit more violet'.
+    - kind: creative
+      title: A small still life with three colors
+      steps:
+        - Two or three objects, one lamp. Three paints plus white, or three hues in your software.
+        - Value sketch in grey first, then color over it.
+        - One single spot may be really bright.
+  rubric:
+    - { id: values, check: The picture works in black and white., fix: "Photograph it and take out the color. Where two things melt together, make one of them lighter or darker." }
+    - { id: quiet, check: Most areas are quiet and one is loud., fix: "Mix a little of the complementary color into the large areas. The bright spot will start to shine without being touched." }
+    - { id: shadow, check: "The shadows have a color, and are not simply black.", fix: "Move the hue toward its darker neighbor and lower the value. Then compare it with the light side." }
+  reflect: ["Which dial do you get wrong most often?", "Which color surprised you, once you really looked?"]
+tutor:
+  welcome: "Three dials. You turn them one at a time. That is the whole secret."
+  tips:
+    - "When a color is off, ask which of the three it is. Correct only that one."
+    - "Test every mix on a scrap next to its neighbor. On its own, a color lies."
+    - "Look at your picture in black and white every ten minutes."
+  mistakes:
+    - { sign: "Your colors turn to mud.", fix: "You are mixing too many paints. Use two, at most three, and clean the brush in between.", keywords: [mud, brown, dirty, muddy, grey] }
+    - { sign: "Everything shouts.", fix: "Lower the saturation on two thirds of the picture. Then decide what may stay loud.", keywords: [too bright, colorful, garish, loud, neon] }
+    - { sign: "The colors are right, but it looks flat.", fix: "The values are too close together. Take the color out and check.", keywords: [flat, values, dull, depth] }
+  hints:
+    - about: mixing a certain color
+      keywords: [mix, match, color, right color, skin, find]
+      ladder:
+        - "Forget the name of the thing. Is the patch lighter or darker than its neighbor?"
+        - "Now the hue: which way does it lean, warmer or cooler? And how grey is it, honestly?"
+        - "A grey-green stone. Value: medium. Hue: green, leaning toward blue. Saturation: very low. So: blue and a little yellow give green. Then a tiny bit of red, because it lies opposite and takes away the intensity. White, until the value fits. Place a patch and compare. Still too green? One more touch of red, nothing else."
+      review: demo
+  qa:
+    - { q: What are complementary colors?, keywords: [complementary, opposite, complement], a: "Two colors that lie opposite each other on the wheel, such as red and green. Mixed, they take away each other’s intensity. Side by side, they make each other shine." }
+    - { q: Which paints do I need?, keywords: [paints, buy, which colors, set, palette], a: "A warm and a cool version each of yellow, red and blue, plus white. To begin with, one of each will do. The equipment guide on paint tells you more." }
+  praise: ["Quiet everywhere, and then that one spot. Lovely.", "The shadow has a color. You looked. I am pleased."]

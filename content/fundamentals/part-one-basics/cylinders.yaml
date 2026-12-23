@@ -1,0 +1,63 @@
+quiz:
+  - type: choice
+    question: What is wrong with this cylinder?
+    diagram: cylinder-end-mistake
+    options: [The sides come together, The far end is thinner and should be rounder, The far end is smaller, It is too long]
+    answer: 1
+    why: Smaller is right, thinner is not. You look at the far end more directly, so its ellipse opens up a little.
+  - type: choice
+    question: Which end of a cylinder has the more open ellipse?
+    options: [The end closer to you, The end further away, Both have the same]
+    answer: 1
+    why: You look at the far end more directly, so it opens up a little more. It is also smaller.
+  - type: order
+    question: Put the steps in order.
+    items: [Draw the axis, Draw the near ellipse, Draw the far ellipse, Connect the widest points, Check the minor axes in a second color]
+    why: The axis comes first because everything else depends on it.
+  - type: truefalse
+    question: A cylinder that points at you has short sides and wide ellipses.
+    answer: true
+    why: The more you look into it, the wider the ellipses open and the shorter the sides get.
+homework:
+  title: Fifteen cylinders and one still life
+  minutes: 45
+  tasks:
+    - kind: drill
+      title: Fifteen cylinders
+      steps:
+        - Axis first, every time.
+        - Five from the side, five at an angle, five pointing nearly at you.
+        - Mark the minor axes in a second color afterward.
+    - kind: creative
+      title: Everything round in your kitchen
+      steps:
+        - Pick three cylindrical things. A can, a glass, a roll of paper.
+        - Lay one of them on its side. Draw all three as simple cylinders first, details later.
+  rubric:
+    - { id: axis, check: The minor axes lie on the axis of the cylinder., fix: "Draw the axis longer, so that it sticks out at both ends. Then turn the page until it points straight up, and draw the ellipses lying flat." }
+    - { id: ends, check: The far end is smaller and a bit rounder., fix: "Exaggerate it for five cylinders. After that, take half of it back." }
+    - { id: sides, check: The sides touch the ellipses without a corner., fix: "Let the line leave the ellipse in the direction in which the curve is already moving at its widest point." }
+    - { id: foreshortened, check: At least three cylinders point toward me and look believable., fix: "Bring the two ends closer than feels right, and let them overlap." }
+  reflect: ["Which angle gave you the most trouble?", "What looked wrong while you drew it, and right at the end?"]
+tutor:
+  welcome: "Axis first. If you remember nothing else today, remember that."
+  tips:
+    - "Turn the page until the axis points straight up. Now both ends are easy ellipses that lie flat."
+    - "A toilet roll is the best model there is. You can look through it."
+    - "Exaggerate the difference between the ends for a while. Subtle comes later."
+  mistakes:
+    - { sign: "One end looks tilted.", fix: "It does not agree with the axis. Mark its minor axis and compare the two directions.", keywords: [tilted, crooked, leaning, broken, end] }
+    - { sign: "The cylinder looks bent or like a horn.", fix: "The sides come together too fast, or the ends differ too much. A little is enough.", keywords: [horn, cone, bent, converge] }
+    - { sign: "There is a corner where the side meets the end.", fix: "You connected the wrong points. Go to the widest part of the ellipse.", keywords: [corner, connect, join, side, touch] }
+  hints:
+    - about: getting the ends to match
+      keywords: [ends, ellipse, tilt, match, axis]
+      ladder:
+        - "Where does your axis go through this ellipse? Through the narrow or the wide side?"
+        - "Imagine a wheel on that axle. Would it run true, or would it wobble?"
+        - "Turn the page until the axis stands upright. Draw the near ellipse as a flat plate that the axis cuts exactly in half. Draw the second one above it, also lying flat, slightly smaller and rounder. Turn the page back. Both ends now agree."
+      review: demo
+  qa:
+    - { q: How much more open should the far end be?, keywords: [how much, degree, difference, open], a: "Only a little, for normal things. If you notice it at first glance, it is probably too much. It gets stronger if the cylinder is very long or very close to you." }
+    - { q: Are arms really cylinders?, keywords: [arm, leg, body, figure], a: "Simplified, yes. A forearm is a cylinder that gets thinner toward the wrist. If the cylinder is right, you can put the muscles on top. If it is wrong, muscles cannot save it." }
+  praise: ["The ends agree. That is the whole trick, and many people never notice it.", "Solid cylinders. Limbs, trees and rockets are now open to you."]

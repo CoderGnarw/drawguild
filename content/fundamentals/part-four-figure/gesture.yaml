@@ -1,0 +1,64 @@
+quiz:
+  - type: choice
+    question: What do you draw first in a gesture?
+    options: [The outline of the body, The line of action, The face, The hands]
+    answer: 1
+    why: One curve from the head into the leg that carries the weight. All other parts hang on it.
+  - type: truefalse
+    question: Shoulders and hips usually tilt in opposite directions when someone stands relaxed.
+    answer: true
+    why: One leg carries the weight, that hip rises, and the shoulders balance it out.
+  - type: choice
+    question: Why only thirty seconds?
+    options: [Because models get tired, Because it forces you to see the whole pose first, Because details are forbidden]
+    answer: 1
+    why: Without time for details, only the movement is left. That is what you are here to learn.
+  - type: match
+    question: What does the posture tell us?
+    pairs:
+      - { left: "Shoulders forward, head down", right: Tired or sad }
+      - { left: "Chest out, chin up", right: Proud }
+      - { left: "Leaning forward, long step", right: In a hurry }
+    why: Without a face, we still understand. The body speaks first.
+homework:
+  title: Fifty people
+  minutes: 45
+  tasks:
+    - kind: drill
+      title: Fifty gestures over several days
+      steps:
+        - Thirty with 30 seconds each, fifteen with one minute, five with two minutes.
+        - At least ten from life. On the bus, in the park, in front of the TV.
+    - kind: creative
+      title: One word, one pose
+      steps:
+        - Pick five feelings. Draw a figure without a face for each one.
+        - Ask someone to guess.
+  rubric:
+    - { id: action, check: I can find the line of action in most of them., fix: "Go over it in red on ten of them. No line to be found? Then you started with parts. Do ten more, with that one stroke first." }
+    - { id: weight, check: I can see which leg carries the weight., fix: "Imagine a vertical line from the pit of the neck. It lands near the foot that carries the weight." }
+    - { id: few, check: "The best ones have few, long lines.", fix: "Limit yourself: ten lines per figure. Count them out loud." }
+    - { id: alive, check: At least five of them feel alive., fix: "Exaggerate. Double every lean and every bend. Most of the time it only then looks right." }
+  reflect: ["Which feeling was easiest to show without a face?", "What did you stop drawing as the time got shorter?"]
+tutor:
+  welcome: "Thirty seconds. No face, no fingers, no excuses. Go."
+  tips:
+    - "Copy the pose with your own body first. Then you know where it pulls."
+    - "Draw lines through the body and not around it."
+    - "Bad ones are part of it. Out of fifty, five are good. That is a normal rate."
+  mistakes:
+    - { sign: "Your figures look like dolls.", fix: "You are adding up parts. One long line first, from the head to the foot. Then hang everything on it.", keywords: [doll, stiff, wooden, robot, mannequin] }
+    - { sign: "They fall over.", fix: "Check the balance. The pit of the neck should be above the foot that carries the weight, unless the person is moving.", keywords: [fall, balance, tip, unstable] }
+    - { sign: "You never finish in time.", fix: "Good, that is the idea. Draw the important line first, so that whatever is missing does not matter.", keywords: [time, finish, fast, slow, too short] }
+  hints:
+    - about: finding the line of action
+      keywords: [line of action, first line, flow, movement, start]
+      ladder:
+        - "What is this person doing? Say it in one verb."
+        - "Which direction does the verb go? Follow the spine from the head to the ground."
+        - "A person is throwing a ball. The verb is 'throw'. The spine bends back like a bow, from the head down into the back foot. Draw this one C-curve in a single quick stroke. Then the front leg as a counterweight, then the arm swinging back. Three lines, and everybody can see the throw."
+      review: concept
+  qa:
+    - { q: Where do I find poses?, keywords: [poses, photos, reference, find, models], a: "Sports photos, dance videos on pause, people in cafés, your own reflection. If there is a life drawing session near you, go. Beginners are normal there." }
+    - { q: When do I learn anatomy?, keywords: [anatomy, muscles, bones], a: "Soon, and in small bites. Gesture first, because anatomy on a stiff figure only gives you a stiff figure with muscles." }
+  praise: ["That one is really going somewhere. I can feel the step.", "Few lines, much life. That is the hardest combination there is."]

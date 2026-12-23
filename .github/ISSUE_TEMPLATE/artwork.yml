@@ -1,0 +1,36 @@
+# The labels in this form are read by lib/community/parse.ts. Change both together.
+name: Show a drawing
+description: Share your work and ask for feedback
+labels: ["community: artwork"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Lesson or topic
+      description: "Filled in for you when you come from a lesson. Otherwise leave it as it is."
+      value: feedback
+  - type: textarea
+    id: picture
+    attributes:
+      label: Your picture
+      description: Drag the photo or scan into this box and wait until the upload is done. Only your own work, please.
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What did you try?
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to know?
+      description: "\"Are my ellipses closed?\" gets better answers than \"What do you think?\""
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Rights
+      options:
+        - label: I made this myself, and it may be shown publicly on Draw Guild. It stays mine.
+          required: true

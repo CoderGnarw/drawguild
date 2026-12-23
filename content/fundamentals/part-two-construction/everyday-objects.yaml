@@ -1,0 +1,62 @@
+quiz:
+  - type: choice
+    question: What comes first when you draw a manufactured object?
+    options: [Its most noticeable detail, The box it fits into, Its rounded corners]
+    answer: 1
+    why: The box fixes size, direction and proportion. Everything else is a place inside it.
+  - type: order
+    question: Put the steps in order.
+    items: [Measure the proportions, Draw the box, Divide it with diagonals, Place the large parts, Round the corners, Add seams and buttons]
+    why: From exact to detailed. A corner is always sharp first and round afterward.
+  - type: truefalse
+    question: You find quarters by drawing the diagonals of each half.
+    answer: true
+    why: First the middle, then the middle of each half. You can go on like that as far as you like.
+  - type: choice
+    question: How do you put a round dial on the side of a box?
+    options: [Draw an ellipse where it looks right, Draw its square first and then the ellipse inside, Use a circle]
+    answer: 1
+    why: The square has the right perspective. The ellipse inherits it.
+homework:
+  title: Three objects with buttons
+  minutes: 90
+  tasks:
+    - kind: drill
+      title: Two devices from your home
+      steps:
+        - At least one with a round part.
+        - Box, divisions, parts. Measured proportions noted at the edge.
+        - A ruler for the construction, freehand for the final lines.
+    - kind: creative
+      title: An object for someone who is not human
+      steps:
+        - A phone for an octopus, a toaster for a giant, a remote control for a cat.
+        - Think about how they would hold it. The construction is the same as before.
+  rubric:
+    - { id: box, check: The box has the measured proportions., fix: "Compare the front face: how often does the height fit into the width? For depth, compare with a real box at the same angle." }
+    - { id: divide, check: I found positions by dividing and not by guessing., fix: "Take one detail and check it with diagonals. If it is off, move it and look at the difference." }
+    - { id: ellipses, check: Round parts sit in their squares., fix: "Draw the square around your ellipse afterward. If it is crooked, you have found the reason." }
+    - { id: edges, check: Rounded corners all look alike., fix: "Mark on both edges how far the rounding reaches, the same distance everywhere. Then connect the marks." }
+  reflect: ["How far off was your first guess of the proportions?", "Which step did you want to skip?"]
+tutor:
+  welcome: "Today you may use a ruler. Do not get used to it."
+  tips:
+    - "Begin with something boring and boxy. A matchbox is perfect. The espresso machine can wait."
+    - "Write the proportions at the edge of the page: 3 to 2 to 1. Then stick to them."
+    - "Every button has a thickness. A tiny shadow on one side is enough."
+  mistakes:
+    - { sign: "The object looks bent.", fix: "One of its details does not follow the vanishing points of its side. Extend the lines and find it.", keywords: [bent, crooked, warped, wrong] }
+    - { sign: "The corners all look different.", fix: "Draw them sharp first, then mark equal distances and round them.", keywords: [corner, round, rounded, different] }
+    - { sign: "It looks lifeless, like a technical drawing.", fix: "Redraw the outside freehand, with one confident line each. Then vary the weight a little.", keywords: [lifeless, technical, stiff, boring, sterile] }
+  hints:
+    - about: placing a detail exactly
+      keywords: [place, position, where, button, detail, divide]
+      ladder:
+        - "On the real object: at which fraction of the width does it sit? And of the height?"
+        - "Round it to something you can find with diagonals. Half, a quarter, three eighths."
+        - "A dial sits at three quarters of the width and half the height. Diagonals of the front give the middle. Vertical through it. Diagonals of the right half give three quarters. Vertical through that. Horizontal line to the vanishing point through the middle. The two cross exactly where the dial belongs."
+      review: demo
+  qa:
+    - { q: Is a ruler not cheating?, keywords: [ruler, cheating, tool], a: "Not here. The point is understanding proportions, and wobbly guides would only get in your way. Final lines are freehand, though." }
+    - { q: How exact must it be?, keywords: [exact, precise, accurate, perfect], a: "Exact enough that it could be built. Not so exact that you stop enjoying it." }
+  praise: ["I believe that every button on it works.", "Measured, divided, built. Very clean."]

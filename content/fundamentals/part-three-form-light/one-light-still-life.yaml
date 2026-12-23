@@ -1,0 +1,63 @@
+quiz:
+  - type: order
+    question: Put the passes in order.
+    items: [Block in the large forms, Two values, Divide light and shadow further, Adjust the edges, Accents and highlight]
+    why: Every pass covers the whole picture. You could stop after any of them.
+  - type: choice
+    question: In the two-value pass, what happens to a dark blue cup in the light?
+    options: [It becomes grey, It stays white, It becomes black]
+    answer: 1
+    why: Only one question counts in this pass. Does it see the lamp or not?
+  - type: truefalse
+    question: It is better to bring all the objects forward together than to finish them one by one.
+    answer: true
+    why: Only then can you compare their values with each other.
+  - type: choice
+    question: Where does the viewer look first?
+    options: [In the middle, Where contrast and edges are strongest, At the largest object]
+    answer: 1
+    why: You can decide where that is. That is composition with light.
+homework:
+  title: Your first finished picture
+  minutes: 120
+  tasks:
+    - kind: drill
+      title: Four two-value studies
+      steps:
+        - As in the practice part. Pick the best one and note why.
+    - kind: creative
+      title: One still life, finished in five passes
+      steps:
+        - At least the size of a book page. Three objects that mean something to you.
+        - Take a photo after each pass.
+        - Sign and date it.
+  rubric:
+    - { id: two, check: "In the photo after pass two, everything can be recognized.", fix: "If not, change the light or the arrangement and do that pass again. It takes ten minutes." }
+    - { id: together, check: I worked on all of the objects at the same time., fix: "Look for the object that is far ahead. Leave it alone and bring up the others." }
+    - { id: range, check: The darkest dark sits at the contact points., fix: "Add a thin, very dark line where things touch the table. It takes two minutes and changes everything." }
+    - { id: focus, check: There is one place where the eye lands first., fix: "Weaken the contrast elsewhere. A light grey over a competing highlight is enough." }
+    - { id: stop, check: I stopped in time., fix: "Next time, ask after each pass: could it be done now? If you hesitate, sleep on it." }
+  reflect: ["After which pass did it start to look like a picture?", "Compare it with your day-one drawing. What do you see?"]
+tutor:
+  welcome: "Today no drill. Today you make a picture. Set the table."
+  tips:
+    - "Stand up and look from three meters away after each pass. Your nose is too close."
+    - "If two shadows touch, let them melt together. Do not draw a line between them."
+    - "Choose simple objects. The crystal vase can wait for ten years."
+  mistakes:
+    - { sign: "The picture falls into separate pieces.", fix: "Connect the shadows. Let form shadow and cast shadow become one shape.", keywords: [pieces, separate, apart, scattered, busy] }
+    - { sign: "Everything is grey on grey.", fix: "Set one real black at a contact point and keep one real white. Everything else sorts itself in between.", keywords: [grey, flat, dull, contrast, pale] }
+    - { sign: "You worked on it for too long.", fix: "It happens. Keep it, note the time at which it was better, and stop there next time.", keywords: [overworked, too long, ruined, worse, stop] }
+  hints:
+    - about: the two-value pass
+      keywords: [two values, first pass, shadow, start, simplify]
+      ladder:
+        - "Squint until you see only two kinds of areas. Where does one end?"
+        - "Ask for each spot: does it see the lamp? No matter what color it is. Yes: white. No: grey."
+        - "Start at the darkest contact point. Follow the shadow from there: along the table, up the side of the cup, around the ball. Never lift your eyes from the shape. Outline this one large shadow and fill it evenly. Then look for others that are not connected to it. Usually there are only one or two."
+      review: concept
+  qa:
+    - { q: How long should this take?, keywords: [how long, time, hours, minutes], a: "One to two hours, over one or two evenings. Leave everything where it is, and mark the position of the lamp with tape." }
+    - { q: Can I work from a photo?, keywords: [photo, picture, reference, camera], a: "Better from life for this one. A camera makes shadows darker than you see them, and you cannot walk around. If you must, take the photo yourself, with one lamp." }
+    - { q: What comes after this?, keywords: [next, after, now what, finished], a: "Whatever you like. People, composition, or one of the style tracks. You have the tools for all of them. Come back for a warm-up now and then." }
+  praise: ["That is not an exercise any more. That is a picture. Hang it up.", "Remember 'I cannot even draw a stick figure'? Look at this. You earned it."]

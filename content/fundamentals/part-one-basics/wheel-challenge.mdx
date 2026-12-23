@@ -1,0 +1,78 @@
+---
+title: "Challenge: 15 wheels"
+slug: wheel-challenge
+description: Car wheels, cart wheels, gears. Ellipses inside ellipses, a rim with depth, and tires that need texture without going overboard.
+track: fundamentals
+part: part-one-basics
+kind: challenge
+medium: both
+level: intermediate
+duration: 20
+order: 20
+prerequisites: [cylinder-challenge, construction, texture]
+skills: [ellipse, construction]
+tags: [challenge, wheels, ellipses, construction, vehicles]
+quiz: wheel-challenge.yaml#quiz
+homework: wheel-challenge.yaml#homework
+aiTutor: wheel-challenge.yaml#tutor
+---
+
+<Concept>
+
+A wheel is a short cylinder with things inside. That makes it the perfect exam for the first part of this school: axis, ellipses, construction and texture, all in one object that everybody knows by heart. If a wheel is off, everyone sees it.
+
+<Fig name="wheel">Everything hangs on one axle: tire, rim, hub. All of these ellipses share the same minor axis.</Fig>
+
+Three things decide whether it works:
+
+- **One axis for everything.** Every ellipse in the wheel has the same minor axis.
+- **Depth.** The rim sits deeper than the tire. You see an inner wall on one side and not on the other.
+- **The belly.** A tire isn’t a straight tube. It bulges in the middle, where the car presses on it.
+
+<Why q="Why do you see the inner wall of the rim on one side only?">
+
+You’re looking into a shallow hole at an angle. The wall that faces you is visible, and the one nearer to you hides behind its own edge. If you draw both, the viewer doesn’t know where they are standing.
+
+</Why>
+
+</Concept>
+
+<Demonstration>
+
+1. **Axis.** Long and light.
+2. **Tire.** Two ellipses for the edges, and a slightly larger one between them, for the belly.
+3. **Rim.** A smaller ellipse in the front one, with the same axis. A second one a bit further in along the axis: that’s the bottom of the hole.
+4. **Hub.** A small cylinder in the center.
+5. **Spokes.** Divide the ellipse. For five spokes, mark five points around it. Toward the narrow ends, they move closer together.
+6. **Give the spokes a thickness.** They are flat boxes, so they have a side face.
+7. **Tread.** Texture! A few shadow shapes along the edge. Suggest the pattern and stop there.
+
+For wheels, an ellipse template is allowed. Draw at least five freehand first.
+
+</Demonstration>
+
+<Think>
+
+<Predict q="You see a wheel at an angle. You draw five spokes at equal distances along the ellipse. What happens?" options={["It looks right", "The wheel looks bent or turned", "Nobody notices"]} answer={1}>
+
+Equal steps along an ellipse aren’t equal steps on the wheel. Near the narrow ends you see the circle from the side, so the same distance looks shorter. There the spokes have to stand closer together.
+
+</Predict>
+
+<Reflect q="Look at the wheels of a parked car. How much of the tread can you really see?">
+
+Almost nothing. A dark band, a few notches at the edge. We draw the whole pattern because we know that it’s there. Draw what you see, and it becomes easier *and* better.
+
+</Reflect>
+
+</Think>
+
+<Practice>
+
+Warm up with ellipses inside ellipses. First three here:
+
+<EllipseDrill />
+
+Then draw your first wheel without spokes: only tire, rim and hub. Spokes come once those three agree.
+
+</Practice>

@@ -1,0 +1,58 @@
+quiz:
+  - type: choice
+    question: A shadow falls on a round form. What does its border look like?
+    options: [Straight, Curved around the form below, The same as the outline of the upper form]
+    answer: 1
+    why: A shadow lies on the surface it hits and follows it.
+  - type: truefalse
+    question: The shadow is darkest where the two forms touch.
+    answer: true
+    why: The least light gets in there. This dark line is what makes things sit instead of float.
+  - type: match
+    question: What does the drawing tell you about the material?
+    pairs:
+      - { left: The ends droop far down, right: Soft and heavy }
+      - { left: The ends stay straight, right: Stiff }
+      - { left: The form below gives way, right: The upper one is heavy }
+    why: Shape shows weight and stiffness, long before any texture does.
+homework:
+  title: Piles
+  minutes: 45
+  tasks:
+    - kind: drill
+      title: Two piles of sausages
+      steps:
+        - At least five in each. Light from the top left in the first and from the right in the second.
+        - Every one touches at least one other. Shadows filled in.
+    - kind: creative
+      title: Something soft that is resting
+      steps:
+        - A sleeping cat, a full backpack, a beanbag with someone in it.
+        - Build it out of soft forms. You should be able to feel the weight.
+  rubric:
+    - { id: sag, check: Forms bend where they are supported and hang where they are not., fix: "Mark the points of contact with small dots before you draw. Between the dots, let the form fall." }
+    - { id: contact, check: There are no accidental gaps between forms that touch., fix: "Fill the contact line dark, thick in the middle and thinner toward the ends." }
+    - { id: shadow, check: Shadows wrap around the form below., fix: "Draw one contour line on the lower form at that spot. The border of the shadow runs parallel to it." }
+    - { id: light, check: All shadows fall in the same direction., fix: "Draw an arrow for the light in the corner and check each shadow against it." }
+  reflect: ["Which form in your pile looks heaviest, and why?", "Where did you have to guess?"]
+tutor:
+  welcome: "Gravity. Free, always on, and most beginners forget it."
+  tips:
+    - "Socks. I mean it. Roll them up and pile them. Best models in the house."
+    - "Draw an arrow for the light before the first shadow."
+    - "A thin dark line at the contact point does more than an hour of shading."
+  mistakes:
+    - { sign: "Your forms float.", fix: "There is no contact shadow. Add a dark line exactly where they touch.", keywords: [float, hover, gap, light, weightless] }
+    - { sign: "The shadow looks like a hole or a stain.", fix: "It has to follow the form below. Bend its border like a contour line.", keywords: [hole, stain, shadow, flat, wrong] }
+    - { sign: "Everything looks stiff.", fix: "Let the ends drop further than you think they should.", keywords: [stiff, stick, straight, hard] }
+  hints:
+    - about: letting a form hang over another
+      keywords: [hang, sag, over, bend, weight, top]
+      ladder:
+        - "Where exactly does the upper form touch the lower one? Point at it."
+        - "At that spot it follows the curve of the lower form. Left and right of it, nothing holds it."
+        - "Put a dot on the highest point of the lower sausage. The new one passes over this dot like a rainbow. From there, both ends fall, faster at first and then lying down on the ground. Draw the center line first, as one sweep. Then put the sausage around it."
+      review: demo
+  qa:
+    - { q: Is this the same as folds in clothes?, keywords: [folds, clothes, fabric, cloth, drapery], a: "Closely related. Cloth also hangs between points where something holds it. Find those points first, and the folds nearly explain themselves." }
+  praise: ["That lies there with all its weight. Good.", "I nearly feel sorry for the sausage at the bottom."]

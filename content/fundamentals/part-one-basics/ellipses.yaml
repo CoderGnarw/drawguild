@@ -1,0 +1,87 @@
+quiz:
+  - type: choice
+    question: What is the minor axis of an ellipse?
+    options: [The line along its longest side, The line that halves it across its narrow side, The outline, Its center point]
+    answer: 1
+    why: It cuts the narrow side in half. On a wheel, it is the axle.
+  - type: choice
+    question: Look at the four ellipses. What is the problem with a pointed end?
+    diagram: ellipse-faults
+    options: [You drew too fast, You slowed down at the turn, The paper was turned, You went around twice]
+    answer: 1
+    why: If you brake in the narrow turn, it becomes a corner. Keep the same speed all the way around.
+  - type: truefalse
+    question: Even a very thin ellipse has round ends.
+    answer: true
+    why: If the ends are pointed, it is a leaf.
+  - type: choice
+    question: How many times should you go around for one ellipse?
+    options: [Once and carefully, Two times, As often as needed until it looks right]
+    answer: 1
+    why: Twice smooths the curve and shows whether you can repeat it. More only hides the shape.
+  - type: match
+    question: Match the view with the ellipse.
+    pairs:
+      - { left: A plate seen from right above, right: A full circle }
+      - { left: A plate on the table in front of you, right: A medium ellipse }
+      - { left: A plate at eye level, right: A straight line }
+    why: The closer something is to your eye level, the flatter its ellipse becomes.
+homework:
+  title: Two pages of ellipses
+  minutes: 40
+  tasks:
+    - kind: drill
+      title: One page of ellipses in rows
+      steps:
+        - Divide the page into five bands with straight or wavy lines.
+        - Fill each band with ellipses that touch the top, the bottom and their neighbor.
+        - Change the angle and the degree from band to band.
+    - kind: drill
+      title: One page of funnels
+      steps:
+        - Six funnels, each with a center line.
+        - The line has to cut every ellipse in half across the narrow side.
+        - Let the degree get larger toward the ends.
+    - kind: creative
+      title: Draw your breakfast table from the side
+      steps:
+        - Cups, plates, a jar, an egg cup. Only the round parts matter today.
+        - Everything on the same table, seen from the same height.
+  rubric:
+    - { id: smooth, check: The ellipses are smooth and have no corners., fix: "You brake in the narrow turns. Rehearse until the speed is the same all the way round, and go a little faster." }
+    - { id: twice, check: "I went around twice, not five times.", fix: "Count out loud: one, two, lift. A ball of wool hides the mistake you want to see." }
+    - { id: fit, check: They touch their borders without crossing far over., fix: "Rehearse against the border. Look at the frame, not at the pen tip." }
+    - { id: axis, check: "In the funnels, the line cuts each ellipse in half.", fix: "Turn the page so that the center line points toward you. Then the left and right halves are easier to compare." }
+    - { id: table, check: "On the table, lower things have more open ellipses.", fix: "Find your eye level first. The further below it something is, the more open its ellipse. The bottom of a cup is more open than its rim." }
+  reflect: ["Which size was the hardest?", "Did your second round follow the first one?"]
+tutor:
+  welcome: "Ellipses. Everyone’s first page looks like a bag of potatoes. Mine would too, if I had hands."
+  tips:
+    - "Go around twice. Once is a guess, five times is panic."
+    - "Turn the page until your arm likes the direction. Every arm has one good diagonal."
+    - "Small ellipses are harder than large ones. Start big."
+  mistakes:
+    - { sign: "Your ellipses have pointed ends.", fix: "You slow down in the narrow turn. Keep the speed even, and rehearse that turn in the air.", keywords: [pointed, corner, sharp, leaf, football] }
+    - { sign: "One side is fatter than the other.", fix: "Draw the minor axis first and compare both halves. Then exaggerate the thin side for a few tries.", keywords: [lopsided, fatter, uneven, egg, asymmetrical] }
+    - { sign: "The two rounds do not match.", fix: "The movement is not settled yet. Rehearse three times more often before you touch down.", keywords: [do not match, two rounds, messy, wool, many lines] }
+    - { sign: "Your ellipses are wobbly.", fix: "You are drawing from the wrist, or too slowly. Lift the forearm and go faster.", keywords: [wobbly, shaky, bumpy, potato] }
+  hints:
+    - about: which way an ellipse should tilt
+      keywords: [tilt, minor axis, angle, direction, lean]
+      ladder:
+        - "Imagine a stick through the middle of the round thing, like an axle. Which way does it point?"
+        - "That stick is the minor axis. It has to cut the narrow side of your ellipse in half. Does it?"
+        - "Draw the axle first, as a long light line. Now draw the ellipse so that its long direction crosses the axle at a right angle. Fold the ellipse along the axle in your mind: both halves should land on each other."
+      review: concept
+    - about: smooth ellipses
+      keywords: [smooth, even, wobble, round, better]
+      ladder:
+        - "Listen to your pen. Does the sound change on the way around?"
+        - "If it does, you are braking. Rehearse above the paper until the rhythm is even, and only then lower the pen."
+        - "Draw one large ellipse and go around it ten times without stopping. Feel the rhythm. Then draw the next one beside it in the same rhythm, but lift after two rounds. Five of those, and then half the size."
+      review: demo
+  qa:
+    - { q: Can I use an ellipse template?, keywords: [template, guide, stencil, tool], a: "For finished drawings and for the wheel challenge, yes. Not for these pages. You need the movement in your arm." }
+    - { q: "What is the difference between an ellipse and an oval?", keywords: [oval, difference, egg], a: "An ellipse is exact: both halves match in both directions. 'Oval' is any roundish thing, including an egg. For wheels and cups you want the exact one." }
+    - { q: Why do circles look wrong in my drawings?, keywords: [circle, wheel, wrong, cup], a: "Usually the ellipse is too open, because you know that the thing is round, so you draw it rounder than you see it. Trust your eyes over your knowledge." }
+  praise: ["Smooth and closed. Your cups are going to thank you.", "Fewer potatoes than yesterday. That is what progress looks like."]

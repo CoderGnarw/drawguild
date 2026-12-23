@@ -1,0 +1,93 @@
+---
+title: Cast shadows
+slug: cast-shadows
+description: The shadow a thing throws glues it to the ground. How to construct it with two lines instead of guessing.
+track: fundamentals
+part: part-three-form-light
+medium: both
+level: intermediate
+duration: 25
+order: 53
+prerequisites: [light-logic, one-point-perspective]
+skills: [light, perspective]
+tags: [cast shadow, light, perspective, construction]
+resources:
+  - type: video
+    title: "Light and Shadow (10 Minutes to Better Painting, episode 6)"
+    url: https://www.youtube.com/watch?v=xcCJ2CU-bFw
+    source: Marco Bucci
+    license: Standard YouTube license
+quiz: cast-shadows.yaml#quiz
+homework: cast-shadows.yaml#homework
+aiTutor: cast-shadows.yaml#tutor
+---
+
+<Concept>
+
+Draw a ball without a shadow, and it hangs in the air. Add a dark ellipse right below it, and it lies on the table. Move the ellipse a bit lower, and the ball is bouncing. You haven’t touched the ball at all. The shadow decides.
+
+A <Term id="cast-shadow">cast shadow</Term> isn’t a mystery. It’s the area that the light doesn’t reach because something is in the way. You find it with **two lines**:
+
+1. **The light ray.** From the lamp through the corner of the object, and on.
+2. **The ground line.** From the spot right below the lamp, along the ground, through the foot of that corner.
+
+Where the two meet, the shadow of the corner ends.
+
+<Fig name="cast-shadow">A ray through each top corner, followed down to the ground. Connect the landing points and you have the shadow.</Fig>
+
+For the sun it’s even easier. It’s so far away that all rays are parallel, and so are all ground lines.
+
+### Hard and soft
+
+Close to the object, the border of the shadow is sharp. The further away it gets, the softer and lighter it becomes. A desk lamp in front of a cup shows it nicely.
+
+<Why q="Why does a cast shadow get blurry further away?">
+
+A lamp isn’t a point, it has a size. From a place near the border you can see part of the lamp past the object, and part of it is hidden. So it’s half lit. The greater the distance from the object, the wider this half-lit zone becomes.
+
+</Why>
+
+</Concept>
+
+<Demonstration>
+
+Let’s construct the shadow of a box in the sun.
+
+1. **Draw a box** on the ground, with its hidden edges.
+2. **Choose the light.** One arrow for the ray: "from the top left, fairly steep". One for its direction along the ground: "to the right, slightly toward us".
+3. **First corner.** Draw a line along the ground from its foot, parallel to the second arrow. From its top, a line parallel to the first arrow. Mark where they cross.
+4. **Next corner**, exactly the same. And the third.
+5. **Connect** the marks. The far side of the shadow runs parallel to the top edge of the box, so it goes to the same vanishing point.
+6. **Fill** the area. Dark at the foot of the box, a little lighter at the far end.
+
+**If the shadow meets a wall,** it climbs up. Follow the ground line to the wall. From there it goes straight up, until it meets the ray.
+
+For round things, take four or five points along the rim and connect them with a curve.
+
+</Demonstration>
+
+<Think>
+
+<Predict q="It’s evening and the sun is low. What do the shadows look like?" options={["Short and dark", "Long and stretched", "They disappear"]} answer={1}>
+
+Long. A flat ray needs a long way until it reaches the ground. The height of the light sets the length of the shadow, the direction of the light sets where it goes. Two decisions, and everything else follows.
+
+</Predict>
+
+<Reflect q="What does the shadow of a chair tell you that the chair itself doesn’t?">
+
+It’s a second view, as if somebody looked at the chair from the lamp. Through it you understand gaps, distances, and even legs you can’t see directly. A shadow can also show something that’s outside the picture. Old crime films used that a lot.
+
+</Reflect>
+
+</Think>
+
+<Practice>
+
+Move the light and watch how the length and direction of the shadow change.
+
+<LightLab form="box" />
+
+Then construct three shadows on paper: a box at noon, the same box in the evening, and a cylinder in front of a wall.
+
+</Practice>

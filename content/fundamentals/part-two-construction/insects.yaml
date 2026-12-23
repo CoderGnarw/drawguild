@@ -1,0 +1,64 @@
+quiz:
+  - type: choice
+    question: Where do the six legs of an insect grow?
+    options: [Two on each body part, All from the chest, From the abdomen, From the head]
+    answer: 1
+    why: The chest, or thorax, carries all of the legs, and the wings as well.
+  - type: truefalse
+    question: If the first ball was too large, you simply draw the body smaller inside it.
+    answer: false
+    why: That contradicts the solid ball that is already there. Work with it, and measure better next time.
+  - type: order
+    question: What is the order?
+    items: [Three masses, Leg paths with joints, Shell and leg sausages, Spikes and claws, Texture]
+    why: From large to small. Texture is the seasoning.
+  - type: match
+    question: Insect or spider?
+    pairs:
+      - { left: Three body parts and six legs, right: Insect }
+      - { left: Two body parts and eight legs, right: Spider }
+      - { left: A long row of segments and very many legs, right: Neither. It is a centipede }
+    why: Counting before drawing saves a lot of erasing.
+homework:
+  title: Three small creatures
+  minutes: 75
+  tasks:
+    - kind: drill
+      title: Two insects and one spider
+      steps:
+        - From large, sharp photos. Not only from above, that makes them flat.
+        - Masses, shell, legs, details. Construction stays visible.
+        - One page each. Draw large.
+    - kind: creative
+      title: A new species
+      steps:
+        - Combine an insect with a tool or a vehicle. A stapler beetle, a forklift ant.
+        - The same method. It has to be able to stand.
+  rubric:
+    - { id: masses, check: The first masses are still recognizable in the finished drawing., fix: "Squint. If you cannot find the three balls any more, you drew over them instead of on top of them." }
+    - { id: legs, check: All legs grow from the chest and have joints., fix: "Draw the paths with dots first. Then one sausage per section, overlapping at the joints." }
+    - { id: plates, check: The shell has a thickness., fix: "Let the plates stick out over the edge of the body, and add a narrow shadow under each one." }
+    - { id: big, check: The drawing fills the page., fix: "Small drawings force you to use your wrist and hide mistakes. Draw it again, twice the size." }
+  reflect: ["Where did you want to cut something off, and what did you do instead?", "Which leg looks most convincing?"]
+tutor:
+  welcome: "Six legs, all attached to the chest. Repeat after me: to the chest."
+  tips:
+    - "Draw large. A beetle the size of a plate is easier than one the size of a coin."
+    - "Draw the near legs first. Then see how much of the far ones is left."
+    - "The shadows between the plates matter more than any pattern on them."
+  mistakes:
+    - { sign: "The legs look like wires.", fix: "Give each section a sausage. Even thin legs have volume.", keywords: [leg, wire, thin, stick, flat] }
+    - { sign: "The body looks flat, seen from above.", fix: "Choose a photo from the side or at an angle. From straight above, even a real beetle looks like an icon.", keywords: [flat, above, top, icon] }
+    - { sign: "Lines contradict each other.", fix: "Do not draw a new outline over the old form. Add a piece that grips it.", keywords: [contradict, redraw, outline, over, ignore, cut] }
+  hints:
+    - about: getting the legs right
+      keywords: [leg, legs, joint, foot, attach]
+      ladder:
+        - "How many sections does the leg have? Count the bends in the photo."
+        - "Put a dot at the hip, at each bend and at the foot. Compare: is the knee higher than the back?"
+        - "Hip on the side of the chest. Knee out to the side, about as high as the back. From there down to the foot, far outside. Three dots, two sausages, overlapping at the knee. Then the thin foot. Do the same for the leg behind it, a bit shorter. You have the typical shape of a beetle leg."
+      review: demo
+  qa:
+    - { q: I am afraid of spiders. Do I have to?, keywords: [afraid, scared, spider, disgusting, phobia], a: "No. Take a crab. It has armor and many legs, and teaches the same thing." }
+    - { q: Where do I find good photos?, keywords: [photo, find, reference, picture, where], a: "Wikimedia Commons has many free close-ups. Search for the Latin name. Museum websites are good as well." }
+  praise: ["It could walk off the page. I do hope it does not.", "You added, and never cut away. That is real construction."]

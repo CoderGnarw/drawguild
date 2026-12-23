@@ -1,0 +1,55 @@
+quiz:
+  - type: choice
+    question: What do all of the ellipses in a wheel have in common?
+    options: [Their size, Their minor axis, Their degree, Nothing]
+    answer: 1
+    why: They all sit on the same axle, and the axle is their minor axis.
+  - type: truefalse
+    question: On a wheel seen at an angle, the spokes look closer together near the narrow ends.
+    answer: true
+    why: On the real wheel they are evenly spaced. Seen at an angle, the spacing shrinks toward the narrow ends.
+  - type: order
+    question: In which order do you build a wheel?
+    items: [Axis, Tire, Rim with depth, Hub and spokes, Tread]
+    why: From large to small, as in every construction. Texture always comes last.
+homework:
+  title: Fifteen wheels
+  minutes: 240
+  tasks:
+    - kind: drill
+      title: Fifteen wheels from photos or from the street
+      steps:
+        - At least five kinds. Car, bicycle, tractor, train, wooden cart, gear.
+        - Five freehand, the rest may use an ellipse template.
+        - Seen from different angles, not all of them from the front.
+    - kind: creative
+      title: A vehicle that deserves the best one
+      steps:
+        - Take your favorite wheel and draw what it belongs to. It does not have to exist.
+  rubric:
+    - { id: axis, check: All ellipses of a wheel share one axis., fix: "Draw the axis longer and check each minor axis in a second color. The rim is the usual suspect." }
+    - { id: depth, check: The rim has depth., fix: "Move the inner ellipse along the axis, away from you. Then show the inner wall on one side only." }
+    - { id: spokes, check: The spokes get closer near the narrow ends., fix: "Draw a circle divided into five next to it. Transfer the points one by one." }
+    - { id: restraint, check: The tread is suggested and not completely drawn., fix: "Leave a third of the tire empty, on the side facing the light." }
+  reflect: ["What was the first thing you noticed when a wheel looked wrong?", "Which kind of wheel would you like to draw again?"]
+tutor:
+  welcome: "Fifteen wheels. Every mistake will show, which is exactly why we do it."
+  tips:
+    - "Start with a cart wheel. It is a short cylinder with sticks in it."
+    - "Check the wheel by imagining it turning. Does it wobble?"
+    - "Draw the ground line. A wheel without ground floats."
+  mistakes:
+    - { sign: "The rim looks stuck on.", fix: "It needs a wall. Push the inner ellipse back along the axis and show the inside on one side.", keywords: [flat, stuck, rim, sticker, depth] }
+    - { sign: "The wheel seems to wobble.", fix: "One of the ellipses has its own axis. Compare all minor axes with the axle.", keywords: [wobble, crooked, axis, tilted] }
+    - { sign: "The tire is one black mass.", fix: "Leave out the light side. Only a few notches, close to the edge.", keywords: [black, tread, too much, dark, texture] }
+  hints:
+    - about: placing the spokes
+      keywords: [spoke, spacing, divide, distance, pattern]
+      ladder:
+        - "Think of a clock seen from the side. Where do the numbers stand closest together?"
+        - "At the narrow ends of the ellipse. Between them, on the broad sides, they are further apart."
+        - "Draw a real circle beside the wheel, as wide as the ellipse is long. Divide it into five. Then move each point straight across onto the ellipse, along the narrow direction. Those are your spokes."
+      review: demo
+  qa:
+    - { q: Is a template cheating here?, keywords: [template, cheating, ruler, tool], a: "No. This challenge is about construction. But the first five are freehand." }
+  praise: ["Those would roll. All fifteen.", "Wheels scare most people for life. Not you."]

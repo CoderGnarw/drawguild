@@ -1,0 +1,101 @@
+---
+title: Setting up a tablet
+slug: digital-setup
+description: Drivers, mapping, pressure, and one free program. Twenty minutes of setup that save you weeks of fighting your own pen.
+track: fundamentals
+part: part-zero-getting-started
+medium: digital
+level: beginner
+duration: 20
+order: 2
+prerequisites: [what-you-need]
+skills: [habits]
+tags: [tablet, krita, drivers, pressure, layers, digital]
+gear: [digital-essentials, drawing-tablets, tablet-settings, drawing-software]
+resources:
+  - type: article
+    title: Krita, free painting program
+    url: https://krita.org
+    source: Krita Foundation
+    license: Program is free software (GPL)
+    note: Download it from this page. The version in the Microsoft Store costs money and is the same program.
+  - type: video
+    title: Krita Tutorial for Beginners
+    url: https://www.youtube.com/watch?v=UjtzfE609Vs
+    source: Aaron Rutten
+    license: Standard YouTube license
+quiz: digital-setup.yaml#quiz
+homework: digital-setup.yaml#homework
+aiTutor: digital-setup.yaml#tutor
+---
+
+<Concept>
+
+**Draw on paper? Skip this lesson.** Nothing later depends on it.
+
+If your tablet feels wrong, there’s a good chance it *is* wrong. Out of the box, many tablets stretch your drawing, ignore light touches, or open a menu whenever you hold the pen still. Beginners take that for their own clumsiness. So before you practice, make the tool honest.
+
+Four settings matter:
+
+1. **The driver.** The small program that lets the computer understand the pen.
+2. **The mapping.** Which part of the tablet stands for which part of the screen.
+3. **The pressure curve.** How hard you press for a thick or dark line. Its name is <Term id="pressure-sensitivity">pressure sensitivity</Term>.
+4. **The stabilizer.** A helper in your drawing program that smooths your lines. For practice, it should be off.
+
+<Fig name="tablet-mapping">The same circle, drawn on the same tablet. On the left, tablet and screen have different proportions, so the program stretches everything you do.</Fig>
+
+<Why q="Why turn the stabilizer off, if it makes lines look better?">
+
+A <Term id="stabilizer">stabilizer</Term> averages your movement, so a shaky hand still gives a smooth line. For a finished picture that’s useful. For practice it hides exactly what you’re trying to fix. Your arm gets no feedback, and learns nothing.
+
+</Why>
+
+</Concept>
+
+<Demonstration>
+
+<Video id="UjtzfE609Vs" title="Krita Tutorial for Beginners" by="Aaron Rutten" note="A tour of the free program we suggest." />
+
+**1. Install the driver.** Go to the website of your tablet’s maker and download the driver for your exact model. Remove any older tablet driver first, because two of them will fight. Restart. iPads and Android tablets with their own pen don’t need this step.
+
+**2. Fix the mapping.** Open the driver settings and look for "area", "mapping" or "force proportions". Switch proportions on. Then draw a circle around a cup on the tablet. If it’s round on the screen, you’re done.
+
+**3. Set the pressure.** Draw a line that goes from a feather touch to firm and back. If light strokes don’t show up, make the curve softer. If everything is thick at once, make it firmer. You should never need force.
+
+**4. On Windows, switch off the pen’s press-and-hold.** In the Pen settings of Windows, turn off "press and hold for right-click" and the pen flicks. They cause the little circle that appears whenever you pause.
+
+**5. Install one program.** We suggest **Krita**: free, open source, made for drawing. On a phone or an Android tablet, ibisPaint X or MediBang do the job.
+
+**6. Learn four buttons.** Brush, eraser, undo, and how to add a <Term id="layer">layer</Term>. Ignore everything else for a month.
+
+</Demonstration>
+
+<Think>
+
+<Predict q="You trace a round coin on your tablet. On the screen it is an egg. What is wrong?" options={["Your hand slipped", "The mapping does not match the screen", "The brush is broken"]} answer={1}>
+
+The tablet’s proportions don’t match the screen’s. Switch on "force proportions" in the driver. You lose a strip of the drawing area and gain honest circles.
+
+</Predict>
+
+<Reflect q="Undo is one tap away. How could that hurt your practice?">
+
+It turns into an eraser that never leaves a trace. Some people undo a line twenty times and call it practice, but they never learned to plan the line. For exercises, use this rule: no undo. If the line is bad, it stays, and the next one is better.
+
+</Reflect>
+
+</Think>
+
+<Practice>
+
+Test your setup on our canvas. It understands pressure, so a light touch should give a thin line.
+
+1. Ten lines that swell from thin to thick and back.
+2. Ten circles. Are they as round as your hand made them?
+3. Sketch something on the lower layer in blue. Set that layer to 30% <Term id="opacity">opacity</Term>. Draw over it on the upper layer in ink. That’s how most digital drawings are made.
+
+<PracticeCanvas />
+
+**Looking at the screen while your hand is elsewhere** feels strange. That passes after about a week. Ghost your lines over the tablet for five minutes a day, and don’t judge anything until then.
+
+</Practice>

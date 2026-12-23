@@ -1,0 +1,63 @@
+quiz:
+  - type: choice
+    question: What do you use to measure a car?
+    options: [Its door, Its wheel, Its headlight, A person]
+    answer: 1
+    why: Wheels are visible in every view. In a small car, about three of them fit into the gap between front and rear.
+  - type: order
+    question: What is the right order?
+    items: [Study the side view, Draw the box in space, Transfer the profile to both sides, Pull the roof in, Place the wheels, Shadow underneath]
+    why: First the frame that keeps everything in place, then the shape, then the details.
+  - type: truefalse
+    question: The far wheel gets exactly the same ellipse as the near one.
+    answer: false
+    why: It is smaller, and its degree changes a little. Both sit in squares on the side of the box.
+  - type: choice
+    question: Your car looks as if it were hovering. What is missing?
+    options: [The driver, The shadow underneath, Reflections, More details on the wheels]
+    answer: 1
+    why: The dark area between the wheels connects it to the ground.
+homework:
+  title: Two vehicles
+  minutes: 150
+  tasks:
+    - kind: drill
+      title: One real vehicle, fully constructed
+      steps:
+        - With side view, grid and box. Split it over two or more days.
+        - Every construction line may stay.
+    - kind: creative
+      title: One vehicle of your own
+      steps:
+        - Decide who drives it and where to. Moon, sewer, school run.
+        - Start with five tiny sketches and build the best one.
+  rubric:
+    - { id: wheels, check: All wheels stand on the same ground., fix: "Draw a line through the lowest points of the two near wheels. It has to run to the vanishing point of that side." }
+    - { id: proportion, check: "The distance between the axles, counted in wheels, matches the model.", fix: "Count again in the photo. Then move the rear axle and not the front one." }
+    - { id: roof, check: The roof is narrower than the body., fix: "Look at a car from the front. Move the roof edges inward by about one tenth of the width on each side." }
+    - { id: symmetry, check: Both sides match., fix: "Take three points of the near side and run them across to the other side. That shows where it drifted." }
+    - { id: shadow, check: It stands firmly on the ground., fix: "Fill the area between the wheels with black, and let it reach a little beyond the car on the shadow side." }
+  reflect: ["Which step cost you the most time?", "What would you tell yourself at the start of Part Two?"]
+tutor:
+  welcome: "The final of Part Two. Take two days, some tea, and a sharp pen."
+  tips:
+    - "The more boring the car, the better for a start. A delivery van is a gift."
+    - "Always transfer points and never whole lines."
+    - "Count the wheels between the axles before you do anything else."
+  mistakes:
+    - { sign: "The car looks like a toy.", fix: "The wheels are too large, or the axles too close together. Count again.", keywords: [toy, small, cute, proportion, wheels big] }
+    - { sign: "It looks like a box on wheels.", fix: "Pull the roof in, let the windshield lean more, and round off the corners at the front.", keywords: [box, boxy, brick, angular] }
+    - { sign: "One wheel seems to fly.", fix: "It is not on the ground line. Put a line through the lowest points and move it.", keywords: [fly, wheel, ground, float, hover] }
+  hints:
+    - about: transferring the profile into space
+      keywords: [profile, transfer, side view, grid, points, space]
+      ladder:
+        - "In the side view, where on the grid does the windshield begin?"
+        - "The same place exists on the side of your box. Divide it in the same way, using diagonals."
+        - "Example: the windshield begins at three eighths of the length, at half the height. Find three eighths on the box side: middle, quarter, and the middle between them. Mark half the height there. That is your point. Do this for six points: front, hood, foot of the windshield, start of the roof, end of the roof, rear. Connect them and you have the profile."
+      review: demo
+  qa:
+    - { q: Do I need all these lines?, keywords: [lines, effort, faster, shortcut, construction], a: "For the first three or four vehicles, yes. After that you will see the box without drawing all of it." }
+    - { q: What about motorcycles and bicycles?, keywords: [motorcycle, bike, bicycle, scooter], a: "Wheels first, because they carry everything. Then the frame between them. Bikes are honest: you see the whole skeleton." }
+    - { q: Can I start with a spaceship?, keywords: [spaceship, airplane, plane, ship, boat], a: "Gladly. It has no wheels to get wrong. Take a real machine as a model for the parts, so that it feels believable." }
+  praise: ["That one would pass inspection. Part Two is done, and you can build anything now.", "From one line to a whole car. Look at your day-one drawing again. Go on, I will wait."]

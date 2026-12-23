@@ -1,0 +1,62 @@
+quiz:
+  - type: choice
+    question: Which of these arrangements is the most boring?
+    diagram: thumbnails
+    options: [Equal and centered, "Big, medium, small", The view from below the hill]
+    answer: 0
+    why: Everything has the same weight, so the eye has nowhere to go.
+  - type: truefalse
+    question: An empty area can make a picture stronger.
+    answer: true
+    why: It gives the eye a rest and draws attention to the important part.
+  - type: choice
+    question: What belongs at the focal point?
+    options: [The strongest contrast and the finest details, The signature, The softest edges]
+    answer: 0
+    why: The eye goes to contrast and detail. Put them where you want people to look.
+  - type: order
+    question: How do you plan a picture?
+    items: [One sentence for the story, Six tiny sketches, Pick the clearest one, Check big medium and small, Only now draw it large]
+    why: Decisions are cheap while they are small.
+homework:
+  title: From sentence to picture
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: Three stories, six thumbnails each
+      steps:
+        - "'Alone', 'too many', 'just in time'. Or your own words."
+        - One minute per thumbnail, three values.
+    - kind: creative
+      title: Build the best one
+      steps:
+        - Choose one of the eighteen and draw it at the size of a postcard or larger.
+        - The arrangement must not change on the way.
+  rubric:
+    - { id: many, check: The six versions really are different., fix: "Move the camera. From above, from the floor, through a window. Shifting a tree is not a new version." }
+    - { id: sizes, check: There is a big one and a medium one and a small one., fix: "Cut the medium one in half, or let the big one run out of the frame. Clear differences, not polite ones." }
+    - { id: focus, check: People look at the right place first., fix: "Show it to someone for two seconds. Ask what they saw. If it was something else, take contrast away from that something else." }
+    - { id: faithful, check: The large drawing is still as clear as the thumbnail., fix: "Put them side by side and squint. Usually details have eaten the large shapes. Bring them together again." }
+  reflect: ["Which number was the best of your six? The first one?", "What did you leave empty?"]
+tutor:
+  welcome: "Your first idea is everybody’s first idea. Let us look at number five."
+  tips:
+    - "Draw the frames first, all six. Empty frames want to be filled."
+    - "Use a thick pen. It keeps you from drawing details."
+    - "Stuck? Draw the worst version you can think of. The good one is often its opposite."
+  mistakes:
+    - { sign: "Everything sits in the middle.", fix: "Move the main thing to one side and give it empty space in the direction it looks or moves.", keywords: [middle, center, boring, symmetrical] }
+    - { sign: "The picture is full to the edges.", fix: "Take one third away. Empty space makes the rest louder.", keywords: [full, crowded, busy, too much, cluttered] }
+    - { sign: "All six look alike.", fix: "Change the camera and not the objects. Lie down on the floor, climb onto the roof.", keywords: [alike, same, similar, ideas, stuck] }
+  hints:
+    - about: making a picture more interesting
+      keywords: [boring, interesting, arrange, better, dull, composition]
+      ladder:
+        - "What is this picture about? One word."
+        - "What is the largest shape right now, and does it help that word?"
+        - "The word is 'alone'. Now the house fills half of the frame, so it feels cozy. Make it as small as a pea and put it in the lower right. Let a huge dark sky take up two thirds. One small light in the window. Big: sky. Medium: hill. Small: house. Now it is alone."
+      review: demo
+  qa:
+    - { q: What about the rule of thirds?, keywords: [thirds, golden, ratio, rule], a: "It is a reminder that the middle is not the only place. Useful, but not magic. Big, medium, small gets you further." }
+    - { q: Do I really have to do this for every picture?, keywords: [every, always, skip, time], a: "For everything that takes longer than an hour, yes. Five minutes of thumbnails save whole evenings." }
+  praise: ["That one works from across the room. Exactly what we wanted.", "Number five was better, was it not? It nearly always is."]

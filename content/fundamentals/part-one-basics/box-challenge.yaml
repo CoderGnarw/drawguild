@@ -1,0 +1,58 @@
+quiz:
+  - type: choice
+    question: When do you check your boxes?
+    options: [After all hundred, After every group of five, Only if one looks wrong]
+    answer: 1
+    why: That way, what you find can still improve the next five.
+  - type: truefalse
+    question: You should finish the challenge before you go on to other lessons.
+    answer: false
+    why: Do a few each day beside the other lessons. Nothing here is locked.
+  - type: choice
+    question: In which direction do you extend the edges when you check?
+    options: [Toward you, Away from you, In both directions]
+    answer: 1
+    why: The lines have to come together with distance. Toward you they spread, and that is correct.
+homework:
+  title: One hundred boxes
+  minutes: 240
+  tasks:
+    - kind: drill
+      title: 100 boxes in groups of five
+      steps:
+        - About five to a page, each one at least as large as a matchbox.
+        - Check every group in a second color and write down one sentence about it.
+        - Vary direction, length and size. At least twenty should be extreme in some way.
+    - kind: creative
+      title: Box number 101
+      steps:
+        - Turn the last box into something. A robot head, a bus, a house for snails.
+  rubric:
+    - { id: all, check: All one hundred are done., fix: "Not there yet? Then this is a checkpoint and not a failure. Write down the number and hand in when you are done. There is no deadline." }
+    - { id: checked, check: I checked every group before I went on., fix: "Check the last three pages now. Then draw one more group with what you find." }
+    - { id: converge, check: "In the last twenty, no group spreads.", fix: "Find the group that does it most. Draw ten boxes in which you watch only that one." }
+    - { id: lines, check: The last lines are as confident as the first., fix: "Late boxes get sloppy when you rush. Fewer per day, and warm up first." }
+    - { id: compare, check: I compared the first page with the last., fix: "Lay them next to each other. This is your reward, so do not skip it." }
+  reflect: ["What is the clearest difference between the first page and the last?", "What did you do when it got boring?"]
+tutor:
+  welcome: "One hundred. You can grumble as much as you like, as long as you ghost your lines while you do it."
+  tips:
+    - "Five a day. That is one song and a half."
+    - "Keep page one on the wall. Look at it when you think nothing is happening."
+    - "If you are on autopilot, stop. Five awake are worth more than twenty asleep."
+  mistakes:
+    - { sign: "All your boxes look the same.", fix: "Start with a strange Y. One arm nearly gone, or one three times as long as the others.", keywords: [same, similar, all look, repeat, angle] }
+    - { sign: "You stopped checking.", fix: "Then you are only filling paper. Go back three pages and check those first.", keywords: [checking, extend, skip, forgot] }
+    - { sign: "You want to quit at 40.", fix: "Everyone does. Take two days off, then do one single box. Just one.", keywords: [quit, stop, boring, give up, enough, motivation] }
+  hints:
+    - about: finding your typical mistake
+      keywords: [mistake, wrong, pattern, always, typical, group]
+      ladder:
+        - "Look at your last five checks. Is it always the same group?"
+        - "For most people it is the group that is drawn last, or the vertical one. Which one do you draw without thinking?"
+        - "Say your groups are A, B and C. Mark on five boxes which one spreads. Four times C? Then draw the lines of group C first in the next five boxes, while you are still fresh. The mistake moves or disappears, and either way you have learned something."
+      review: demo
+  qa:
+    - { q: Is 50 enough?, keywords: [fifty, enough, less, half], a: "Fifty are much better than none. The real jump often comes between 50 and 100, though. Decide when you get there." }
+    - { q: Can I do it digitally?, keywords: [digital, tablet, canvas, straight line tool], a: "Yes, without the straight-line tool, without the stabilizer and without undo." }
+  praise: ["One hundred boxes. Hardly anyone does that. You can now think in space, and it stays with you.", "Done. Put the first and the last page next to each other and enjoy the view."]

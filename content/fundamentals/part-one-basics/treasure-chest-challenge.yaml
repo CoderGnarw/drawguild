@@ -1,0 +1,63 @@
+quiz:
+  - type: choice
+    question: How do you find the middle of a side that is seen at an angle?
+    options: [With a ruler, With the two diagonals, By eye, It has no middle]
+    answer: 1
+    why: The diagonals cross in the real center, whatever the angle.
+  - type: choice
+    question: Which form is the lid made of?
+    options: [Half a ball, Half a cylinder, A bent box]
+    answer: 1
+    why: Its ends are half ellipses, one above each short side of the box.
+  - type: truefalse
+    question: The iron bands on the lid are straight lines.
+    answer: false
+    why: They lie on a round surface, so they follow it like contour lines.
+  - type: match
+    question: What does the detail tell us?
+    pairs:
+      - { left: Dents and scratches, right: It has been used for a long time }
+      - { left: Three locks, right: Somebody has something to hide }
+      - { left: Dust and cobwebs, right: Nobody has opened it for years }
+    why: Every detail you add should answer a question about the thing.
+homework:
+  title: Ten treasure chests
+  minutes: 300
+  tasks:
+    - kind: drill
+      title: Five closed chests
+      steps:
+        - Box, center lines, lid, bands with thickness. Leave the construction visible.
+        - Five different proportions, five different angles.
+    - kind: creative
+      title: Five chests with a story, at least two of them open
+      steps:
+        - Decide who owns each one before you start.
+        - Give each three details that show it.
+  rubric:
+    - { id: box, check: The box is solid and has not twisted., fix: "Check its edges as in the box challenge. Repair the box first and draw the lid anew." }
+    - { id: lid, check: The lid sits exactly on the box., fix: "Both half ellipses must start and end at the corners. Their highest points lie above the middle of the short sides, which you find with the diagonals." }
+    - { id: thick, check: Bands and walls have a visible thickness., fix: "Add a second line next to one edge of each band. On an open chest, show the top of the wall." }
+    - { id: story, check: Someone could guess who the owner is., fix: "Show it to someone and ask. If they shrug, replace one ordinary detail with a strange one." }
+  reflect: ["What would you now do differently in chest number one?", "Which of the ten has the best story?"]
+tutor:
+  welcome: "The last challenge of Part One. For once, you may invent things. Do not disappoint the pirates."
+  tips:
+    - "Small sketches first. The proportions decide more than the ornaments."
+    - "One big form, one medium one, a few small ones. That already makes a design."
+    - "Wood grain on two planks. The viewer imagines the rest."
+  mistakes:
+    - { sign: "The lid looks crooked.", fix: "Its two ends do not match. Draw the center lines on both short sides and put the highest points above them.", keywords: [lid, crooked, twisted, arch] }
+    - { sign: "Everything looks like paper.", fix: "Thickness is missing. Give every band and every edge a side face.", keywords: [paper, flat, thin, cardboard] }
+    - { sign: "The bands do not follow the lid.", fix: "They are contour lines. Use the same half ellipse as on the ends, moved along the lid.", keywords: [band, straight, iron, follow] }
+  hints:
+    - about: drawing the open lid
+      keywords: [open, lid, hinge, turn]
+      ladder:
+        - "What stays in place when the lid opens?"
+        - "The back edge. It is the axle. All other points of the lid move in a circle around it, so on paper on an ellipse."
+        - "On one short side, draw an ellipse around the back corner that passes through the front corner. Choose a point on it: that is where the front corner is now. Do the same on the other side, at the same height. Connect the two. Then put the half cylinder on this new base."
+      review: demo
+  qa:
+    - { q: Do I have to do 100 like elsewhere?, keywords: [hundred, 100 chests, more], a: "No. Ten good ones, each with a different idea. If you catch fire, do more. I will not stop you." }
+  praise: ["Ten chests, and Part One is behind you. That is a real foundation.", "You invented something, and it stands. Welcome to the fun part."]

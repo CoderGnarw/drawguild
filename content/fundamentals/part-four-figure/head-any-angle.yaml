@@ -1,0 +1,61 @@
+quiz:
+  - type: choice
+    question: Where do the eyes sit in an adult head?
+    options: [In the upper third, Halfway up, In the lower third]
+    answer: 1
+    why: Halfway between the chin and the top of the skull. Hair and forehead take up more room than we think.
+  - type: order
+    question: How do you build a head?
+    items: [Ball, Flat side, Brow line and center line, Jaw, Ear, Features]
+    why: The face comes last. It sits on the lines you drew before.
+  - type: truefalse
+    question: In a head turned to the side, the far eye looks narrower than the near one.
+    answer: true
+    why: We see that eye more from the side, so it takes up less width.
+  - type: choice
+    question: The ears sit lower than the eyes in your drawing. Where is this head looking?
+    options: [Up, Down, Straight ahead]
+    answer: 0
+    why: When the head tilts back, the face rises and the ears sink. When it looks down, it is the other way round.
+homework:
+  title: Twelve heads
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: Twelve constructed heads
+      steps:
+        - Six directions, two each. Ball, side, lines, jaw, ear.
+        - Features only in six of them.
+    - kind: creative
+      title: The same person from three sides
+      steps:
+        - Invent somebody. Note two deviations from the average, such as a long nose and wide-set eyes.
+        - Draw them from the front, from the side and looking up. They should stay the same person.
+  rubric:
+    - { id: lines, check: The features sit on the contour lines., fix: "Put a finger on the center line. Nose, mouth and chin all belong on it, even when it bends." }
+    - { id: skull, check: There is enough skull behind the ear., fix: "In a side view, measure: from the ear to the back about as far as from the ear to the face." }
+    - { id: eyes, check: The eyes lie at half the height., fix: "Measure from the chin to the top of the skull, not to the hairline. Then move them down. It is almost always down." }
+    - { id: same, check: The invented person is recognizable in all three., fix: "Exaggerate the two deviations until a stranger would notice them." }
+  reflect: ["Which direction fell apart, and at which step?", "What makes your invented person unmistakable?"]
+tutor:
+  welcome: "A face is the front of a ball. Say it, then draw it."
+  tips:
+    - "Draw heads on real balls or eggs with a marker, then turn them. Unbeatable."
+    - "No eyes before the jaw is right. I know it is tempting."
+    - "Watch the ears. They tell you whether a head looks up or down."
+  mistakes:
+    - { sign: "The eyes slide off the face.", fix: "They do not follow the brow line. Draw it as a contour line around the ball, and set both eyes on it.", keywords: [slide, eyes, crooked, off, uneven] }
+    - { sign: "The head is too flat at the back.", fix: "Go back to the ball. The jaw hangs on the front of it, and the rest stays round.", keywords: [flat, back, skull, small head] }
+    - { sign: "It looks like someone else.", fix: "Likeness lies in the deviations. Find the two largest ones and push them.", keywords: [likeness, someone else, not similar, portrait, resemble] }
+  hints:
+    - about: placing the features on a turned head
+      keywords: [place, features, eyes, nose, turned, angle]
+      ladder:
+        - "Where does the center line of the face run? Draw it before anything else."
+        - "The brow line crosses it. At this crossing sits the root of the nose. Left and right of it are the eyes."
+        - "The head is turned right. The center line has moved right and bulges to the right. The crossing is the root of the nose. The near eye gets its full width, the far one about half to two thirds. The tip of the nose sticks out beyond the center line, in the direction the face is looking. The mouth lies on the line again."
+      review: demo
+  qa:
+    - { q: "Does that work for manga, too?", keywords: [manga, anime, cartoon, style], a: "Yes. The same ball and the same lines. Only the proportions change: larger eyes, smaller nose, pointed chin." }
+    - { q: How do I draw hair?, keywords: [hair, hairstyle], a: "As a form that sits on the skull, a few millimeters outside the ball. Large clumps first, then the shadow between them, single strands last." }
+  praise: ["It turned, and nothing slid off. That was the whole point.", "I would recognize this person. Even from behind."]

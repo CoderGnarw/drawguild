@@ -1,0 +1,66 @@
+quiz:
+  - type: match
+    question: Which joint for which stroke?
+    pairs:
+      - { left: A line across the whole page, right: Shoulder }
+      - { left: "Small, quick hatching", right: Wrist }
+      - { left: The dot in an eye, right: Fingers }
+    why: The longer the stroke, the further the pivot should be from the pen.
+  - type: choice
+    question: Your long lines all bend the same way. What is the most likely cause?
+    options: [The paper is too smooth, You turn from the wrist or the elbow, You press too lightly, The pen is too thin]
+    answer: 1
+    why: A near pivot draws a small circle, and you see a piece of it as a bend.
+  - type: truefalse
+    question: You should turn the paper so that the stroke is comfortable for your arm.
+    answer: true
+    why: Your arm has a few directions it likes. Turning the page puts the line into one of them.
+  - type: choice
+    question: Your wrist starts to tingle after 20 minutes. What now?
+    options: [Push through, Hold the pen more tightly, Stop and rest for today, Switch to a heavier pen]
+    answer: 2
+    why: Tingling is a warning. Your drawing arm has to last a lifetime.
+homework:
+  title: Wake up the shoulder
+  minutes: 25
+  tasks:
+    - kind: drill
+      title: Three pages of big movements
+      steps:
+        - Page one, large circles over each other, five minutes. Change direction halfway.
+        - Page two, long lines from edge to edge, in all directions.
+        - Page three, large S-curves that cross the whole sheet.
+    - kind: creative
+      title: Draw one object as large as the page
+      steps:
+        - A shoe, a pan, a plant. It has to touch at least three edges of the paper.
+        - Only shoulder and elbow. If the wrist sneaks in, notice it and go on.
+  rubric:
+    - { id: elbow, check: My elbow moved while I drew the long lines., fix: "Put a coin under your elbow. If it is still there after the line, the shoulder was asleep." }
+    - { id: loose, check: My grip was loose the whole time., fix: "Stop every two minutes, let go of the pen completely, and pick it up again. Tension creeps in when you concentrate." }
+    - { id: size, check: The big drawing touches three edges., fix: "Small drawings come from the wrist. Draw it again, with the first line going right across the page." }
+    - { id: nopain, check: Nothing hurt., fix: "Stop for today. Check your chair, your grip and how long you sat without a break. If it returns, see a doctor before you go on." }
+  reflect: ["What did the shoulder strokes feel like at the start, and at the end?", "Where did you feel tension?"]
+tutor:
+  welcome: "You are about to feel clumsy. That is the shoulder waking up. Give it two weeks."
+  tips:
+    - "Film your arm for thirty seconds while you draw. You will see at once which joint is working."
+    - "Stand up and draw on paper taped to a wall for five minutes. The wrist cannot cheat there."
+    - "If your knuckles turn white, you are strangling the pen."
+  mistakes:
+    - { sign: "Your forearm is glued to the table.", fix: "Lift it, or let it slide on the side of your little finger. A resting forearm shuts the shoulder off.", keywords: [forearm, table, resting, glued, stuck] }
+    - { sign: "You grip the pen too hard.", fix: "Let it lie in your hand. Shake out, start again, and press half as much as you think you need.", keywords: [grip, tight, press, cramp, white knuckles] }
+    - { sign: "Your shoulder creeps up to your ear.", fix: "Breathe out and drop it. A raised shoulder is stiff and tires quickly.", keywords: [shoulder up, tense, stiff, neck, tension] }
+  hints:
+    - about: drawing from the shoulder
+      keywords: [shoulder, arm, elbow, wrist, pivot]
+      ladder:
+        - "Where is your elbow at the end of the stroke, compared with the start?"
+        - "If it did not move, start bigger. Draw a circle in the air the size of a dinner plate. That cannot be done from the wrist."
+        - "Hover over the page. Swing plate-sized circles, ten rounds. Make them smaller without changing the feeling: saucer, then cup. Now touch down. That is a shoulder ellipse. For a line, swing straight instead of round."
+      review: demo
+  qa:
+    - { q: Do I have to change how I hold the pen?, keywords: [grip, tripod, overhand, hold], a: "No. The normal writing grip works. Hold it a bit further back and more loosely. The overhand grip, with the pencil under your palm, is good for shading large areas later." }
+    - { q: I am left-handed. Is anything different?, keywords: [left, lefty, left handed], a: "Mirror everything. Put the lamp on your right side, and start hatching from the right so that you do not smear it. The exercises are the same." }
+    - { q: Will I always have to draw like this?, keywords: [always, forever, tiny, small drawing], a: "For long strokes, yes. For small details you will use the wrist and fingers again. The difference is that you will choose, instead of having no choice." }
+  praise: ["Good. Tomorrow it will feel a little less strange.", "You moved the whole arm. Your lines have just been given room to grow."]

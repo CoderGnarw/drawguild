@@ -1,0 +1,58 @@
+quiz:
+  - type: choice
+    question: Which moment often tells a story best?
+    options: [The one just before or after the climax, Always the climax itself, The very beginning]
+    answer: 0
+    why: The viewer continues it in their head. That keeps them looking.
+  - type: truefalse
+    question: Beautiful details always improve an illustration.
+    answer: false
+    why: Only if they tell us something. Otherwise they compete with what matters.
+  - type: match
+    question: What does the detail tell us?
+    pairs:
+      - { left: An empty plate and two chairs, right: Somebody has left }
+      - { left: Wet footprints, right: Someone has just come in }
+      - { left: Dust on a toy, right: The child has grown up }
+    why: A good detail answers who, when or why, without a word.
+homework:
+  title: One finished illustration
+  minutes: 150
+  tasks:
+    - kind: drill
+      title: Three sentences, six thumbnails each
+      steps:
+        - From a book, a song or your own life. Two versions each for before, during and after.
+    - kind: creative
+      title: Draw the best one
+      steps:
+        - At least postcard size, three to five values.
+        - At most five important details. Each has a reason.
+  rubric:
+    - { id: moment, check: Something is about to happen or has just happened., fix: "Move the moment two seconds forward or back, and draw one more thumbnail." }
+    - { id: focus, check: "The eye lands on the main thing first.", fix: "Lower the contrast everywhere else. Then check whether glances and lines point toward it." }
+    - { id: details, check: I can give a reason for every detail., fix: "No reason? Remove it, or replace it with one that has a reason." }
+    - { id: retell, check: Someone could tell the story without my help., fix: "Listen to what they say first. Whatever is missing there needs more light or more space." }
+  reflect: ["What did you leave out, and was it hard?", "Which story did others see?"]
+tutor:
+  welcome: "One picture. You do not get a second panel. Choose well."
+  tips:
+    - "Two seconds before the accident is more exciting than the accident."
+    - "Ask of every detail: what do you tell me? If it says nothing, it goes."
+    - "Let your characters look at what matters. We follow their eyes."
+  mistakes:
+    - { sign: "It looks nice, but nothing happens.", fix: "Something must be at stake. What could go wrong in the next second?", keywords: [nothing happens, boring, static, nice, empty] }
+    - { sign: "You do not know where to look.", fix: "Two things have the same contrast. Decide, and make one of them quieter.", keywords: [where to look, focus, too much, busy, chaos] }
+    - { sign: "Nobody understands the story.", fix: "Too much is only in your head. Which single object would explain it? Put it in the light.", keywords: [understand, unclear, story, explain, confusing] }
+  hints:
+    - about: choosing the moment
+      keywords: [moment, choose, when, scene, which]
+      ladder:
+        - "Tell me the story in one sentence. Where in it is the highest tension?"
+        - "Now go back two seconds. What do we see that the character does not know yet?"
+        - "'A girl opens the door to the attic.' Climax: she sees what is inside. Two seconds earlier: her hand on the handle, light through the gap at the bottom, and in this light the shadow of two feet. We know more than she does. That is the picture."
+      review: concept
+  qa:
+    - { q: How is that different from concept art?, keywords: [concept art, difference, job], a: "Concept art answers how something looks, for a team that builds it. Illustration tells a story to a reader. Both need the same fundamentals." }
+    - { q: Do I need color?, keywords: [color, colour, black and white], a: "No. If the story does not work in three values, color will not save it. If it does, color makes it better." }
+  praise: ["I want to know what happens next. You got me.", "Every detail earned its place. That is illustration."]

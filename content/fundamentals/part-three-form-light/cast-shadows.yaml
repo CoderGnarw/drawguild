@@ -1,0 +1,64 @@
+quiz:
+  - type: choice
+    question: Which two lines give you the tip of a shadow?
+    options: [Horizon and vertical, The light ray and the line along the ground, Two light rays]
+    answer: 1
+    why: The ray goes through the top of the corner, the ground line through its foot. The shadow ends where they meet.
+  - type: truefalse
+    question: For a drawing, you can treat rays of sunlight as parallel.
+    answer: true
+    why: The sun is so far away that the difference does not matter. With a lamp the rays spread out.
+  - type: match
+    question: What does the shadow tell us?
+    pairs:
+      - { left: "Shadow touches the object, short and dark", right: "It stands there, and the light comes from above" }
+      - { left: Shadow is separate from the object, right: The object is in the air }
+      - { left: Shadow is very long, right: The light is low }
+    why: A shadow shows where a thing is, better than the thing does itself.
+  - type: choice
+    question: A shadow falls across the floor and meets a wall. What does it do?
+    options: [It ends, It bends and goes up the wall, It continues below the wall]
+    answer: 1
+    why: It lies on whatever surface is there. On the wall it goes up.
+homework:
+  title: Glued to the ground
+  minutes: 50
+  tasks:
+    - kind: drill
+      title: Five constructed shadows
+      steps:
+        - Three boxes with different light. One cylinder. One object in front of a wall.
+        - Keep all construction lines visible, rays in a second color.
+    - kind: creative
+      title: A shadow that tells a story
+      steps:
+        - Draw a harmless object or person with a shadow that shows something else.
+        - Or draw only the shadow, and let us guess who throws it.
+  rubric:
+    - { id: rays, check: All rays of the sun run parallel., fix: "Lay a ruler on the first one and shift it. Check each of the others." }
+    - { id: foot, check: The shadow begins at the foot of the object., fix: "If there is a gap, the object floats. Start the ground line exactly at the lower corner." }
+    - { id: dark, check: It is darkest and sharpest near the object., fix: "Add a layer at the foot. Soften the far border with one light pass." }
+    - { id: follow, check: The shadow follows the surface it falls on., fix: "Look for each bend in the ground. The shadow bends in exactly the same place." }
+  reflect: ["Did the constructed shadow look different from what you would have guessed?", "Where could you use a shadow to tell something?"]
+tutor:
+  welcome: "Without a shadow, everything floats. Let us bring things back down to earth."
+  tips:
+    - "Two arrows at the edge of the page: one for the ray, one for the ground. Then never discuss it again."
+    - "The darkest line is right where the object touches the ground. Thin, but dark."
+    - "Go outside at the end of a sunny day. The best shadows are free."
+  mistakes:
+    - { sign: "The object floats.", fix: "The shadow starts beside it and not at its foot. Close the gap and darken the contact line.", keywords: [float, hover, gap, not touching] }
+    - { sign: "The shadow looks like a hole.", fix: "It is too black everywhere. Let it get lighter with distance, and soften the far border.", keywords: [hole, black, too dark, stain] }
+    - { sign: "Shadows go in different directions.", fix: "With the sun, all of them run parallel. Check against your two arrows.", keywords: [direction, different, inconsistent, wrong way] }
+  hints:
+    - about: constructing the shadow
+      keywords: [construct, shadow, length, where, find, tip]
+      ladder:
+        - "Take only one corner of the box. Where is its foot, and where is its top?"
+        - "From the foot, one line along the ground, away from the light. From the top, one line down along the ray. Where do they meet?"
+        - "Light from the upper left. Right front corner: from its foot draw a line to the right, slightly downward. From its top draw a line down to the right at your ray angle. They cross about one box width away. Mark it. Now the same with the back corner, using parallels. Connect the marks with each other and with the feet. That is the outline of the shadow."
+      review: demo
+  qa:
+    - { q: Do I always have to construct it?, keywords: [always, construct, guess, every time], a: "No. After ten constructed ones you will guess well. For simple pictures, a dark ellipse beneath the thing often does the job." }
+    - { q: What color is a shadow?, keywords: [color, colour, blue, grey], a: "Outdoors, often a bit blue, because it is lit by the sky and not by the sun. Indoors it takes on the color of the walls. In a drawing, value matters far more." }
+  praise: ["It stands. Nobody could push it over.", "Two lines instead of a guess. That is how you build trust with a viewer."]
