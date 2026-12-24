@@ -11,7 +11,7 @@ import { LessonRail } from "@/components/lesson/stage";
 import { TutorMoment, TutorPanel, type TutorData } from "@/components/lesson/tutor";
 import { LevelTag, mediumText, minutesText } from "@/components/ui/bits";
 import { Icon } from "@/components/ui/icon";
-import { parts, trackById } from "@/lib/config/curriculum";
+import { methodTracks, parts, trackById } from "@/lib/config/curriculum";
 import { repoUrl, site } from "@/lib/config/site";
 import { getGuide, getLesson, getLibrary } from "@/lib/content/loader";
 
@@ -28,11 +28,12 @@ export default async function LessonPage({ params }: PageProps<"/learn/[slug]">)
   const lesson = getLesson((await params).slug);
   if (!lesson) notFound();
   const { meta, quiz, homework, tutor: script } = lesson;
-  const { lessons, glossary } = getLibrary();
+  const { lessons, glossary, pictures } = getLibrary();
   const index = lessons.indexOf(lesson);
   const next = lessons.slice(index + 1).find((l) => l.meta.track === meta.track);
   const part = parts.find((p) => p.id === meta.part);
   const group = part ? `Part ${part.number}: ${part.title}` : meta.track === "community" ? "Community lesson" : trackById.get(meta.track)?.title;
+  const own = methodTracks.find((t) => t.id === meta.track);
   const gear = meta.gear.map(getGuide).filter((g) => g !== undefined);
   const needs = meta.prerequisites.map(getLesson).filter((l) => l !== undefined).map((l) => ({ slug: l.meta.slug, title: l.meta.title }));
   const data: TutorData = { lessonTitle: meta.title, script, sections: lesson.sections, homework, glossary };
@@ -42,7 +43,7 @@ export default async function LessonPage({ params }: PageProps<"/learn/[slug]">)
   return (
     <article className="shell">
       <header className="max-w-3xl pt-10 pb-8 md:pt-14">
-        <p className="text-soft"><Link className="link" href={`/path#${meta.part ?? meta.track}`}>{group}</Link></p>
+        <p className="text-soft"><Link className="link" href={`/path/${own?.medium ?? "both"}#${meta.part ?? meta.track}`}>{group}</Link></p>
         <h1 className="mt-2 text-4xl md:text-6xl">{meta.title}</h1>
         <p className="mt-4 text-lg text-soft md:text-xl">{meta.description}</p>
         <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-1">
@@ -68,7 +69,7 @@ export default async function LessonPage({ params }: PageProps<"/learn/[slug]">)
           ]} />
         </div>
         <div className="min-w-0 max-w-3xl pt-8 lg:pt-0">
-          <Mdx source={lesson.source} glossary={glossary} lesson={{ slug: meta.slug, duration: meta.duration }} />
+          <Mdx source={lesson.source} glossary={glossary} pictures={pictures} lesson={{ slug: meta.slug, duration: meta.duration }} />
 
           <section id="quiz" className="mt-16 border-t pt-8">
             <h2 className="mb-5 text-3xl md:text-4xl">Check yourself</h2>
@@ -102,7 +103,7 @@ export default async function LessonPage({ params }: PageProps<"/learn/[slug]">)
             <Link href={next ? `/learn/${next.meta.slug}` : "/path"} className="btn">{next ? "Go on" : "All lessons"}<Icon name="arrow" /></Link>
           </nav>
           <p className="mt-8 text-[0.95rem] text-soft">
-            Found a mistake? <a className="link" href={`${repoUrl}/edit/${site.repo.branch}/${lesson.file}`}>Edit this lesson</a> or <Link className="link" href={`/community?topic=lesson:${meta.slug}`}>ask in the forum</Link>. Text and diagrams: CC BY-SA 4.0.
+            Found a mistake? <a className="link" href={`${repoUrl}/edit/${site.repo.branch}/${lesson.file}`}>Edit this lesson</a> or <Link className="link" href={`/community?topic=lesson:${meta.slug}`}>ask in the forum</Link>. Text and diagrams: CC BY-SA 4.0. <Link className="link" href="/about#pictures">Where the pictures come from</Link>.
           </p>
         </div>
       </div>

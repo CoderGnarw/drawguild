@@ -1,0 +1,72 @@
+quiz:
+  - type: order
+    question: Put the four passes in order.
+    items: [Block in the big shapes, Separate light and shadow, Turn the forms and set the edges, Add details and highlights]
+    why: From large to small. Each pass stands on the one before it.
+  - type: choice
+    question: How do you test whether your values work?
+    options: [You add more colors, "You look at the picture without its colors", You zoom in as far as possible, You print it]
+    answer: 1
+    why: Without color, only light and dark are left. If the picture still reads, the values are right.
+  - type: truefalse
+    question: A light spot in the shadow may be as bright as the light side.
+    answer: false
+    why: Then the two groups mix, and the form falls apart. The brightest shadow stays darker than the darkest light.
+  - type: choice
+    question: Where do the details belong?
+    options: [Everywhere, for a finished look, In the background, In the first pass, "In the one or two places where people should look"]
+    answer: 3
+    why: Details pull the eye. If they are everywhere, they pull it nowhere.
+homework:
+  title: Learn from a master, then do it yourself
+  minutes: 90
+  tasks:
+    - kind: drill
+      title: A copy in twenty strokes
+      steps:
+        - Take the peaches by Chardin or another painting from this site.
+        - Copy it in at most twenty strokes with a very large brush.
+        - Compare both as tiny pictures. What is lighter or darker than in the original?
+    - kind: creative
+      title: Breakfast
+      steps:
+        - Put two or three things from your breakfast under one lamp.
+        - Make three tiny value sketches and choose one.
+        - Paint it in four passes, and save a copy after each one.
+        - Put details in one place only.
+  rubric:
+    - { id: thumb, check: "You can read the picture at the size of a stamp.", fix: "Go back to the block-in. Make the background clearly lighter or darker than the object." }
+    - { id: groups, check: "Light and shadow are two clear groups.", fix: "Paint the whole shadow side as one calm area again. Then rebuild it carefully." }
+    - { id: edges, check: "There’s at least one hard, one soft and one lost edge.", fix: "Look for a place where dark meets dark, and paint across the border." }
+    - { id: focus, check: "The details are in one place and not everywhere.", fix: "Paint over the details in the corners with a large brush. Yes, really." }
+  reflect: ["Which of your four saved steps do you like best?", "When did you zoom in too early?"]
+tutor:
+  welcome: "Zoom out. Further. Now we can start."
+  tips:
+    - "Set yourself a smallest zoom level for the first half hour, and don’t go closer."
+    - "If you don’t know how to go on, squint, and fix the largest mistake you see."
+    - "Mirror the picture. Your eye gets used to mistakes, and then it’s awake again."
+  mistakes:
+    - { sign: "It looks dirty.", fix: "Light and shadow have mixed. Separate them into two groups again and pick cleaner colors from the light side.", keywords: [dirty, muddy, mud, grey] }
+    - { sign: "It looks blurry.", fix: "Too much soft brush. Take a hard one and set three clear edges: at the cast shadow, at an overlap, and at the focus.", keywords: [blurry, soft, fuzzy, out of focus, smooth] }
+    - { sign: "I get lost in details.", fix: "Zoom out and set a clock. No brush smaller than a thumbnail until the third pass.", keywords: [detail, details, lost, zoom, hours] }
+  hints:
+    - about: how to begin
+      keywords: [start, begin, empty, blank, first]
+      ladder:
+        - "What are the three largest areas in your picture? Not things, areas."
+        - "Which of them is the darkest, and which the lightest? Give each one tone."
+        - "Fill the canvas with a middle tone. Paint the table as one stripe, the background as a second, darker area, and the object as a third one in between. That’s your block-in. It takes two minutes."
+      review: demo
+    - about: making it look round
+      keywords: [round, form, flat, volume, 3d]
+      ladder:
+        - "Where’s the border between light and shadow on your object? Trace it with a finger."
+        - "Is this border softer than the edge of the cast shadow? It should be."
+        - "Paint the light side and the shadow side as two flat areas. Pick up the color between them and paint a narrow band along the border. Then add a bit of reflected light at the bottom, darker than anything on the light side."
+      review: demo
+  qa:
+    - { q: "Should I start in grey and add color later?", keywords: [grey, grayscale, black and white, color later], a: "You can. It’s easier to get the values right. Adding color afterward often looks pale, though, so try both and see which one you like." }
+    - { q: "How many layers do I need for painting?", keywords: [layers, how many], a: "Two or three. Background and object, and maybe one to try something out. Many painters merge all the time." }
+    - { q: "Is it all right to copy paintings?", keywords: [copy, copying, master study], a: "For practice, yes. Artists have learned that way for centuries. Write the name of the original next to it when you show it to someone." }
+  praise: ["I can read it from across the room. That’s a picture.", "You left the corners alone. That takes character."]

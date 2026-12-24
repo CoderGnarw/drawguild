@@ -83,7 +83,7 @@ export function overallLevel(s: ProgressState, lessons: LessonSummary[]): Level 
 
 export function earnedMilestones(s: ProgressState, lessons: LessonSummary[]): { milestone: Milestone; done: number; total: number; earned: boolean }[] {
   return milestones.map((m) => {
-    const need = m.part ? lessons.filter((l) => l.part === m.part).map((l) => l.slug) : (m.lessons ?? []);
+    const need = m.part ? lessons.filter((l) => l.part === m.part && l.medium === "both").map((l) => l.slug) : (m.lessons ?? []);
     const done = need.filter((slug) => isComplete(s, slug)).length;
     return { milestone: m, done, total: need.length, earned: need.length > 0 && done === need.length };
   });

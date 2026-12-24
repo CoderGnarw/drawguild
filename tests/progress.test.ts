@@ -112,4 +112,19 @@ describe("learning path", () => {
     expect(pathCompletion(path, s)).toEqual({ done: 2, total: 3, percent: 67 });
     expect(nextLesson(path, finish(s, "setup"))).toBeUndefined();
   });
+
+  it("adds the lessons for the learner's own tools", () => {
+    const all = [...lessons, lesson("layers", { track: "digital-art", part: undefined, medium: "digital" }), lesson("charcoal", { track: "classic-art", part: undefined, medium: "classic" })];
+    const method = (medium: Profile["medium"]) => buildPath(all, { ...profile, medium }).method.map((l) => l.slug);
+    expect(method("digital")).toEqual(["layers"]);
+    expect(method("classic")).toEqual(["charcoal"]);
+    expect(method("both")).toEqual(["layers", "charcoal"]);
+    expect(method("undecided")).toEqual([]);
+  });
+
+  it("does not ask for a digital lesson before it gives a paper person the milestone", () => {
+    const all = [...lessons, lesson("tablet-setup", { part: "part-zero-getting-started", medium: "digital" })];
+    const s = finish(setProfile(emptyProgress, { ...profile, medium: "classic" }), "setup");
+    expect(earnedMilestones(s, all).find((m) => m.milestone.part === "part-zero-getting-started")).toMatchObject({ done: 1, total: 1, earned: true });
+  });
 });

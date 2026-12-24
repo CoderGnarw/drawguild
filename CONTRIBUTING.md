@@ -67,6 +67,7 @@ A lesson may take five minutes or an hour. If it needs more, make two.
 | `skills` | At least one of `habits` `line` `ellipse` `form` `construction` `perspective` `texture` `observation` `value` `light` `figure` `composition` `design` `color` |
 | `tags` | Extra words for the search |
 | `gear` | Slugs of equipment guides that matter here |
+| `picture` | The cover in the list of lessons, a name from [`content/pictures.yaml`](content/pictures.yaml) |
 | `author` | Your name. Required for community lessons |
 | `resources` | `type` (`video` `forum` `article` `book`), `title`, `url`, `source`, `license`, and a `note` if it helps |
 | `quiz`, `homework`, `aiTutor` | `<file>.yaml#quiz`, `#homework`, and `#tutor` |
@@ -78,6 +79,8 @@ Unknown fields are rejected, so a typo can't go unnoticed.
 | Tag | |
 | --- | --- |
 | `<Fig name="box-faces">Caption</Fig>` | One of our diagrams. All names are in `components/diagrams` |
+| `<Pic name="durer-hands">Caption</Pic>` | A drawing or painting. All names are in [`content/pictures.yaml`](content/pictures.yaml). The maker is shown on its own |
+| `<Pics>` | Around two `<Pic>` tags, to compare them side by side |
 | `<Video id="…" title="…" by="…" note="…" />` | A YouTube video. `src="/videos/…"` plays one of our own |
 | `<Why q="…">` | A question with an answer to open |
 | `<Predict q="…" options={["…", "…"]} answer={0}>` | Guess first, then see the explanation. Counting starts at 0, and the options are shuffled |
@@ -93,7 +96,9 @@ Lines between an opening tag and its text stay empty, otherwise Markdown inside 
 ### Pictures and videos
 
 - **Diagrams** are SVG in `components/diagrams`, so they stay sharp and work offline. Blue is construction, red is a correction or the thing to look at, dark is the drawing. If you can't draw SVG, attach a sketch to your pull request and somebody will help.
-- **Photos and scans** go into `public/`, with a line in [`public/LICENSES.md`](public/LICENSES.md).
+- **At least three pictures or diagrams per lesson,** outside of closed answers. A picture belongs next to the sentence that it proves. If a question is about a picture, the picture comes first.
+- **Drawings and paintings** are in `public/art`. There are over a hundred, so look there first. To add one, follow the three steps in [`public/LICENSES.md`](public/LICENSES.md).
+- **Captions say what to look at,** and only what is really there. "Look at the bent fingers" is good. "A masterpiece" isn't.
 - **Videos** should be free to watch, calm, and made by the person who uploaded them. Watch them to the end.
 
 ### What editors look at

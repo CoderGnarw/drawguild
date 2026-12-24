@@ -1,0 +1,74 @@
+quiz:
+  - type: choice
+    question: What gets rid of the small hooks at the end of hatching strokes?
+    options: [Pressing harder, "Lifting the pencil while the stroke is still moving", Drawing more slowly, Using a ruler]
+    answer: 1
+    why: The hook appears when the hand turns around while the pencil still touches the paper. Take off like a plane.
+  - type: truefalse
+    question: Blending with a paper stump makes a tone darker.
+    answer: false
+    why: It only spreads the graphite that is already there. For a darker tone you need more graphite.
+  - type: order
+    question: Put the steps of a dark, smooth patch in order.
+    items: [Lay down one light layer of parallel strokes, Add a layer at a slight angle, Add more layers where it should be darker, Wipe over it with a paper stump, Draw a few strokes on top again]
+    why: Tone first, smoothness second. A last layer of strokes brings back some life.
+  - type: match
+    question: What happens when you do this?
+    pairs:
+      - { left: You press very hard, right: The paper goes shiny and takes no more graphite }
+      - { left: You blend with a finger, right: Greasy blotches that cannot be erased }
+      - { left: You add a layer at a slight angle, right: The tone gets evenly darker }
+    why: Layers build a tone. Force and grease destroy the surface.
+homework:
+  title: Three spheres, three ways
+  minutes: 50
+  tasks:
+    - kind: drill
+      title: A value scale, twice
+      steps:
+        - Draw a scale of five boxes with hatching only. The first box stays empty.
+        - Draw the same scale next to it and blend it.
+        - Squint. Do both scales have the same steps?
+    - kind: creative
+      title: The same egg three times
+      steps:
+        - Put an egg or a ball under one lamp.
+        - Draw it with hatching only, all strokes in one direction.
+        - Draw it with hatching that follows the form.
+        - Draw it blended, with one hard edge where the cast shadow begins.
+  rubric:
+    - { id: even, check: "In my best patch, no single stroke jumps out.", fix: "Slow down between the strokes, not during them. Same distance, same pressure, lift at the end." }
+    - { id: range, check: "My darkest dark is really dark.", fix: "Change to a softer pencil and add layers. Compare it with something black on your table." }
+    - { id: clean, check: "There are no greasy smudges.", fix: "Put a sheet under your hand and use a stump, never a finger." }
+    - { id: hardedge, check: "The blended egg still has at least one hard edge.", fix: "Redraw the edge of the cast shadow with a sharp pencil after blending." }
+  reflect: ["Which of the three eggs do you like best, and why?", "In which direction does your hand hatch most easily?"]
+tutor:
+  welcome: "Grey is just white paper with patience on it."
+  tips:
+    - "Turn the paper, not your wrist. Your best hatching direction is always the same one."
+    - "Sharpen often. A blunt pencil makes strokes of all kinds of widths."
+    - "Squint at your patch. If you see lines, the gaps are uneven."
+  mistakes:
+    - { sign: "The patch looks striped.", fix: "The distances vary. Draw the next patch more slowly between strokes, and keep the rhythm like a clock.", keywords: [striped, stripes, uneven, lines visible, gaps] }
+    - { sign: "Everything looks like fog.", fix: "You blended everything. Put strokes back on top and give the picture two or three hard edges.", keywords: [fog, foggy, blurry, soft, smooth, wax] }
+    - { sign: "The paper is shiny and won’t get darker.", fix: "You pressed too hard. That spot is lost. Next time use a softer pencil and layers.", keywords: [shiny, darker, press, burnish, slippery] }
+  hints:
+    - about: making a tone darker
+      keywords: [dark, darker, black, pale, contrast]
+      ladder:
+        - "What have you changed so far: the pressure, the pencil, or the number of layers?"
+        - "Pressure is the worst of the three. Try the other two."
+        - "Take a 4B. Lay one light layer. Turn the paper a little and lay the next one. After four layers it is darker than anything you could press, and you can still erase it."
+      review: demo
+    - about: smoothing a patch
+      keywords: [smooth, blend, stump, rough, grainy]
+      ladder:
+        - "Is the patch even before you blend it? Squint at it."
+        - "If it’s uneven, blending only makes it soft and uneven. Fill the light gaps first."
+        - "Fill the gaps with short, light strokes. Then wipe with a stump along the form. Then draw a few clear strokes on top, so that it doesn’t look like fog."
+      review: concept
+  qa:
+    - { q: "Which pencils do I need?", keywords: [which pencil, grade, hb, 2b, 4b, need], a: "Two are enough: an HB for light things and a 4B for dark ones. Add a kneaded eraser before you add more pencils." }
+    - { q: "Should the strokes follow the form?", keywords: [direction, follow, form, one direction], a: "Both work. One direction looks calm, strokes along the form explain how it turns. Choose one for each drawing and stay with it." }
+    - { q: "Is a tissue all right for blending?", keywords: [tissue, cotton, stump, blend with], a: "Yes, for large areas. It is hard to control near an edge, so use a rolled paper stump there." }
+  praise: ["That’s an even grey. Do you know how many people can’t do that?", "Calm, even, dark where it has to be. Good."]

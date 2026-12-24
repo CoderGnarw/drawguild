@@ -10,7 +10,9 @@ Everything is free: no paywall, no ads, no tracking, no account for learning. Th
 
 ## What's in it
 
-- **45 lessons.** Parts Zero to Three are complete: getting started, basics, construction, form and light. Part Four (figure), Part Five (composition) and the six style tracks have their first lessons.
+- **55 lessons.** Parts Zero to Three are complete: getting started, basics, construction, form and light. Part Four (figure), Part Five (composition) and the six style tracks have their first lessons.
+- **Three doors.** *Classic Art* for pencil, ink, charcoal and paint, *Digital Art* for layers, brushes and clean line art, and *Both Methods* for everything.
+- **Pictures in every lesson.** Drawings and paintings by Leonardo, Dürer, Hokusai, Turner and many others, next to diagrams of our own. All of them are free to use.
 - **The same structure every time.** The idea, a demonstration, something to think about, practice, a quiz, and homework with a list to check it yourself.
 - **Drills that look at your line.** Line and ellipse drills measure wobble and aim. In the labs you turn boxes, move lamps, and repair a broken perspective.
 - **A canvas** with layers, pen pressure, guides for exercises, undo, and PNG export. It keeps your sheet when you close the page.
@@ -61,9 +63,9 @@ Next.js (App Router), TypeScript, Tailwind CSS, and MDX. No database, no paid se
 ```
 app/                 pages, the community's server actions, API routes
 components/          interface, drills, canvas, diagrams
-content/             lessons, equipment guides, glossary
+content/             lessons, equipment guides, glossary, and pictures.yaml with every picture's source
   fundamentals/      Parts Zero to Five
-  tracks/            manga, comic, illustration, concept art, realism, color and painting
+  tracks/            classic art, digital art, manga, comic, illustration, concept art, realism, color and painting
   advanced/          professional track (Phase 2)
   community/         lessons written by the community
   equipment/         classic, digital, what not to buy
@@ -76,7 +78,7 @@ lib/
   tutor/             TutorEngine interface and the rule-based tutor
   canvas/ geometry/  drawing engine and perspective math, without React
   community/ auth/   posts and sign-in
-public/              icons and the service worker
+public/              pictures, icons and the service worker
 ```
 
 Where to change things:
@@ -94,11 +96,11 @@ An account is free forever, and only needed for the community. Later it may also
 
 ## Roadmap
 
-**Phase 1, this version.** Everything above.
+**Phase 1, done.** Everything above.
 
 **Phase 2**
 - Complete professional track: portfolio, briefs, critique in a team
-- More depth for classic materials
+- More depth for classic materials: colored pencils, gouache, acrylic, and oil
 - Original videos. `<Video src="…">` already plays files of our own
 - More lessons for figure, composition, and every style track. The planned topics are in `lib/config/curriculum.ts` and are shown on the site as upcoming
 - Optional progress sync
@@ -119,7 +121,7 @@ Found a security problem? Please don't describe it in public. Open an issue that
 - **Code:** [MIT](LICENSE)
 - **Lessons, guides, glossary, and diagrams** (`content/`, `components/diagrams/`): [CC BY-SA 4.0](LICENSE-CONTENT)
 - **Fonts:** Atkinson Hyperlegible Next and Grenze, [SIL Open Font License](app/fonts/LICENSE-OFL.txt)
-- **Icons and logo:** see [public/LICENSES.md](public/LICENSES.md)
+- **Pictures, icons and logo:** see [public/LICENSES.md](public/LICENSES.md). The old drawings and paintings are in the public domain
 - **Embedded videos and linked pages** belong to their authors, who are named next to them.
 
 Drawings and posts in the community belong to the people who made them.

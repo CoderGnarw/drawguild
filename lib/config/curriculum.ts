@@ -5,6 +5,8 @@
 
 export const TRACKS = [
   "fundamentals",
+  "classic-art",
+  "digital-art",
   "manga",
   "comic",
   "illustration",
@@ -37,6 +39,16 @@ export const levelLabel: Record<Level, string> = {
 
 export const MEDIA = ["digital", "classic", "both"] as const;
 export type Medium = (typeof MEDIA)[number];
+
+/** The three doors on the lessons page. Each one leads to `/path/<id>`. */
+export const METHODS = ["classic", "both", "digital"] as const;
+export type Method = (typeof METHODS)[number];
+export const isMethod = (x: string): x is Method => (METHODS as readonly string[]).includes(x);
+export const methods: Record<Method, { label: string; summary: string; picture: string }> = {
+  classic: { label: "Classic Art", summary: "Pencil, ink, charcoal and paint on real paper.", picture: "choose-classic" },
+  both: { label: "Both Methods", summary: "Every lesson. The basics are the same on paper and on a screen.", picture: "choose-both" },
+  digital: { label: "Digital Art", summary: "Layers, brushes, clean line art and painting on a tablet.", picture: "choose-digital" },
+};
 
 export const SKILLS = {
   habits: "Practice habits",
@@ -113,12 +125,30 @@ export interface TrackInfo {
   upcoming: string[];
 }
 
+/** Lessons that only make sense with one kind of tool. */
+export const methodTracks: (TrackInfo & { medium: "classic" | "digital" })[] = [
+  {
+    id: "classic-art",
+    medium: "classic",
+    title: "Classic Art",
+    summary: "One lesson for each material: what it does well, how to handle it, and how to fix it.",
+    upcoming: ["Colored pencils", "Gouache", "Acrylic paint", "Oil paint"],
+  },
+  {
+    id: "digital-art",
+    medium: "digital",
+    title: "Digital Art",
+    summary: "The tools every drawing program shares. Learn them once, use them in any program.",
+    upcoming: ["Blending modes for light and shadow", "Making your own brushes", "File sizes, color and print"],
+  },
+];
+
 export const styleTracks: TrackInfo[] = [
   {
     id: "manga",
     title: "Manga and anime",
     summary: "Heads that stay solid when they turn, expressions, clean line art, page basics.",
-    upcoming: ["Eyes and expressions", "Hair as ribbons of form", "Character design sheets", "Inking and line weight", "Panel basics, right to left"],
+    upcoming: ["Eyes and expressions", "Hair as ribbons of form", "Character design sheets", "Panel basics, right to left"],
   },
   {
     id: "comic",
@@ -148,7 +178,7 @@ export const styleTracks: TrackInfo[] = [
     id: "color-painting",
     title: "Color and painting",
     summary: "Hue, value and saturation, mixing, and what light does to color.",
-    upcoming: ["Mixing paint without mud", "Color of light, color of shadow", "Limited palettes", "Digital painting workflow"],
+    upcoming: ["Color of light, color of shadow", "Limited palettes", "Painting skin"],
   },
 ];
 
@@ -160,14 +190,14 @@ export const advancedTrack: TrackInfo = {
 };
 
 export const trackById = new Map<TrackId, TrackInfo>(
-  [...styleTracks, advancedTrack].map((t) => [t.id, t]),
+  [...methodTracks, ...styleTracks, advancedTrack].map((t) => [t.id, t]),
 );
 
 export interface Milestone {
   id: string;
   title: string;
   description: string;
-  /** Awarded when every listed lesson is complete, or every lesson in a part. */
+  /** Awarded when every listed lesson is complete, or every lesson in a part that works with any tool. */
   lessons?: string[];
   part?: PartId;
 }

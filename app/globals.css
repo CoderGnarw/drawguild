@@ -252,6 +252,22 @@
 .dia-scroll > .dia {
   min-width: 33rem;
 }
+@media (max-width: 36.5rem) {
+  /* The grid is as wide as the diagram, so the note can stay in view while people scroll. */
+  .dia-scroll {
+    display: grid;
+  }
+  .dia-scroll::after {
+    content: "Swipe sideways to see all of it";
+    content: "Swipe sideways to see all of it" / "";
+    position: sticky;
+    left: 0;
+    justify-self: start;
+    padding-top: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--color-soft);
+  }
+}
 .dia :where(path, line, polyline, polygon, ellipse, circle, rect) {
   fill: none;
   stroke-linecap: round;

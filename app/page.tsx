@@ -65,7 +65,7 @@ export default function Home() {
               const own = all.filter((l) => l.part === p.id);
               return (
                 <section key={p.id} className="border-b py-6">
-                  <h3 className="text-2xl"><Link className="hover:text-guide-ink" href={`/path#${p.id}`}>Part {p.number}: {p.title}</Link></h3>
+                  <h3 className="text-2xl"><Link className="hover:text-guide-ink" href={`/path/both#${p.id}`}>Part {p.number}: {p.title}</Link></h3>
                   <p className="mt-2 leading-relaxed">
                     {own.map((l, i) => <span key={l.slug}><Link className="underline decoration-rule underline-offset-4 hover:decoration-guide-ink hover:text-guide-ink" href={`/learn/${l.slug}`}>{l.title}</Link>{i < own.length - 1 && <span className="text-soft">, </span>}</span>)}
                     {p.upcoming && <span className="text-soft">. More on the way.</span>}
@@ -75,7 +75,7 @@ export default function Home() {
             })}
           </div>
           <p className="mt-6 max-w-[70ch] text-lg">
-            After that, choose a direction: {styleTracks.map((t, i) => <span key={t.id}>{i > 0 && (i === styleTracks.length - 1 ? " or " : ", ")}<Link className="link" href={`/path#${t.id}`}>{t.title.toLowerCase()}</Link></span>)}. Each has its first lesson, and more are being written.
+            After that, choose a direction: {styleTracks.map((t, i) => <span key={t.id}>{i > 0 && (i === styleTracks.length - 1 ? " or " : ", ")}<Link className="link" href={`/path/both#${t.id}`}>{t.title.toLowerCase()}</Link></span>)}. Each has its first lesson, and more are being written.
           </p>
         </section>
 

@@ -134,7 +134,7 @@ function Ask<T extends string | number>({ name, title, note, options, value, set
 function Result({ profile, lessons, guides, back, focus }: { profile: Profile; lessons: LessonSummary[]; guides: GuideInfo[]; back: () => void; focus: React.RefObject<HTMLDivElement | null> }) {
   const path = buildPath(lessons, profile);
   const first = lessons.find((l) => l.slug === startingSlug(path, profile))!;
-  const minutes = [...path.core, ...path.track].reduce((n, l) => n + l.duration + l.homeworkMinutes, 0);
+  const minutes = [...path.core, ...path.method, ...path.track].reduce((n, l) => n + l.duration + l.homeworkMinutes, 0);
   const weeks = Math.max(1, Math.round(minutes / 60 / profile.hoursPerWeek));
   const time = weeks < 10 ? `${weeks} weeks` : `${Math.round(weeks / 4.35)} months`;
   const picks = recommendedGuides(profile).map((s) => guides.find((g) => g.slug === s)).filter((g) => g !== undefined);
@@ -144,7 +144,7 @@ function Result({ profile, lessons, guides, back, focus }: { profile: Profile; l
   return (
     <div ref={focus} tabIndex={-1} className="mx-auto max-w-3xl pt-10 outline-none md:pt-16">
       <h1 className="text-4xl md:text-6xl">Good. Here&rsquo;s your path.</h1>
-      <p className="mt-4 max-w-[60ch] text-lg text-soft">At {profile.hoursPerWeek} {profile.hoursPerWeek === 1 ? "hour" : "hours"} a week, the fundamentals{track ? " and the start of your style" : ""} take about {time}, homework included. Slower is fine. Stopping for a while is fine too.</p>
+      <p className="mt-4 max-w-[60ch] text-lg text-soft">At {profile.hoursPerWeek} {profile.hoursPerWeek === 1 ? "hour" : "hours"} a week, the whole path takes about {time}, homework included. Slower is fine. Stopping for a while is fine too.</p>
 
       <div className="mt-9 border-l-4 border-guide pl-5">
         <p className="text-soft">You start with</p>
@@ -157,8 +157,8 @@ function Result({ profile, lessons, guides, back, focus }: { profile: Profile; l
       <div className="mt-12 grid gap-x-12 gap-y-10 border-t pt-8 md:grid-cols-2">
         <section>
           <h2 className="text-2xl">After that</h2>
-          <p className="mt-2">First the fundamentals: {path.core.length} lessons, in a sensible order. {track ? <>Then <strong>{track.title}</strong>. You can already have a look at it whenever you like, but the basics make it a lot easier.</> : "When you find a style you like, you can add it at any time."}</p>
-          <p className="mt-3"><Link className="link" href="/path">See the whole path</Link></p>
+          <p className="mt-2">First the fundamentals: {path.core.length} lessons, in a sensible order. {path.method.length > 0 && <>Next come {path.method.length} lessons about your {profile.medium === "classic" ? "pencils, ink and paint" : profile.medium === "digital" ? "tablet and your drawing program" : "materials, on paper and on a screen"}. </>}{track ? <>Then <strong>{track.title}</strong>. You can already have a look at it whenever you like, but the basics make it a lot easier.</> : "When you find a style you like, you can add it at any time."}</p>
+          <p className="mt-3"><Link className="link" href="/path">See all the lessons</Link></p>
         </section>
         <section>
           <h2 className="text-2xl">What you need for it</h2>

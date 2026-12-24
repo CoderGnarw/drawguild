@@ -1,0 +1,72 @@
+quiz:
+  - type: order
+    question: Put the layers in order, from the bottom of the stack to the top.
+    items: [Sketch, Flat color, Shadow on Multiply, Ink lines]
+    why: The lines lie on top, so they hide the edges of the color. The shadow has to be above the color it darkens.
+  - type: choice
+    question: What does the blend mode Multiply do?
+    options: [It copies the layer, It makes the layer brighter, "It darkens what is below, like tinted glass", It smooths the lines]
+    answer: 2
+    why: That is why it is so useful for shadows. The color below stays visible.
+  - type: truefalse
+    question: The more layers you use, the better the picture gets.
+    answer: false
+    why: Layers keep you safe and tidy. The picture gets better through drawing. Three or four are enough most of the time.
+  - type: choice
+    question: You want to ink over your sketch. What do you do with the sketch layer first?
+    options: ["Lower its opacity", Delete it, Merge it with the ink, Move it to the top]
+    answer: 0
+    why: A pale sketch guides you and does not compete with the ink. Hide it at the end, and do not delete it.
+homework:
+  title: One drawing, three moods
+  minutes: 45
+  tasks:
+    - kind: drill
+      title: The three-layer mug
+      steps:
+        - Draw any object from your desk with a sketch layer, an ink layer and a color layer.
+        - Name all three.
+        - Add a shadow on a fourth layer that is set to Multiply.
+    - kind: creative
+      title: Three color versions
+      steps:
+        - Take the same drawing. Copy the color layer twice.
+        - Give each copy other colors, for example morning, night and candy shop.
+        - Do not change a single line.
+        - Export all three and put them next to each other.
+  rubric:
+    - { id: separate, check: "Lines, color and sketch are on different layers.", fix: "Hide one layer at a time. If something disappears that shouldn’t, it’s on the wrong layer." }
+    - { id: names, check: "Every layer has a name that says what’s on it.", fix: "Rename them now. It takes less time than reading this sentence." }
+    - { id: under, check: "The color lies below the lines and doesn’t cover them.", fix: "Drag the color layer under the ink layer." }
+    - { id: versions, check: "The three versions feel clearly different.", fix: "Don’t only change the hue. Make one version darker overall, and one with quieter colors." }
+  reflect: ["Which of the three versions would you hang up?", "Did you draw on the wrong layer at some point? When did you notice?"]
+tutor:
+  welcome: "A stack of glass. Don’t drop it."
+  tips:
+    - "Color your sketch layer blue. Then you always see at once what’s sketch and what’s ink."
+    - "Save the file with its layers before you export a PNG. The PNG has only one."
+    - "If you’ve got more than ten layers, put them into groups. If you’ve got more than thirty, go for a walk."
+  mistakes:
+    - { sign: "I drew on the wrong layer.", fix: "Undo if it’s fresh. Otherwise select the part, cut it, and paste it onto the right layer. Then rename both.", keywords: [wrong layer, sketch layer, mixed up] }
+    - { sign: "Nothing appears when I draw.", fix: "Check the marked layer, its eye and its opacity. Then check whether a full layer lies above it.", keywords: [nothing, invisible, appear, not drawing, hidden] }
+    - { sign: "The color covers my lines.", fix: "Drag the color layer below the ink layer in the list.", keywords: [cover, covers, lines gone, on top] }
+  hints:
+    - about: the order of layers
+      keywords: [order, above, below, top, bottom, stack]
+      ladder:
+        - "What is in front in the real scene, and what is behind it?"
+        - "In front means higher in the list. And where do the lines have to be, so that nothing covers them?"
+        - "From bottom to top: background, sketch, color, shadow on Multiply, ink. Keep to that until you have a reason for something else."
+      review: concept
+    - about: shadows on their own layer
+      keywords: [shadow, multiply, darker, blend mode, shade]
+      ladder:
+        - "What should happen to the red shirt in the shadow: should it turn grey, or into a darker red?"
+        - "A darker red. So the layer has to darken what’s below it, and not cover it. Which blend mode does that?"
+        - "Make a new layer above the color. Set it to Multiply. Paint with a light, greyish violet. If it’s too strong, lower the opacity of the layer."
+      review: demo
+  qa:
+    - { q: "How many layers should I use?", keywords: [how many, number, many layers], a: "Sketch, color, ink. Add one for shadows when you need it. More only if you can say what each one is for." }
+    - { q: "Should I merge layers?", keywords: [merge, flatten, combine], a: "When you’re sure that a part is finished, yes. Keep a copy of the file with all layers, though." }
+    - { q: "Do I need Krita for this?", keywords: [krita, program, app, which software, ibis, medibang], a: "No. Every program in our software guide has layers, opacity and Multiply. So does the small canvas on this site, except for Multiply." }
+  praise: ["Tidy layers. I could cry, but I’d leave a blot.", "You changed the color and the lines didn’t even notice. That’s the point."]

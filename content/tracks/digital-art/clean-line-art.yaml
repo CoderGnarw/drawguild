@@ -1,0 +1,72 @@
+quiz:
+  - type: choice
+    question: Why does line art often look stiffer than the sketch?
+    options: ["It was traced slowly instead of drawn again", The brush was too expensive, The sketch had too much color, The canvas was too large]
+    answer: 0
+    why: Slow, careful tracing removes the speed. The sketch should show you where, and your arm draws the line fresh.
+  - type: truefalse
+    question: In a finished picture, it is all right to use a bit of stabilizer.
+    answer: true
+    why: In practice it hides your mistakes. In a finished picture it is a tool like any other. Use little of it.
+  - type: choice
+    question: You click with the fill bucket, and the whole page turns blue. What happened?
+    options: [The layer was locked, The color was too strong, The brush was still active, "The outline has a gap somewhere"]
+    answer: 3
+    why: The bucket fills until it hits a line. Even a tiny gap is a door.
+  - type: order
+    question: Put the steps of clean line art in order.
+    items: [Finish the sketch, Lower the opacity of the sketch, Draw the long lines, Erase the ends that stick out, Thicken the overlaps and the shadow side]
+    why: Placement, then long lines, then tidying, then weight.
+homework:
+  title: From scribble to print
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: The same drawing twice
+      steps:
+        - Take one of your old sketches.
+        - Ink it once slowly and carefully, close up.
+        - Ink it again on a new layer, with long strokes and a turned canvas.
+        - Put both next to each other and squint.
+    - kind: creative
+      title: A sticker
+      steps:
+        - Design an animal or a snack as a sticker. Sketch it in two rounds.
+        - Ink it with three line weights. Thick outside, medium at overlaps, thin inside.
+        - Close all the gaps and fill in three flat colors.
+  rubric:
+    - { id: long, check: "Long curves are one stroke, not many short ones.", fix: "Zoom out, turn the canvas, ghost twice, and pull it in one go." }
+    - { id: weight, check: "The outline is heavier than the lines inside.", fix: "Go around the outside once more with a slightly larger brush." }
+    - { id: closed, check: "The color fills its areas without leaks or pale fringes.", fix: "Close the gaps on the ink layer. Let the bucket grow by one or two pixels." }
+    - { id: alive, check: "It feels as lively as the sketch.", fix: "Pick the three stiffest lines and draw them again, faster than you dare." }
+  reflect: ["Which of the two versions is better? What exactly makes the difference?", "Which lines could you have left out?"]
+tutor:
+  welcome: "Same places, new lines. Tracing is for maps."
+  tips:
+    - "Undo is allowed here. Use it for whole lines, not for repairs."
+    - "Leave a line open where the light hits. The eye will close it."
+    - "Look at it at the size of a postage stamp. If you can still read it, the weights are right."
+  mistakes:
+    - { sign: "The lines tremble.", fix: "You’re zoomed in too far and too slow. Zoom out until one line is one arm movement.", keywords: [shaky, tremble, wobbly, shake, wobble] }
+    - { sign: "It looks lifeless.", fix: "Everything has the same weight, or it was traced. Thicken the shadow side and redraw the longest three lines quickly.", keywords: [dead, stiff, lifeless, boring, flat] }
+    - { sign: "There’s a white fringe around the color.", fix: "The bucket stopped before the soft edge of the line. Let it grow by one or two pixels, on a layer below the ink.", keywords: [fringe, white, halo, gap, fill, bucket] }
+  hints:
+    - about: long smooth lines
+      keywords: [smooth, long, curve, line, shaky]
+      ladder:
+        - "How many movements do you need for this line right now?"
+        - "It should be one. What do you have to change, so that it fits into one movement: the zoom, the angle, or both?"
+        - "Zoom out until the curve is about as long as your forearm’s swing. Turn the canvas so that you pull it toward yourself. Ghost twice, draw it, let it overshoot. Undo it and repeat until it sits. Then erase the ends."
+      review: demo
+    - about: filling with color
+      keywords: [fill, bucket, leak, color, flats]
+      ladder:
+        - "Where does the color run out? Follow the outline with your eye."
+        - "Zoom into the corners. Most gaps are where two lines should meet."
+        - "Close the gap on the ink layer with a small stroke. Go to the color layer, set the bucket to look at all layers, let it grow by two pixels, and click."
+      review: demo
+  qa:
+    - { q: "Should I use vector layers?", keywords: [vector, vectors], a: "You can. They let you move a line after you’ve drawn it. But first learn to draw it right, or you’ll spend your evenings pushing dots around." }
+    - { q: "Which color should line art have?", keywords: [color, black, colored lines], a: "Black or a very dark brown or blue. You can tint single lines later, for example a dark red one between two areas of skin." }
+    - { q: "How large should the canvas be?", keywords: [canvas size, resolution, pixels, dpi, large], a: "About 3000 pixels on the longer side is plenty for the start. Small enough for a slow computer, and large enough for a print of a postcard and more." }
+  praise: ["Those lines were drawn, and not traced. I can tell.", "It’s clean and it’s still alive. That’s rare."]

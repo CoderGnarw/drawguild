@@ -1,9 +1,10 @@
 import type { ReactNode } from "react";
 import { basics } from "./basics";
 import { subjects } from "./subjects";
+import { tools } from "./tools";
 
 /** Every diagram lessons and quizzes can use, by name. */
-export const diagrams = { ...basics, ...subjects };
+export const diagrams = { ...basics, ...subjects, ...tools };
 export type DiagramName = keyof typeof diagrams;
 export const diagramNames = Object.keys(diagrams) as DiagramName[];
 
