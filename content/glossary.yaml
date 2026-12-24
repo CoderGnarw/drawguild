@@ -2,10 +2,12 @@
 # In a lesson, write <Term id="ghosting">ghosting</Term> where the word first appears.
 - { id: ambient-light, term: Ambient light, short: "Soft light that comes from everywhere at once, like the sky on a cloudy day. It keeps shadows from being pure black.", lesson: light-logic }
 - { id: axis, term: Axis, short: "An imaginary line through the middle of a form that shows which way it points." }
+- { id: blend-mode, term: Blend mode, short: "A setting that decides how a layer mixes with what is below it. Normal covers, Multiply darkens.", lesson: layers }
 - { id: block-in, term: Block-in, short: "The first rough stage of a drawing: big simple shapes, no details.", lesson: measuring }
 - { id: burnishing, term: Burnishing, short: "Pressing graphite so hard into the paper that it goes shiny. It cannot be erased or darkened any further.", lesson: shading-forms }
 - { id: cast-shadow, term: Cast shadow, short: "The shadow a thing throws onto something else, such as a table.", more: "It is different from the form shadow, which is the dark side of the thing itself.", lesson: cast-shadows }
 - { id: center-line, term: Center line, short: "The line down the middle of a form. On a cylinder it runs through the middle of both ends." }
+- { id: clipping, term: Clipping, short: "Tying a layer to the one below it. It is only visible where the lower layer has paint.", lesson: masks-and-selections }
 - { id: composition, term: Composition, short: "How the parts of a picture are arranged, and where they lead your eye.", lesson: big-medium-small }
 - { id: construction, term: Construction, short: "Building a drawing out of simple solid forms first, and adding details on top of them.", lesson: construction }
 - { id: contour-line, term: Contour line, short: "A line that runs over the surface of a form, like a rubber band around an arm. It shows how the form turns.", lesson: contour-lines }
@@ -17,11 +19,14 @@
 - { id: edge, term: Edge, short: "The border between two values. It can be hard, soft, or lost completely.", lesson: shading-forms }
 - { id: ellipse, term: Ellipse, short: "A circle seen at an angle. Every wheel, cup and coin you draw is an ellipse.", lesson: ellipses }
 - { id: eye-level, term: Eye level, short: "The height of your eyes above the ground. In a drawing it is the same thing as the horizon.", lesson: one-point-perspective }
+- { id: fixative, term: Fixative, short: "A spray that glues loose charcoal, chalk or graphite to the paper. Use it outdoors.", lesson: charcoal }
+- { id: flats, term: Flats, short: "Plain areas of color without any light or shadow, one for each part of a drawing.", lesson: clean-line-art }
 - { id: foreshortening, term: Foreshortening, short: "A long thing looking short because it points toward you.", lesson: cylinders }
 - { id: form, term: Form, short: "A thing with volume: it has width, height and depth. A shape is flat, a form is not.", lesson: how-drawing-works }
 - { id: form-shadow, term: Form shadow, short: "The dark side of a thing, where the light does not reach it.", lesson: light-logic }
 - { id: gesture, term: Gesture, short: "The movement and energy of a pose, caught in a few flowing lines before any detail.", lesson: gesture }
 - { id: ghosting, term: Ghosting, short: "Rehearsing a stroke in the air just above the paper before you draw it.", lesson: confident-lines }
+- { id: glaze, term: Glaze, short: "A thin, see-through layer of paint over a dry one. The color below shines through.", lesson: watercolor }
 - { id: halftone, term: Halftone, short: "The parts of the light side that turn away from the light. Darker than the lit area, still not shadow.", lesson: light-logic }
 - { id: hatching, term: Hatching, short: "Shading made of parallel lines. Cross-hatching adds a second set across the first.", lesson: shading-forms }
 - { id: highlight, term: Highlight, short: "The spot where the light bounces straight into your eye. Small, bright, and not on every material.", lesson: light-logic }
@@ -32,6 +37,7 @@
 - { id: line-weight, term: Line weight, short: "How thick or thin a line is. Thicker lines come forward and pull attention." }
 - { id: local-value, term: Local value, short: "How light or dark a thing is by itself, before any light falls on it. Coal is dark, snow is light.", lesson: value-scales }
 - { id: mark, term: Mark, short: "Anything your tool leaves on the paper: a line, a dot, a smudge." }
+- { id: mask, term: Mask, short: "A black and white picture that hides parts of a layer without deleting them. White shows, black hides.", lesson: masks-and-selections }
 - { id: minor-axis, term: Minor axis, short: "The line that cuts an ellipse in half across its narrow side. On a wheel it is the axle.", lesson: ellipses }
 - { id: negative-space, term: Negative space, short: "The empty shapes around and between things. Often easier to draw correctly than the things.", lesson: measuring }
 - { id: opacity, term: Opacity, short: "How see-through a stroke or layer is. 100% covers everything, 0% is invisible.", lesson: digital-setup }
@@ -45,6 +51,7 @@
 - { id: reference, term: Reference, short: "A photo or real thing you look at while drawing. Using one is normal, not cheating.", lesson: how-to-practice }
 - { id: reflected-light, term: Reflected light, short: "Weak light that bounces off the surroundings into the shadow side.", lesson: light-logic }
 - { id: saturation, term: Saturation, short: "How strong or how grey a color is. A fire engine is saturated, a brick is less so.", lesson: color-in-three-parts }
+- { id: selection, term: Selection, short: "An area you mark in a drawing program. Until you cancel it, you can only paint inside.", lesson: masks-and-selections }
 - { id: shape, term: Shape, short: "A flat area with an outline: a circle, a square, a splash. Shapes have no depth.", lesson: how-drawing-works }
 - { id: silhouette, term: Silhouette, short: "A thing filled in with one flat dark tone, so only its outline speaks.", lesson: shape-language }
 - { id: stabilizer, term: Stabilizer, short: "A drawing-program setting that smooths your line for you. Helpful for finished work, harmful for practice.", lesson: digital-setup }
@@ -56,4 +63,5 @@
 - { id: tooth, term: Tooth, short: "The roughness of paper. More tooth grabs more graphite.", lesson: what-you-need }
 - { id: value, term: Value, short: "How light or dark something is, whatever its color.", lesson: value-scales }
 - { id: vanishing-point, term: Vanishing point, short: "The point where parallel lines that run away from you seem to meet.", lesson: one-point-perspective }
+- { id: wash, term: Wash, short: "A thin, even layer of watery paint or ink.", lesson: watercolor }
 - { id: y-method, term: Y method, short: "Starting a box from the corner nearest to you: three edges in the form of a letter Y.", lesson: boxes }

@@ -1,0 +1,75 @@
+quiz:
+  - type: choice
+    question: What is a digital brush, technically?
+    options: [A photo of a real brush stroke, "A small shape that is stamped again and again along your line", A line with changing colors, A copy of your pen]
+    answer: 1
+    why: Size, strength, softness and spacing are all settings of that stamp.
+  - type: match
+    question: Which brush for which job?
+    pairs:
+      - { left: "Hard, pressure on size", right: Clean lines }
+      - { left: "Hard, pressure on opacity", right: Painting and shading in clear areas }
+      - { left: Soft, right: "A few large, gentle transitions" }
+      - { left: With texture, right: "Bark, stone and wool" }
+    why: Four brushes, four jobs. Everything else is taste.
+  - type: truefalse
+    question: If your pen only makes a line when you press hard, you should train your hand to press harder.
+    answer: false
+    why: Change the pressure curve instead. Force makes you tired and your lines stiff.
+  - type: choice
+    question: You can see single dots in your stroke. Which setting is it?
+    options: [Opacity, Softness, "Spacing", Size]
+    answer: 2
+    why: The stamps are too far apart. A smaller spacing closes the gaps.
+homework:
+  title: Four brushes, one still life
+  minutes: 50
+  tasks:
+    - kind: drill
+      title: Your brush sheet
+      steps:
+        - Pick four brushes and make a test stroke with each, light to firm and back.
+        - Write next to each one what you want to use it for.
+        - Adjust the pressure curve until light strokes are visible without any effort.
+    - kind: creative
+      title: Three materials
+      steps:
+        - Put something smooth, something rough and something soft on the table. For example a spoon, a stone and a sock.
+        - Paint them with your four brushes only.
+        - Use the soft brush at most three times.
+  rubric:
+    - { id: swell, check: "My lines go from thin to thick without a jump.", fix: "Open the pressure curve and pull its middle up a little. Test, and pull again." }
+    - { id: few, check: "I used four brushes or fewer.", fix: "Move the others out of your favorites. What you can’t see won’t tempt you." }
+    - { id: edges, check: "There are hard edges as well as soft ones.", fix: "Take the hard brush and redraw the edge of the cast shadow." }
+    - { id: material, check: "You can tell the three materials apart.", fix: "Smooth things have small, sharp highlights. Rough ones have none, only an uneven edge between light and shadow." }
+  reflect: ["Which brush did you use most?", "How did your hand feel after half an hour?"]
+tutor:
+  welcome: "Four brushes. I’m counting."
+  tips:
+    - "When a brush feels wrong, change its size first. It’s nearly always too small."
+    - "Test your pressure when you’re tired as well, not only in the morning."
+    - "New brush only when you can say what the old one can’t do."
+  mistakes:
+    - { sign: "Everything looks like a balloon.", fix: "Too much soft brush. Paint clear areas with a hard one, and soften single edges at the end.", keywords: [balloon, pillow, soft, airbrush, plastic, foggy] }
+    - { sign: "The line jumps from thin to thick.", fix: "The curve is too steep. Make it flatter in the middle, and check that only one program changes the pressure.", keywords: [jump, sudden, thick, pressure, curve] }
+    - { sign: "My hand hurts.", fix: "Stop for today. Then make the curve softer and hold the pen more loosely. Pain is never part of practice.", keywords: [hurt, pain, tired, wrist, cramp] }
+  hints:
+    - about: setting up pressure
+      keywords: [pressure, curve, setting, light strokes, press]
+      ladder:
+        - "Draw a stroke from very light to firm. Where does the line begin to appear?"
+        - "If it appears late, the program ignores your light touch. In which direction do you have to bend the curve?"
+        - "Pull the middle of the curve up and to the left. Now a light touch counts for more. Draw ten strokes, and correct it again until you get the full width with the pressure of a ballpoint pen."
+      review: demo
+    - about: choosing a brush
+      keywords: [which brush, choose, best brush, download]
+      ladder:
+        - "What do you want to do right now: a line, an area, or a transition?"
+        - "For a line you want pressure on size. For an area, pressure on opacity."
+        - "Take the hard round one. If you can’t do it with that one, it’s probably not the brush. Try the same thing three times larger, and then we’ll talk about textures."
+      review: demo
+  qa:
+    - { q: "What is the difference between opacity and flow?", keywords: [flow, opacity, difference], a: "Opacity limits how strong a whole stroke can get. Flow is how much paint each single stamp gives. For the start, leave flow alone." }
+    - { q: "Can I do this with a mouse?", keywords: [mouse, no tablet, without pen], a: "Shapes and flat color, yes. Swelling lines, no, because a mouse doesn’t know pressure. The cheapest pen tablets are in the equipment guide." }
+    - { q: "Which brushes do professionals use?", keywords: [professional, pros, artist brushes], a: "Mostly a hard round one and two or three favorites. Copying their brushes gives you their brushes, and not their pictures." }
+  praise: ["Four brushes, one picture, no excuses. Good.", "Light hand, clear line. The pen works for you now."]

@@ -1,6 +1,6 @@
 /*
  * Keeps the school open without a network. On the first visit it quietly saves
- * every lesson, the canvas and the drills. It stores pages of this site only,
+ * every lesson with its pictures, the canvas and the drills. It stores pages of this site only,
  * and it never sends anything anywhere.
  */
 const PREFIX = "drawguild-";
@@ -12,10 +12,11 @@ async function current() {
   return null;
 }
 
-/** Everything a page needs: scripts, styles, and the fonts inside the styles. */
+/** Everything a page needs: scripts, styles, pictures, and the fonts inside the styles. */
 function assetsIn(text, base) {
   const found = new Set();
   for (const m of text.matchAll(/\/_next\/static\/[\w./~%@[\]()-]+?\.(?:js|css|woff2)/g)) found.add(m[0]);
+  for (const m of text.matchAll(/\/art\/(?:small\/)?[\w-]+\.webp/g)) found.add(m[0]);
   if (base) for (const m of text.matchAll(/url\(["']?([^"')]+)["']?\)/g)) if (!m[1].startsWith("data:")) found.add(new URL(m[1], base).pathname);
   return [...found];
 }
@@ -42,7 +43,8 @@ async function save() {
   const asset = async (path) => {
     if (seen.has(path)) return;
     seen.add(path);
-    const old = await caches.match(path);
+    // Files in /_next/static never change. A picture can, so the browser asks if its copy is still good.
+    const old = path.startsWith("/_next/static/") ? await caches.match(path) : null;
     const r = old ?? (await fetch(path));
     if (!r.ok) return;
     if (path.endsWith(".css")) await inBatches(assetsIn(await r.clone().text(), new URL(path, self.location.origin)), 6, asset);
@@ -86,5 +88,5 @@ self.addEventListener("fetch", (e) => {
   if (request.method !== "GET" || url.origin !== self.location.origin || url.pathname.startsWith("/api/")) return;
   if (request.mode === "navigate") e.respondWith(page(request));
   else if (url.pathname.startsWith("/_next/static/")) e.respondWith(saved(request).then((r) => r ?? fetch(request)));
-  else if (url.pathname === "/icon.svg") e.respondWith(fetch(request).catch(async () => (await saved(request)) ?? Response.error()));
+  else if (url.pathname === "/icon.svg" || url.pathname.startsWith("/art/")) e.respondWith(fetch(request).catch(async () => (await saved(request)) ?? Response.error()));
 });

@@ -1,0 +1,107 @@
+---
+title: Digital painting, step by step
+slug: digital-painting
+description: From an empty screen to a finished picture in four passes. Big shapes first, one light, few colors, and details only where people look.
+track: digital-art
+medium: digital
+level: intermediate
+duration: 45
+order: 5
+prerequisites: [light-logic, layers, brushes-and-pressure]
+skills: [value, color, light]
+tags: [painting, rendering, values, block-in, edges, digital]
+gear: [drawing-software]
+picture: painting-passes
+resources:
+  - type: book
+    title: Chardin
+    url: https://www.gutenberg.org/ebooks/41886
+    source: Paul G. Konody, Project Gutenberg
+    license: Public domain
+    note: Eight paintings in color to copy from.
+quiz: digital-painting.yaml#quiz
+homework: digital-painting.yaml#homework
+aiTutor: digital-painting.yaml#tutor
+---
+
+<Concept>
+
+The zoom is the most dangerous button on your computer. You begin with an eye. You zoom in, and paint every eyelash. After two hours, you zoom out, and the eye is wonderful, and it’s in the wrong place.
+
+Painting goes the other way around: **from large to small.** First a few huge areas. Then the light. Then the forms. And only at the very end the details, in two or three places.
+
+<Pic name="painting-passes">The same picture in four passes. The first one took a handful of strokes, and you already know what it will be. If it isn’t right at this stage, details won’t rescue it.</Pic>
+
+Each pass has only one question:
+
+1. **<Term id="block-in">Block-in</Term>.** Where are the big shapes, and which ones are light or dark?
+2. **Light.** Where does it come from, and what’s in shadow?
+3. **Form.** How does it turn? Where are the hard edges and where are the soft ones?
+4. **Details.** Where should people look?
+
+<Why q="Why does a picture with wonderful details still look wrong sometimes?">
+
+Your eye reads the large light and dark areas first, in a fraction of a second. If they’re wrong, the picture is wrong, no matter how good the eyelashes are. This also works the other way around: if the big shapes are right, the viewer will gladly imagine the eyelashes.
+
+</Why>
+
+</Concept>
+
+<Demonstration>
+
+<Video id="sJoJEyQiGxw" title="How to render digital art using layers" by="Marco Bucci" note="One object from the first shape to the finish." />
+
+1. **Three tiny sketches** in black, grey and white. Two minutes each. Take the one you can read from across the room.
+2. **Color the canvas** in a middle tone. Bright white makes all your colors look too dark.
+3. **Block-in.** The largest brush you can stand. No lines. At most two layers: background and object.
+4. **Check the values.** Put a layer filled with grey on top and set its <Term id="blend-mode">blend mode</Term> to Color. Everything goes grey. Do light and shadow still separate? Then switch it off again.
+
+<Pic name="chardin-grey">On the right, the color is gone. The picture still works, because the values carry it. That’s your test.</Pic>
+
+5. **Light and shadow.** Decide: every spot belongs to the light *or* to the shadow. The brightest shadow stays darker than the darkest light.
+6. **Pick colors from your own picture.** Paint one area over the other at half strength, and pick up the mixed color between them. Use that one. The whole picture grows together this way.
+7. **Edges.** Hard where things meet, soft where a form turns, and gone where dark meets dark.
+8. **Details**, last and only in the place that matters. Then the highlights. Three are enough.
+
+<Watch>
+
+**Look at the whole picture every five minutes.** Most programs can open the same picture in a second, small window. Leave it at the size of a matchbox. Whatever is wrong there is worth fixing first.
+
+</Watch>
+
+</Demonstration>
+
+<Think>
+
+<Predict q="You’ve been working on it for an hour, and it looks dirty. What’s the most likely reason?" options={["Too few layers", "Light and shadow have mixed", "The wrong program"]} answer={1}>
+
+Usually the values have come too close to each other: light spots in the shadow, dark spots in the light, and everything ends up in the middle. Go back to two groups. Paint the shadow as one calm area again, and put the light on top.
+
+</Predict>
+
+<Pic name="turner-stonehenge">Turner painted a huge sky and an empty plain. How much of it is stone?</Pic>
+
+<Reflect q="Where’s the most detail in this picture, and where is there next to none?">
+
+Very little of it is stone. The large areas are calm, and in this calm the small, dark shapes against the light are enough to pull your eye in. If the whole plain were covered with grass and flowers, you’d hardly notice the stones.
+
+</Reflect>
+
+</Think>
+
+<Practice>
+
+Paint a fruit from your kitchen, in thirty minutes, with a clock. You can use this canvas or your own program. When the clock rings, move on, even if you’re not done. *Especially* if you’re not done.
+
+<Timer title="Four passes" steps={[
+  { name: "Block-in", seconds: 300, note: "Largest brush. Background, table, fruit. No details." },
+  { name: "Light and shadow", seconds: 480, note: "Two groups. Squint: can you see the border?" },
+  { name: "Form and edges", seconds: 600, note: "Medium brush. One soft edge, one hard edge, one lost edge." },
+  { name: "Details", seconds: 420, note: "One place only. Highlights at the very end." }
+]} />
+
+<PracticeCanvas />
+
+<Pic name="chardin-peaches">What you’re aiming at. Look at how few of the peaches have a sharp outline, and how much disappears in the dark.</Pic>
+
+</Practice>

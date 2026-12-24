@@ -11,8 +11,9 @@ import { LightLab, ValueMatch, ValueSort } from "@/components/drills/light-labs"
 import { LineDrill } from "@/components/drills/line-drill";
 import { ContourLab, CylinderLab, IntersectionLab, PerspectiveLab } from "@/components/drills/space-labs";
 import { Timer } from "@/components/drills/timer";
-import type { GlossaryEntry } from "@/lib/content/schema";
+import type { GlossaryEntry, PictureFile } from "@/lib/content/schema";
 import type { Stage } from "@/lib/progress/types";
+import { PictureFigure, Pics } from "./picture";
 import { Predict, Reflect, TermNote, Why } from "./prompts";
 import { StageButton } from "./stage";
 import { Video } from "./video";
@@ -32,10 +33,11 @@ function Watch({ children }: { children: ReactNode }) {
   return <div className="my-6 max-w-[66ch] border-l-4 border-red pl-4 [&>p+p]:mt-3">{children}</div>;
 }
 
-const shared = { Fig, Deeper, Watch, Why, Predict, Reflect, Video, LineDrill, EllipseDrill, BoxLab, FixTheBox, PerspectiveLab, CylinderLab, ContourLab, IntersectionLab, LightLab, ValueSort, ValueMatch, Timer };
+const shared = { Fig, Deeper, Watch, Why, Predict, Reflect, Video, LineDrill, EllipseDrill, BoxLab, FixTheBox, PerspectiveLab, CylinderLab, ContourLab, IntersectionLab, LightLab, ValueSort, ValueMatch, Timer, Pics };
 
 export interface MdxOptions {
   glossary: GlossaryEntry[];
+  pictures: PictureFile["pictures"];
   /** Given for lessons: turns the four section tags into tracked stages. */
   lesson?: { slug: string; duration: number };
 }
@@ -61,14 +63,19 @@ function sections(slug: string, duration: number) {
   };
 }
 
-export async function Mdx({ source, glossary, lesson }: MdxOptions & { source: string }) {
+export async function Mdx({ source, glossary, pictures, lesson }: MdxOptions & { source: string }) {
   const byId = new Map(glossary.map((g) => [g.id, g]));
   function Term({ id, children }: { id: string; children: ReactNode }) {
     const g = byId.get(id);
     if (!g) throw new Error(`Unknown glossary term "${id}"${lesson ? ` in lesson ${lesson.slug}` : ""}`);
     return <TermNote short={g.short} more={g.more}>{children}</TermNote>;
   }
+  function Pic({ name, children }: { name: string; children?: ReactNode }) {
+    const picture = pictures[name];
+    if (!picture) throw new Error(`Unknown picture "${name}"${lesson ? ` in lesson ${lesson.slug}` : ""}. Add it to content/pictures.yaml.`);
+    return <PictureFigure name={name} picture={picture}>{children}</PictureFigure>;
+  }
   const PracticeCanvas = (p: { guide?: Parameters<typeof DrawingCanvas>[0]["guide"] }) => <div className="my-7"><DrawingCanvas compact guide={p.guide} /></div>;
   const { default: Content } = await evaluate(source, { ...runtime, remarkPlugins: [remarkGfm, curlyQuotes], development: false });
-  return <Content components={{ ...shared, Term, PracticeCanvas, ...(lesson ? sections(lesson.slug, lesson.duration) : {}) }} />;
+  return <Content components={{ ...shared, Term, Pic, PracticeCanvas, ...(lesson ? sections(lesson.slug, lesson.duration) : {}) }} />;
 }

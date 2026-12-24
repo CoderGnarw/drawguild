@@ -1,0 +1,71 @@
+quiz:
+  - type: choice
+    question: What is the most common reason for muddy mixtures?
+    options: [Paint that is too cheap, "Too many different pigments in one mixture", Too much white, A brush that is too small]
+    answer: 1
+    why: Every pigment swallows some light. With four of them, hardly any color is left.
+  - type: choice
+    question: Which is the best way to darken an orange for a shadow?
+    options: ["Add black", "Add white and blue", "Go toward red and violet", "Add more yellow"]
+    answer: 2
+    why: A darker neighbor keeps the color alive. Black turns it into brown dirt.
+  - type: truefalse
+    question: A little of the opposite color makes a loud color quieter.
+    answer: true
+    why: Opposites swallow each other’s light. A crumb is enough, more of it gives you brown or grey.
+  - type: order
+    question: You want to match a color you see. Put the steps in order.
+    items: [Name its hue and how light and strong it is, Put down the lighter paint, Add the stronger paint in crumbs, Compare it with the real thing, Correct one dial]
+    why: Decide first, then mix, and only change one thing at a time.
+homework:
+  title: Six tubes, twenty colors
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: A mixing chart
+      steps:
+        - Draw a grid with your colors along the top and along the side.
+        - Fill each box with a mixture of the two, half and half.
+        - Mark the cleanest and the quietest one, and write down which tubes they came from.
+    - kind: creative
+      title: One fruit without black
+      steps:
+        - Paint a fruit under a lamp, about as large as your palm.
+        - Three mixtures for the light, two for the shadow. Put the black tube into a drawer.
+        - Paint the background in a quiet mixture of two opposites.
+  rubric:
+    - { id: few, check: "No mixture has more than three colors plus white.", fix: "Write the recipe next to each spot. If it has four names, start over." }
+    - { id: noblack, check: "The shadows still have a color.", fix: "Mix them from a darker neighbor and a crumb of the opposite. Compare them with the light side." }
+    - { id: value, check: "The shadow is clearly darker than the light.", fix: "Squint. If the two melt together, the shadow needs a darker mixture, not a stronger one." }
+    - { id: clean, check: "I washed and dried the brush between the colors.", fix: "Two glasses, one cloth. Change the water when you can’t see the bottom any more." }
+  reflect: ["Which mixture surprised you?", "Which tube did you use most, and which not at all?"]
+tutor:
+  welcome: "Mud is just a color without a plan."
+  tips:
+    - "Always bring the dark paint to the light one, in crumbs. Never the other way around."
+    - "Mix twice as much as you need. You’ll never hit the same color again."
+    - "Write down recipes. Your future self will want that green back."
+  mistakes:
+    - { sign: "Everything turns brown.", fix: "Too many pigments, or a dirty brush. Clean everything and begin again with two.", keywords: [brown, mud, muddy, dirty, grey, dull] }
+    - { sign: "The shadow looks like a hole.", fix: "There’s black in it. Mix it from a darker neighbor instead.", keywords: [shadow, black, hole, dead] }
+    - { sign: "The colors look like chalk.", fix: "You lightened everything with white. White makes a color colder and paler. Add a crumb of the warm neighbor, too.", keywords: [chalk, chalky, pale, white, pastel] }
+  hints:
+    - about: matching a color
+      keywords: [match, same color, hit, find, compare]
+      ladder:
+        - "What’s wrong with your mixture: the hue, the value or the strength? Only one of them."
+        - "Then change only this dial. A neighbor for the hue, white or a darker color for the value, the opposite for the strength."
+        - "Say your green is too loud. Its opposite is red. Take a crumb of red on the tip of the brush, stir it in, compare. If it’s now too dark as well, add a bit of white. Then stop."
+      review: demo
+    - about: shadows
+      keywords: [shadow, dark, darker, black]
+      ladder:
+        - "Which color is next to yours on the color wheel, but darker?"
+        - "Go in that direction, and add a crumb of the opposite. Then compare the value with the light side."
+        - "For a yellow lemon: take ochre, add a little violet. It’s dark and quiet, and it still belongs to the lemon. With black it would turn green."
+      review: demo
+  qa:
+    - { q: "Should I own a tube of black?", keywords: [black, own, need, buy], a: "You can, later. It’s useful in small amounts for dark greys. As long as you’re learning, leave it in the drawer, so that you learn the other way." }
+    - { q: "Does this work for watercolor as well?", keywords: [watercolor, watercolour, water], a: "Yes, with one change: you lighten with water and not with white. You can also mix on the paper by putting one dry layer over another." }
+    - { q: "Is it the same on a screen?", keywords: [digital, screen, rgb, tablet], a: "No. A screen mixes light, and most programs don’t imitate pigments. There you choose the color directly. But the thinking about hue, value and strength is the same." }
+  praise: ["Clean, quiet, on purpose. That’s mixing.", "That shadow has a color. Most people need a year to see that."]

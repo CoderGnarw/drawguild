@@ -10,10 +10,12 @@ import {
   glossarySchema,
   guideFrontmatterSchema,
   lessonFrontmatterSchema,
+  picturesSchema,
   type GlossaryEntry,
   type GuideFrontmatter,
   type Homework,
   type LessonFrontmatter,
+  type PictureFile,
   type Question,
   type TutorScript,
 } from "./schema";
@@ -32,7 +34,7 @@ export interface Lesson {
 /** The part of a lesson that is cheap enough to send to every page. */
 export type LessonSummary = Pick<
   LessonFrontmatter,
-  "title" | "slug" | "description" | "track" | "part" | "kind" | "medium" | "level" | "duration" | "order" | "prerequisites" | "skills" | "tags"
+  "title" | "slug" | "description" | "track" | "part" | "kind" | "medium" | "level" | "duration" | "order" | "prerequisites" | "skills" | "tags" | "picture"
 > & { homeworkTitle: string; homeworkMinutes: number };
 
 export interface Guide {
@@ -45,6 +47,9 @@ export interface ContentLibrary {
   lessons: Lesson[];
   guides: Guide[];
   glossary: GlossaryEntry[];
+  /** Every picture in `public/art`, by name, and the books they come from. */
+  pictures: PictureFile["pictures"];
+  books: PictureFile["books"];
 }
 
 const ROOT = path.join(process.cwd(), "content");
@@ -111,12 +116,16 @@ export function readContent(root = ROOT): ContentLibrary {
     a.term.localeCompare(b.term),
   );
 
-  crossCheck(lessons, guides, glossary);
-  return { lessons, guides, glossary };
+  const pictureFile = path.join(root, "pictures.yaml");
+  const { pictures, books } = check(picturesSchema, parseYaml(fs.readFileSync(pictureFile, "utf8")), rel(pictureFile));
+
+  const library = { lessons, guides, glossary, pictures, books };
+  crossCheck(library);
+  return library;
 }
 
 /** Rules that span files: unique slugs, prerequisites that exist, no cycles. */
-function crossCheck(lessons: Lesson[], guides: Guide[], glossary: GlossaryEntry[]) {
+function crossCheck({ lessons, guides, glossary, pictures, books }: ContentLibrary) {
   const problems: string[] = [];
   const bySlug = new Map<string, Lesson>();
   for (const l of lessons) {
@@ -131,12 +140,17 @@ function crossCheck(lessons: Lesson[], guides: Guide[], glossary: GlossaryEntry[
     for (const p of l.meta.prerequisites) {
       if (!bySlug.has(p)) problems.push(`${l.file}: unknown prerequisite "${p}"`);
     }
+    if (l.meta.picture && !pictures[l.meta.picture]) problems.push(`${l.file}: unknown picture "${l.meta.picture}"`);
     for (const g of l.meta.gear) {
       if (!guideSlugs.has(g)) problems.push(`${l.file}: unknown equipment guide "${g}"`);
     }
   }
   for (const g of glossary) {
     if (g.lesson && !bySlug.has(g.lesson)) problems.push(`glossary "${g.id}": unknown lesson "${g.lesson}"`);
+  }
+
+  for (const [name, p] of Object.entries(pictures)) {
+    if (p.book && !books[p.book]) problems.push(`picture "${name}": unknown book "${p.book}"`);
   }
 
   const state = new Map<string, "open" | "done">();
@@ -156,9 +170,9 @@ function crossCheck(lessons: Lesson[], guides: Guide[], glossary: GlossaryEntry[
 }
 
 export function summarize(l: Lesson): LessonSummary {
-  const { title, slug, description, track, part, kind, medium, level, duration, order, prerequisites, skills, tags } = l.meta;
+  const { title, slug, description, track, part, kind, medium, level, duration, order, prerequisites, skills, tags, picture } = l.meta;
   return {
-    title, slug, description, track, part, kind, medium, level, duration, order, prerequisites, skills, tags,
+    title, slug, description, track, part, kind, medium, level, duration, order, prerequisites, skills, tags, picture,
     homeworkTitle: l.homework.title,
     homeworkMinutes: l.homework.minutes,
   };

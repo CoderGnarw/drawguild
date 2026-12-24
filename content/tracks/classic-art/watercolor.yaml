@@ -1,0 +1,77 @@
+quiz:
+  - type: choice
+    question: How do you make a watercolor lighter?
+    options: [Add white paint, Press less, Use a smaller brush, "Add more water and let the paper shine through"]
+    answer: 3
+    why: The paper is the light. More water means thinner paint, and more paper comes through.
+  - type: truefalse
+    question: In watercolor you usually work from light to dark.
+    answer: true
+    why: You can always add a darker layer. Getting light back out of the paper is hard.
+  - type: match
+    question: Which technique fits which job?
+    pairs:
+      - { left: Wet on wet, right: Soft clouds and fog }
+      - { left: Wet on dry, right: The hard edge of a roof }
+      - { left: Dry brush, right: Rough bark or glitter on water }
+      - { left: Glaze, right: A second color that glows through the first }
+    why: The wetness of the paper decides about the edge.
+  - type: choice
+    question: Your flat wash has a stripe in the middle. What was the most likely reason?
+    options: ["The bead of paint dried before the next stroke", "The brush was too large", "The paper was too thick", "There was too much water"]
+    answer: 0
+    why: The bead has to stay wet. Mix enough paint beforehand, load the brush well, and don’t take breaks.
+homework:
+  title: One sky, one street, one color
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: Three skies
+      steps:
+        - Three graded washes, dark at the top and light at the bottom, each about as large as a postcard.
+        - Paint the first on dry paper and the second on wet paper.
+        - In the third one, leave out two clouds as bare paper.
+    - kind: creative
+      title: A place in one color
+      steps:
+        - Choose one dark color, for example a brown or a dark blue.
+        - Make a tiny sketch in three values. The lightest one is paper.
+        - Paint it in three layers, and let each one dry completely.
+        - Put in the darkest touches at the end. Ten at most.
+  rubric:
+    - { id: paper, check: "The brightest areas are bare paper.", fix: "Mark the whites with a pencil before you start, and paint around them." }
+    - { id: dry, check: "Every layer was dry before I went on.", fix: "Use the back of your hand. Cool means wet. Work on two pictures at once, so you have something to do." }
+    - { id: hands, check: "I left the washes alone after putting them down.", fix: "When you feel like fixing something, put the brush into the glass and count to one hundred." }
+    - { id: dark, check: "The darkest tone is clearly darker than the first wash.", fix: "Watercolor dries lighter than it looks. Mix the last layer with much less water." }
+  reflect: ["Which accident turned out better than your plan?", "Where did you go back in, although you knew better?"]
+tutor:
+  welcome: "The water does half of the work. Your job is to not get in its way."
+  tips:
+    - "Two glasses: one for washing the brush, one with clean water for painting."
+    - "Paint dries about a third lighter. Go darker than you dare."
+    - "Bigger brush. No, bigger than that."
+  mistakes:
+    - { sign: "The colors look dirty.", fix: "You mixed too many, or you stirred a wet layer. Two pigments per mixture, and let it dry in between.", keywords: [dirty, muddy, mud, brown, dull] }
+    - { sign: "There are stripes in the wash.", fix: "The bead dried up. More paint on the brush, a tilted board, and no breaks.", keywords: [stripe, streak, uneven, lines] }
+    - { sign: "The paper buckles.", fix: "It’s too thin. Use 300 g paper and tape it down on all four sides.", keywords: [buckle, wave, wavy, bend, paper] }
+    - { sign: "Everything looks pale.", fix: "It dried lighter. Add one more layer, and mix it with less water.", keywords: [pale, light, weak, faded] }
+  hints:
+    - about: a smooth wash
+      keywords: [wash, flat, even, smooth, streak]
+      ladder:
+        - "Look at the lower edge of your last stroke. Is it still a wet bead?"
+        - "If it’s dry, the next stroke can’t join it. What could keep it wet longer?"
+        - "Mix a whole puddle first. Tilt the board. Load the brush fully for each stroke, and let it touch the bead. Go straight to the bottom without a break, and lift the last drop with a dry brush."
+      review: demo
+    - about: keeping it bright
+      keywords: [bright, white, light, highlight, save]
+      ladder:
+        - "Where is the brightest spot in your picture? What’s on it right now?"
+        - "If there’s paint on it, you can’t get it back completely. How could you protect it next time?"
+        - "Draw a thin pencil line around the whites. Paint the first wash up to that line and leave it out. Later on, soften one side of it with a wet brush, so that it doesn’t look cut out."
+      review: concept
+  qa:
+    - { q: "Is a cheap paint box good enough?", keywords: [cheap, box, student, paint box], a: "Yes. Spend the money on paper instead. Good paper with cheap paint beats good paint on bad paper every time." }
+    - { q: "Can I use white paint?", keywords: [white paint, gouache, opaque], a: "For two or three tiny highlights at the end, a bit of white gouache is fine. Many old masters did it." }
+    - { q: "How do I fix a mistake?", keywords: [mistake, fix, correct, remove, lift], a: "While it’s wet, dab it with a paper towel. When it’s dry, wet it, wait a moment, and dab. It won’t go away completely. Next sheet." }
+  praise: ["You left it alone. That’s the hardest part, and you did it.", "The paper glows. That’s watercolor."]

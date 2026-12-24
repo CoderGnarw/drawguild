@@ -2,6 +2,15 @@
 
 The format follows [Keep a Changelog](https://keepachangelog.com), versions follow [Semantic Versioning](https://semver.org). New lessons raise the middle number.
 
+## [0.2.0] - 2026-12-23
+
+- "Lessons" opens with three doors: Classic Art, Both Methods, and Digital Art. They replace the dropdown for the medium
+- Ten new lessons. On paper: pencil shading, ink and brush pen, charcoal, watercolor, mixing paint. On a screen: layers, brushes and pressure, clean line art, masks and selections, digital painting
+- Pictures in every lesson: over a hundred drawings, prints, and paintings from old books in the public domain, with their makers and sources
+- 15 new diagrams, and a cover for every lesson in the list
+- Eight new words in the glossary
+- The personal path includes the lessons for the tools you chose
+
 ## [0.1.0] - 2026-12-23
 
 First version.

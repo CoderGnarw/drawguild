@@ -1,0 +1,116 @@
+---
+title: "Layers: a stack of glass"
+slug: layers
+description: What layers are for, the three you really need, and how to use them without ending up with forty called “Layer 1 copy”.
+track: digital-art
+medium: digital
+level: beginner
+duration: 25
+order: 1
+prerequisites: [digital-setup]
+skills: [habits, color]
+tags: [layers, opacity, multiply, krita, workflow, digital]
+gear: [drawing-software]
+picture: harunobu-three
+resources:
+  - type: article
+    title: Krita, free painting program
+    url: https://krita.org
+    source: Krita Foundation
+    license: Program is free software (GPL)
+  - type: book
+    title: Japanese Colour-Prints and Their Designers
+    url: https://www.gutenberg.org/ebooks/42811
+    source: Frederick W. Gookin, Project Gutenberg
+    license: Public domain
+    note: Artists who thought in layers, a few hundred years before the computer.
+quiz: layers.yaml#quiz
+homework: layers.yaml#homework
+aiTutor: layers.yaml#tutor
+---
+
+<Concept>
+
+Imagine a stack of glass sheets. You put the sketch on the bottom one, the color on the next, and the lines on top. Look down from above, and it’s one picture. Take a sheet out, and the others don’t notice. That’s all a <Term id="layer">layer</Term> is.
+
+<Fig name="layer-stack">Three sheets, one picture. The color can’t damage the lines, because it’s on a different sheet.</Fig>
+
+The idea is older than any computer. Japanese printmakers carved one wooden block for the lines and one more for each color. Then they printed them on top of each other, on the same sheet of paper.
+
+<Pic name="harunobu-three">The same line block each time, and different colors under it. Today you’d do this with two layers and thirty seconds.</Pic>
+
+### What layers are good for
+
+- **Safety.** You can try something without touching what’s already good.
+- **Order.** Things in front are on top, things behind are below.
+- **Changes later on.** A different jacket, a darker sky, in ten seconds.
+
+### What they’re bad for
+
+Hiding from decisions. If you make a new layer for every stroke, you’ll spend more time looking for the right one than drawing.
+
+<Why q="Why does the color go below the lines and not on top?">
+
+An upper layer covers the lower one. Paint on top of the lines, and they’re gone, or at least dirty at the edges. Below them, the color can even be a bit sloppy: the dark line lies on top and hides the seam.
+
+</Why>
+
+</Concept>
+
+<Demonstration>
+
+<Video id="4YQz3Zudw7A" title="Layers Made Easy" by="Drawfishan" note="Shown in Krita. The buttons look different in other programs, but they do the same." />
+
+**Three layers are enough for nearly everything:**
+
+1. **Sketch.** Draw loosely in a light blue. When you’re done, set the <Term id="opacity">opacity</Term> to about 30%.
+2. **Ink.** A new layer above it. Clean lines, dark color.
+3. **Color.** A new layer *between* the two. Flat areas, no shading.
+
+Then hide the sketch. Don’t delete it. You’ll need it in an hour.
+
+<Pic name="maginnis-building">The same method on paper: a light construction first, then the ink on top. He had to erase the pencil. You click on an eye.</Pic>
+
+**A fourth one for shadows.** Put a new layer above the color and change its <Term id="blend-mode">blend mode</Term> from Normal to **Multiply**. Now everything you paint there makes the color below it darker, like a piece of tinted glass. One quiet violet gives you a shadow on the red shirt and on the green trousers.
+
+**Name them.** Double-click on the name in most programs. “Ink”, “Color”, “Shadow”. It takes two seconds each and saves you from the sentence “why is it not drawing anything?”
+
+<Watch>
+
+**Look at the layer list before every new step.** The most common accident in digital art is a beautiful ink line on the sketch layer. It happens to professionals as well. They only notice it sooner.
+
+</Watch>
+
+</Demonstration>
+
+<Think>
+
+<Predict q="You draw, and nothing appears. What’s the most likely reason?" options={["The pen is broken", "The layer is hidden, or another one covers it", "The program has crashed"]} answer={1}>
+
+You’re probably drawing on a hidden layer, or on one that’s below a full layer of color. Check three things: which layer is marked, whether its eye is open, and whether its opacity is zero. After that you may blame the pen.
+
+</Predict>
+
+<Reflect q="Which layers would you use for a picture of a cat on a windowsill, with rain outside?">
+
+One possible answer, from bottom to top: sketch (hidden later), sky and rain, window frame, color of the cat, shadow on Multiply, ink. The rain gets its own layer because you’ll want to change its strength at the end. The rest follows from what is in front of what.
+
+</Reflect>
+
+</Think>
+
+<Practice>
+
+The canvas below has layers, too. Six at most, which is more than you need.
+
+1. Draw a mug on the first layer, loosely and in blue. Set it to 30%.
+2. Add a layer and ink the mug.
+3. Add a third layer, move it below the ink, and fill in the color.
+4. Hide the sketch.
+5. Now change the color of the mug without touching the lines. That’s the moment when layers begin to make sense.
+
+<PracticeCanvas />
+
+<Pic name="busch-color">First the lines, then flat color under them. The drawing didn’t have to change for it.</Pic>
+
+</Practice>

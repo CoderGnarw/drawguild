@@ -2,10 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHead } from "@/components/ui/bits";
 import { repoUrl, site, tutor } from "@/lib/config/site";
+import { getLibrary } from "@/lib/content/loader";
 
 export const metadata: Metadata = { title: "About", description: `What ${site.name} is, why it’s free, and how it stays that way.` };
 
 export default function AboutPage() {
+  const { books, pictures } = getLibrary();
+  const count = (book: string) => Object.values(pictures).filter((p) => p.book === book).length;
   return (
     <article className="shell max-w-4xl">
       <PageHead title={site.motto} />
@@ -26,6 +29,11 @@ export default function AboutPage() {
         <p>The drawing exercises were inspired by long traditions of teaching, and by people who share their knowledge for free. Where we use a video, its author is named next to it.</p>
         <h2>About {tutor.name}</h2>
         <p>{tutor.name} is a set of rules and prewritten answers that runs on your device. It recognizes the topic of your question and gives you a hint, then a clearer one, then an example. It doesn&rsquo;t send anything anywhere, and it can&rsquo;t see your drawings. That&rsquo;s why you check them yourself first.</p>
+        <h2 id="pictures">Where the pictures come from</h2>
+        <p>The drawings, prints and paintings in the lessons come from old books that are in the public domain. Volunteers of <a href="https://www.gutenberg.org">Project Gutenberg</a> scanned them. Diagrams and pictures without a name were made for {site.name}. No picture here was made by an image generator.</p>
+        <ul>
+          {Object.entries(books).map(([id, b]) => <li key={id}><a href={b.url}>{b.title}</a>, {b.author}, {b.year}. {count(id)} {count(id) === 1 ? "picture" : "pictures"}.</li>)}
+        </ul>
         <h2>Join in</h2>
         <p>You can <Link href="/contribute">write a lesson</Link>, <Link href="/community">talk to others</Link>, or fix a typo. The whole school is <a href={repoUrl}>open on GitHub</a>.</p>
       </div>

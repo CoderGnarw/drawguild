@@ -1,0 +1,73 @@
+quiz:
+  - type: choice
+    question: Where does a thicker line make sense?
+    options: ["On the side the light comes from", "Around the face, because it is important", "On the shadow side and where one form covers another", "Everywhere, for a bold look"]
+    answer: 2
+    why: Thick lines say dark, near or heavy. Used everywhere, they say nothing.
+  - type: truefalse
+    question: With black ink alone, you can show several different tones.
+    answer: true
+    why: The distance between the lines makes the tone. Close lines read as dark grey, open ones as light grey.
+  - type: choice
+    question: Your brush pen only gives you thick lines. What do you check first?
+    options: [The paper, "How flat you hold it", The brand, The color of the ink]
+    answer: 1
+    why: Held flat, the whole side of the tip touches the paper. Held upright, only the point does.
+  - type: order
+    question: Put the inking of a drawing in order.
+    items: [Sketch lightly in pencil, Ink the big outlines, Ink the small details, Let it dry, Erase the pencil]
+    why: Big before small, and never erase wet ink. Everybody does it once.
+homework:
+  title: Ten plants and one animal
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: A page of leaves
+      steps:
+        - Draw ten plants made of nothing but swelling brush strokes. No outlines.
+        - One stroke for each leaf. If it goes wrong, it stays.
+        - Turn the paper so that you always pull toward yourself.
+    - kind: creative
+      title: Your shoe in ink
+      steps:
+        - Sketch your shoe lightly in pencil. Decide where the light comes from.
+        - Ink it with thin lines on the light side and thick ones on the shadow side.
+        - Fill one or two areas with solid black.
+        - Show the sole, the fabric and the laces with three different kinds of strokes.
+  rubric:
+    - { id: swell, check: "My strokes start thin, get thick and end thin.", fix: "Move first, then press, then lift, and never stop in between. Do ten of them slowly." }
+    - { id: weight, check: "The thick lines sit on the shadow side.", fix: "Draw a small arrow for the light in the corner of the page. Look at it before each line." }
+    - { id: blacks, check: "There is at least one area of solid black.", fix: "Find the darkest spot, usually where the shoe meets the floor, and fill it completely." }
+    - { id: marks, check: "The materials have different strokes.", fix: "Choose one kind for each: dots, dashes, long lines. Write them in the margin before you begin." }
+  reflect: ["Where did you hesitate? Can you see it in the line?", "Which area did you leave empty on purpose?"]
+tutor:
+  welcome: "My favorite lesson. I’m made of the stuff."
+  tips:
+    - "Breathe out while you pull a long line. Really."
+    - "Keep a scrap next to you and make one test stroke before every important line."
+    - "If a line goes wrong, thicken the one next to it. Nobody will ever know."
+  mistakes:
+    - { sign: "All the lines are fat.", fix: "You’re holding the pen too flat or too close to the tip. Upright, and a bit further back.", keywords: [thick, fat, wide, bold, heavy] }
+    - { sign: "The lines shake.", fix: "You’re drawing them slowly with your fingers. Rehearse above the paper and pull from the elbow.", keywords: [shaky, wobbly, tremble, shake] }
+    - { sign: "The drawing looks like a coloring book.", fix: "Every line has the same weight and nothing is black. Thicken the shadow side and fill two dark areas.", keywords: [coloring book, flat, boring, same] }
+    - { sign: "The ink smeared.", fix: "Wait longer, and test your eraser on a scrap. Left-handed? Work from right to left.", keywords: [smear, smudge, wet, eraser] }
+  hints:
+    - about: line weight
+      keywords: [thick, thin, weight, where, line]
+      ladder:
+        - "Where does your light come from? Point at it."
+        - "Now find the edges that this light can’t reach. And the places where one form covers another."
+        - "On a mug lit from the top left, the right side, the bottom and the underside of the handle get thick lines. The rim on the left gets the thinnest one, and it may even have a gap."
+      review: concept
+    - about: making grey with ink
+      keywords: [grey, gray, tone, shade, shadow, hatching]
+      ladder:
+        - "What changes the tone: the ink, or the paper you leave between the lines?"
+        - "Try the same patch three times with three different distances."
+        - "Draw lines two millimeters apart for a light grey. One millimeter for a medium one. Then a second layer at a slight angle for dark. Below that, solid black."
+      review: demo
+  qa:
+    - { q: "Which brush pen is good for the start?", keywords: [which, brush pen, buy, brand, best], a: "One with a firm, short tip. It forgives more than a long soft one. The guide Ink and pens has the details." }
+    - { q: "Do I need a pencil sketch first?", keywords: [pencil, sketch, underdrawing, first], a: "For finished drawings, yes. For practice, leave it out now and then. It teaches you to decide." }
+    - { q: "Can I do this on a tablet?", keywords: [tablet, digital, ipad, stylus], a: "The same rules for line weight apply. Look at the lesson Clean line art. But a real brush teaches your hand faster, because it doesn’t let you undo." }
+  praise: ["Black where it counts, and nerve everywhere else. I’m proud, and I’m rarely proud.", "That line knew where it was going."]

@@ -45,6 +45,8 @@ export const lessonFrontmatterSchema = z.strictObject({
   tags: z.array(z.string()).default([]),
   /** Equipment guides that matter for this lesson. */
   gear: z.array(slug).default([]),
+  /** A name from `content/pictures.yaml`. Shown small in the list of lessons. */
+  picture: slug.optional(),
   /** Required for community lessons, optional for the core. */
   author: z.string().optional(),
   resources: z.array(resourceSchema).default([]),
@@ -212,3 +214,26 @@ export const glossarySchema = z.array(
   }),
 );
 export type GlossaryEntry = z.infer<typeof glossarySchema>[number];
+
+/* ---------- Pictures ---------- */
+
+export const picturesSchema = z.strictObject({
+  /** The books the pictures were scanned from. */
+  books: z.record(slug, z.strictObject({ title: z.string(), author: z.string(), year: z.number().int(), url: z.url() })),
+  pictures: z.record(
+    slug,
+    z.strictObject({
+      /** What somebody would miss who can't see it. */
+      alt: z.string().min(20),
+      /** Who made the picture. */
+      by: z.string().optional(),
+      title: z.string().optional(),
+      /** Missing for pictures that were made for this school. */
+      book: slug.optional(),
+      /** Width and height in pixels. */
+      size: z.tuple([z.number().int(), z.number().int()]),
+    }),
+  ),
+});
+export type PictureFile = z.infer<typeof picturesSchema>;
+export type Picture = PictureFile["pictures"][string];

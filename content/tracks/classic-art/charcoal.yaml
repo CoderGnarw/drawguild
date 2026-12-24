@@ -1,0 +1,68 @@
+quiz:
+  - type: choice
+    question: What is the eraser for in a charcoal drawing?
+    options: [Only for mistakes, "For drawing the lights", For cleaning the edges of the paper, It does not work on charcoal]
+    answer: 1
+    why: You start on a grey ground, so light has to be taken out of it. The eraser is a drawing tool.
+  - type: match
+    question: Which tool does which job?
+    pairs:
+      - { left: Vine charcoal, right: "Large soft areas that are easy to wipe off" }
+      - { left: Compressed charcoal, right: "The deepest blacks at the very end" }
+      - { left: Kneaded eraser, right: "Highlights and light areas" }
+      - { left: Fixative, right: "Keeps the finished drawing from smearing" }
+    why: Soft and removable first, dark and permanent last.
+  - type: truefalse
+    question: You should use compressed charcoal from the very beginning, so that the darks are strong.
+    answer: false
+    why: It hardly comes off again. Use it once you’re sure where the darkest spots are.
+  - type: order
+    question: Put the steps in order.
+    items: [Cover the paper with an even grey, Sketch the big forms, Lay in all the shadows as one tone, Pull out the lights, Set the darkest accents, Spray with fixative]
+    why: From the middle to both ends, and the permanent things last.
+homework:
+  title: Out of the grey
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: Three balls from a grey ground
+      steps:
+        - Cover a sheet with vine charcoal and wipe it to an even grey.
+        - Draw three balls with light from three different directions.
+        - Dark with the stick, light with the eraser. No outlines.
+    - kind: creative
+      title: One object at night
+      steps:
+        - Put a cup, a boot or a fruit under a single lamp in a dark room.
+        - Draw it on a grey ground, as large as your hand or larger.
+        - Let the background and the shadow side melt together somewhere.
+        - Finish with one deepest black and one brightest light.
+  rubric:
+    - { id: ground, check: "I started with a grey ground and not with white paper.", fix: "Do the next one on grey. It takes one minute, and it changes everything after it." }
+    - { id: areas, check: "I worked with areas and hardly with lines.", fix: "Lay the stick on its side. If you catch yourself outlining, wipe it off." }
+    - { id: range, check: "There is a real black and a real white in the picture.", fix: "Squint, find the darkest spot, and go over it with compressed charcoal. Then clean the lightest one." }
+    - { id: lost, check: "In at least one place, the shadow melts into the background.", fix: "Wipe over the edge between the two dark areas until you can’t find it any more." }
+  reflect: ["How was it to draw with the eraser?", "At which point did the thing suddenly look round?"]
+tutor:
+  welcome: "You’ll look like a chimney sweep in ten minutes. That’s how you know that you’re doing it right."
+  tips:
+    - "Step back every five minutes. Charcoal is made to be seen from two meters away."
+    - "Knead the eraser until it’s clean again. A dirty one only makes grey."
+    - "Break the stick. A short piece on its side covers a lot at once."
+  mistakes:
+    - { sign: "Everything is the same grey.", fix: "Add the two ends: one deepest black, one clean light. Put them next to each other.", keywords: [grey, gray, dull, flat, contrast, boring] }
+    - { sign: "The eraser doesn’t pick up anything.", fix: "It’s full. Knead it, or cut off a clean corner. On compressed charcoal it won’t help much.", keywords: [eraser, light, pick up, smear, erase] }
+    - { sign: "The drawing gets dirtier and dirtier.", fix: "Your hand is wiping over it. Put a clean sheet under it, or work standing up with your arm free.", keywords: [dirty, smudge, hand, mess] }
+  hints:
+    - about: making something look round
+      keywords: [round, form, flat, ball, shade]
+      ladder:
+        - "Where does the light side end? Show me the border."
+        - "Is that border soft, and is the cast shadow’s edge hard? That difference makes it round."
+        - "Lay one dark tone from the border to the far edge. Wipe only the border until it’s soft. Pull the light out opposite the lamp. Then set the darkest dark right below the ball, where it touches the table."
+      review: demo
+  qa:
+    - { q: "Can I use charcoal on printer paper?", keywords: [paper, printer, which paper], a: "It’s too smooth, and the dust slides off. Take cheap sugar paper or any drawing paper that feels a bit rough." }
+    - { q: "Do I need fixative?", keywords: [fixative, spray, hairspray, keep], a: "Only for drawings you want to keep. Hairspray works for a while but can yellow. Always spray outdoors." }
+    - { q: "Is this good for portraits?", keywords: [portrait, face, head], a: "Yes, it’s a classic for that. Do ten eggs first. A head is a complicated egg." }
+  praise: ["You pulled light out of dust. That’s about as close to magic as I’ll admit to.", "Bold, dark, simple. Exactly."]

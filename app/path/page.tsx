@@ -1,25 +1,21 @@
 import type { Metadata } from "next";
-import { LessonPath, type PathGroup } from "@/components/path/lesson-path";
+import { MethodDoors } from "@/components/path/method-links";
+import { NextUp } from "@/components/path/next-up";
 import { PageHead } from "@/components/ui/bits";
-import { advancedTrack, milestones, parts, styleTracks } from "@/lib/config/curriculum";
 import { getLibrary } from "@/lib/content/loader";
 import { summarize } from "@/lib/content/read";
 
-export const metadata: Metadata = { title: "All lessons", description: "The whole path from your first line to light and form, plus six style tracks. Nothing is locked." };
+export const metadata: Metadata = { title: "Lessons", description: "Choose classic art, digital art, or both. From your first line to light and form. Nothing is locked." };
 
 export default function PathPage() {
   const lessons = getLibrary().lessons.map(summarize);
-  const core: PathGroup[] = parts.map((p) => ({
-    id: p.id, title: `Part ${p.number}: ${p.title}`, summary: p.summary, upcoming: p.upcoming ?? [],
-    lessons: lessons.filter((l) => l.part === p.id), milestone: milestones.find((m) => m.part === p.id),
-  }));
-  const tracks: PathGroup[] = [...styleTracks, advancedTrack].map((t) => ({ ...t, lessons: lessons.filter((l) => l.track === t.id) }));
-  const community = lessons.filter((l) => l.track === "community");
-  if (community.length) tracks.push({ id: "community", title: "From the community", summary: "Written by other learners and checked by an editor.", upcoming: [], lessons: community });
+  const shared = lessons.filter((l) => l.medium === "both").length;
+  const own = (m: "classic" | "digital") => lessons.filter((l) => l.medium === m).length;
   return (
     <div className="shell">
-      <PageHead title="All lessons">Go from top to bottom if you want to be guided. Jump if you know what you&rsquo;re missing. Nothing is locked.</PageHead>
-      <LessonPath core={core} tracks={tracks} />
+      <PageHead title="What do you want to draw with?">You can change your mind at any time. Nothing is locked, and the basics are the same for everyone.</PageHead>
+      <MethodDoors counts={{ classic: `${own("classic")} lessons, plus ${shared} for every tool`, both: `All ${lessons.length} lessons`, digital: `${own("digital")} lessons, plus ${shared} for every tool` }} />
+      <NextUp lessons={lessons} />
     </div>
   );
 }

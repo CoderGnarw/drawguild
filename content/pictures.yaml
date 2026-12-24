@@ -1,0 +1,678 @@
+# Every picture in public/art: what it shows, who made it, and where it comes from.
+# Lessons use them by name: <Pic name="durer-hands">Caption.</Pic>
+# The books are on Project Gutenberg. All of them are in the public domain.
+
+books:
+  drawings: { title: "Drawings in Pen & Pencil from Dürer's Day to Ours", author: "George Sheringham, Geoffrey Holme", year: 1922, url: "https://www.gutenberg.org/ebooks/65836" }
+  leonardo: { title: "The Drawings of Leonardo da Vinci", author: "Charles Lewis Hind", year: 1910, url: "https://www.gutenberg.org/ebooks/56844" }
+  michelangelo: { title: "Choix de cinquante dessins de Michel-Angelo", author: "Braun & Cie", year: 1923, url: "https://www.gutenberg.org/ebooks/60394" }
+  cox: { title: "A Treatise on Landscape Painting in Water Colours", author: "David Cox", year: 1922, url: "https://www.gutenberg.org/ebooks/65962" }
+  turner: { title: "The Water-Colours of J. M. W. Turner", author: "W. G. Rawlinson, A. J. Finberg", year: 1909, url: "https://www.gutenberg.org/ebooks/63798" }
+  watercolour: { title: "Masters of Water-Colour Painting", author: "H. M. Cundall", year: 1922, url: "https://www.gutenberg.org/ebooks/22379" }
+  pen-drawing: { title: "Pen Drawing: An Illustrated Treatise", author: "Charles D. Maginnis", year: 1898, url: "https://www.gutenberg.org/ebooks/17502" }
+  ruskin: { title: "The Elements of Drawing", author: "John Ruskin", year: 1857, url: "https://www.gutenberg.org/ebooks/30325" }
+  crane: { title: "Line & Form", author: "Walter Crane", year: 1900, url: "https://www.gutenberg.org/ebooks/25290" }
+  storey: { title: "The Theory and Practice of Perspective", author: "G. A. Storey", year: 1910, url: "https://www.gutenberg.org/ebooks/20165" }
+  japan: { title: "Japanese Colour-Prints and Their Designers", author: "Frederick William Gookin", year: 1913, url: "https://www.gutenberg.org/ebooks/42811" }
+  chardin: { title: "Chardin", author: "Paul G. Konody", year: 1909, url: "https://www.gutenberg.org/ebooks/41886" }
+  busch: { title: "Max und Moritz", author: "Wilhelm Busch", year: 1865, url: "https://www.gutenberg.org/ebooks/17161" }
+  caldecott: { title: "A Sketch-Book of R. Caldecott's", author: "Randolph Caldecott", year: 1883, url: "https://www.gutenberg.org/ebooks/32967" }
+  muybridge: { title: "Descriptive Zoopraxography", author: "Eadweard Muybridge", year: 1893, url: "https://www.gutenberg.org/ebooks/40215" }
+  van-gogh: { title: "The Letters of a Post-Impressionist", author: "Vincent van Gogh", year: 1913, url: "https://www.gutenberg.org/ebooks/40393" }
+  butterflies: { title: "Butterflies and Moths (British)", author: "William S. Furneaux", year: 1894, url: "https://www.gutenberg.org/ebooks/34131" }
+  locomotives: { title: "The Evolution of the Steam Locomotive", author: "G. A. Sekon", year: 1899, url: "https://www.gutenberg.org/ebooks/73518" }
+  rembrandt: { title: "Rembrandt and His Etchings", author: "Louis A. Holman", year: 1921, url: "https://www.gutenberg.org/ebooks/30895" }
+
+pictures:
+  beardsley-merlin:
+    alt: "A pen drawing in pure black and white. Two pale figures stand in a black forest, inside a dense border of twisting plants."
+    by: "Aubrey Beardsley"
+    title: "Merlin and Nimue"
+    book: drawings
+    size: [697, 900]
+  beggarstaff-becket:
+    alt: "A tall figure in a long cloak, made of two flat shapes: a dark cloak and a white robe."
+    by: "The Beggarstaff Brothers"
+    title: "Poster for Becket"
+    book: pen-drawing
+    size: [228, 383]
+  busch-color:
+    alt: "The same row of three hens and a rooster twice: once as plain line art, once with flat color added."
+    by: "Wilhelm Busch"
+    title: "Max und Moritz"
+    book: busch
+    size: [1000, 229]
+  busch-house:
+    alt: "A house cut open. Two boys fish roast chickens up the chimney while the widow is down in the cellar."
+    by: "Wilhelm Busch"
+    title: "Max und Moritz"
+    book: busch
+    size: [508, 900]
+  busch-sequence:
+    alt: "Four pictures in a row. Hens and a rooster swallow bread tied to one string, pull in all directions, and get tangled."
+    by: "Wilhelm Busch"
+    title: "Max und Moritz"
+    book: busch
+    size: [1100, 505]
+  butterflies:
+    alt: "A colored plate with eight butterflies. A yellow and black swallowtail sits in the middle."
+    by: "From a book by William S. Furneaux"
+    title: "British butterflies"
+    book: butterflies
+    size: [624, 900]
+  caldecott-cat:
+    alt: "A loose ink sketch of a child in a bonnet, next to a more finished brush drawing of a cat on a post."
+    by: "Randolph Caldecott"
+    book: caldecott
+    size: [1000, 639]
+  caldecott-wind:
+    alt: "A quick ink and wash sketch of a stormy street. Men run, lean and crawl after their hats, and an umbrella has turned inside out."
+    by: "Randolph Caldecott"
+    title: "March"
+    book: caldecott
+    size: [1000, 713]
+  canaletto-town:
+    alt: "A wide pen drawing of a town on a hill. The near ground is drawn darker than the far buildings."
+    by: "Canaletto"
+    book: drawings
+    size: [1000, 447]
+  chardin-copper:
+    alt: "A woman in a white cap bends over a copper water tank in a dark kitchen."
+    by: "Jean-Siméon Chardin"
+    title: "The Woman Drawing Water"
+    book: chardin
+    size: [1000, 826]
+  chardin-grey:
+    alt: "The same still life twice: in color on the left, and with all color removed on the right."
+    by: "Jean-Siméon Chardin"
+    title: "Still-Life, beside a grey copy"
+    book: chardin
+    size: [1300, 503]
+  chardin-peaches:
+    alt: "A pile of red peaches on a table against a dark wall, with a glass, a knife and nuts."
+    by: "Jean-Siméon Chardin"
+    title: "The Basket of Peaches"
+    book: chardin
+    size: [1000, 721]
+  chardin-still-life:
+    alt: "A table with a white tureen, a hanging cloth, fruit and a silver plate in front of a dark wall."
+    by: "Jean-Siméon Chardin"
+    title: "Still-Life"
+    book: chardin
+    size: [1000, 782]
+  constable-salisbury:
+    alt: "A dense pencil drawing of trees, a bridge and a church spire under a stormy sky."
+    by: "John Constable"
+    title: "Salisbury"
+    book: drawings
+    size: [1000, 681]
+  cotman-boat:
+    alt: "A small pencil drawing of a boat with a dark sail on flat water, with a pale mill far behind."
+    by: "John Sell Cotman"
+    title: "On the Yare"
+    book: drawings
+    size: [829, 556]
+  cox-castle-values:
+    alt: "A castle in four stages: one flat grey shape, then a second grey, then the light walls, then the last darks."
+    by: "David Cox"
+    title: "Part of Kenilworth Castle"
+    book: cox
+    size: [1100, 768]
+  cox-cottage:
+    alt: "A cottage painted in brown ink with only a few values. The wall is bare paper, the trees behind it are dark."
+    by: "David Cox"
+    title: "Study"
+    book: cox
+    size: [753, 522]
+  cox-dovecote:
+    alt: "A line drawing of a dovecote, a small house on a tiled roof. Each kind of surface has its own marks."
+    by: "David Cox"
+    title: "Study"
+    book: cox
+    size: [600, 531]
+  cox-evening:
+    alt: "A river at sunset. The trees are dark, the sky is pale yellow, and the castle is a faint shape far away."
+    by: "David Cox"
+    title: "Evening. View of Windsor Castle"
+    book: cox
+    size: [1000, 686]
+  cox-oak:
+    alt: "A line drawing of an old oak. The branches are clear, and the leaves are drawn in clusters."
+    by: "David Cox"
+    title: "Oak"
+    book: cox
+    size: [766, 900]
+  cox-pots:
+    alt: "A loose pencil study of two jugs and a basket in the grass."
+    by: "David Cox"
+    title: "Studies"
+    book: cox
+    size: [599, 390]
+  cox-pump:
+    alt: "A line drawing of a stone pump with a bucket and washing on a line."
+    by: "David Cox"
+    title: "Study"
+    book: cox
+    size: [773, 525]
+  cox-surrey:
+    alt: "A sunlit cottage in front of a dark, stormy sky."
+    by: "David Cox"
+    title: "View in Surrey"
+    book: cox
+    size: [1000, 645]
+  cox-surrey-squint:
+    alt: "The painting of a sunlit cottage next to a blurred copy of it that uses only four greys."
+    by: "David Cox"
+    title: "View in Surrey, beside a copy in four values"
+    book: cox
+    size: [1300, 414]
+  cox-twilight:
+    alt: "A castle on a hill as a dark blue silhouette against the last light in the sky."
+    by: "David Cox"
+    title: "Twilight. View of Harlech Castle"
+    book: cox
+    size: [1000, 677]
+  cox-wind:
+    alt: "A windmill on a wide plain. Dark clouds cross the sky and one strip of land is lit."
+    by: "David Cox"
+    title: "Wind"
+    book: cox
+    size: [1000, 646]
+  cox-windmill:
+    alt: "A line drawing of a wooden windmill, built from a box with crossed sails in front."
+    by: "David Cox"
+    title: "On Bromley Hill, Kent"
+    book: cox
+    size: [760, 900]
+  crane-beech:
+    alt: "A leafy branch twice: once filled in solid black, once as an outline."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 328]
+  crane-brush-animals:
+    alt: "A hen, a rooster and two rabbits, painted with single strokes of a brush."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 712]
+  crane-brush-marks:
+    alt: "Rows of single brush marks, from thin to thick, and flowers and leaves made of nothing but such marks."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 676]
+  crane-dancer:
+    alt: "A dancing figure in outline. Beside it, the same movement drawn as one long curved line."
+    by: "Walter Crane"
+    book: crane
+    size: [480, 788]
+  crane-emphasis:
+    alt: "The same head in profile three times: thin outline, black hair and shadow, and a head on a dark background."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 185]
+  crane-feathers:
+    alt: "A turkey, one of its tail feathers, and a rabbit. Pen strokes follow the direction of feathers and fur."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 846]
+  crane-fruit:
+    alt: "Bananas, oranges and apples in pen. The lines bend around each round form."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 313]
+  crane-globe:
+    alt: "Two figures carry a large ball. On the left it is held up lightly, on the right it presses the figure down."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 841]
+  flaxman-grief:
+    alt: "Two seated figures bend forward with their heads in their hands. Every line droops."
+    by: "John Flaxman"
+    title: "Designs to Homer"
+    book: crane
+    size: [512, 296]
+  crane-light-dark:
+    alt: "A robed figure twice: a white shape on black, and a black shape on white."
+    by: "Walter Crane"
+    book: crane
+    size: [479, 800]
+  crane-lily:
+    alt: "A lily drawn with thin, even outlines only. There is no shading, and you can still see how each petal turns."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 641]
+  crane-line-weights:
+    alt: "Vertical strokes from half an inch wide down to the thinnest pen line, labeled by hand."
+    by: "Walter Crane"
+    title: "Scale of various degrees of linear weight"
+    book: crane
+    size: [512, 677]
+  crane-movement:
+    alt: "Five running and reaching figures in a row. Two wavy lines show the path of their hands and heads."
+    by: "Walter Crane"
+    title: "Lines of movement"
+    book: crane
+    size: [512, 298]
+  crane-objects:
+    alt: "A pen drawing of a goldfish globe, books, a box and pens. Each material has its own kind of line."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 615]
+  crane-relief:
+    alt: "An arm and a jug three times each: outline only, dark background, and shading on the form itself."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 800]
+  durer-roofs:
+    alt: "A detail of an old engraving: many pointed roofs, one behind the other."
+    by: "Albrecht Dürer"
+    title: "The Prodigal Son"
+    book: crane
+    size: [512, 254]
+  crane-solids:
+    alt: "A ball, a cube, a pyramid, a cone and a prism in pen, shaded with parallel lines."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 234]
+  crane-statue:
+    alt: "A robed statue holds up a torch. Its black shadow falls on the wall next to it."
+    by: "Walter Crane"
+    book: crane
+    size: [476, 800]
+  crane-storm-calm:
+    alt: "Two landscapes. The storm is all tangled curves, the calm one is all flat, level lines."
+    by: "Walter Crane"
+    book: crane
+    size: [480, 779]
+  crane-street:
+    alt: "An old street with leaning houses. All the roofs lead toward a church at its end."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 751]
+  crane-surfaces:
+    alt: "Pen studies of grass, a wing, a feather and two shells. The strokes change with each surface."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 709]
+  crane-sweep:
+    alt: "A solid black silhouette of a chimney sweep with a brush over his shoulder. You know what he is at once."
+    by: "Walter Crane"
+    book: crane
+    size: [253, 380]
+  crane-textures:
+    alt: "A peacock, lilies and a mussel shell, each drawn with a different kind of mark."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 572]
+  crane-wind:
+    alt: "Trees that all bend the same way in the wind. Under them, two plain curves show the same movement."
+    by: "Walter Crane"
+    book: crane
+    size: [512, 232]
+  daumier-connoisseurs:
+    alt: "Three men in dark hats look closely at a picture. Loose ink lines with dark washes on top."
+    by: "Honoré Daumier"
+    title: "Les trois connaisseurs"
+    book: drawings
+    size: [754, 660]
+  durer-hands:
+    alt: "Two hands pressed together, drawn with fine brush lines on dark paper. The highlights are added in white."
+    by: "Albrecht Dürer"
+    title: "Praying Hands"
+    book: drawings
+    size: [671, 1000]
+  durer-rhinoceros:
+    alt: "A pen drawing of a rhinoceros. Its hide looks like plates of armor."
+    by: "Albrecht Dürer"
+    title: "The Rhinoceros"
+    book: drawings
+    size: [1100, 620]
+  durer-rhinoceros-plates:
+    alt: "A close look at the shoulder of the rhinoceros. Small rings and dots change size toward the edges."
+    by: "Albrecht Dürer"
+    title: "The Rhinoceros (detail)"
+    book: drawings
+    size: [611, 444]
+  engine-bury:
+    alt: "A black and white engraving of an early steam engine: one long cylinder, a tall chimney, and large spoked wheels."
+    by: "From a book by G. A. Sekon"
+    title: "A locomotive by Bury"
+    book: locomotives
+    size: [500, 382]
+  engine-namur:
+    alt: "A side view of a steam engine, made of circles, long boxes and cylinders."
+    by: "From a book by G. A. Sekon"
+    title: "The Namur"
+    book: locomotives
+    size: [600, 382]
+  fenn-goblet:
+    alt: "A goblet in front of a black background. The rim and the foot are ellipses."
+    by: "Harry Fenn"
+    book: pen-drawing
+    size: [239, 387]
+  fielding-lake:
+    alt: "A golden lake in the mist. Each row of hills is paler than the one in front of it."
+    by: "A. V. Copley Fielding"
+    title: "Lake Scene"
+    book: watercolour
+    size: [538, 405]
+  frost-bicycle:
+    alt: "A man on a bicycle with a dog beside him, in a few clean pen lines. Most of the paper is empty."
+    by: "A. B. Frost"
+    book: pen-drawing
+    size: [412, 332]
+  harunobu-snow:
+    alt: "Two figures share a parasol in the snow, one all in black and one all in white."
+    by: "Suzuki Harunobu"
+    title: "Lovers Walking in Snow"
+    book: japan
+    size: [581, 800]
+  harunobu-stripes:
+    alt: "A sleeping girl in a striped kimono. The stripes bend with the folds."
+    by: "Suzuki Harunobu"
+    title: "The Sleeping Elder Sister (detail)"
+    book: japan
+    size: [331, 496]
+  harunobu-three:
+    alt: "The same print three times. The lines are identical, but the colors are different each time."
+    by: "Suzuki Harunobu"
+    title: "The Sleeping Elder Sister"
+    book: japan
+    size: [1300, 606]
+  hiroshige-pines:
+    alt: "Two pine trunks stand in front of a dark sea. Small travelers walk past under them."
+    by: "Utagawa Hiroshige"
+    title: "Pines at Hamamatsu"
+    book: japan
+    size: [800, 493]
+  hokusai-boat:
+    alt: "A large boat cuts across the picture at a slant. Mount Fuji is small and pale in the distance."
+    by: "Katsushika Hokusai"
+    title: "Fuji from Ushibori"
+    book: japan
+    size: [800, 545]
+  hunt-fowl:
+    alt: "A girl sits in a barn with a bird in her lap. Bricks, baskets and straw are painted in fine detail."
+    by: "William Henry Hunt"
+    title: "Plucking the Fowl"
+    book: watercolour
+    size: [541, 502]
+  ingres-paganini:
+    alt: "A pencil portrait of the violinist Paganini. The face is carefully shaded, the coat is only lines."
+    by: "Jean-Auguste-Dominique Ingres"
+    title: "Paganini"
+    book: drawings
+    size: [739, 1000]
+  leonardo-angel:
+    alt: "The head of a young woman turned toward us. Parallel strokes shade the face."
+    by: "Leonardo da Vinci"
+    title: "Head of an Angel"
+    book: leonardo
+    size: [573, 678]
+  leonardo-cats:
+    alt: "A page full of small, quick drawings of cats that sleep, wash, fight and stalk."
+    by: "Leonardo da Vinci"
+    title: "Studies of Animals"
+    book: leonardo
+    size: [581, 764]
+  leonardo-dragon:
+    alt: "A dragon with bat wings bites a lion. It is put together from parts of real animals."
+    by: "Leonardo da Vinci"
+    title: "Dragon Fighting with a Lion"
+    book: leonardo
+    size: [579, 391]
+  leonardo-drapery:
+    alt: "Heavy cloth over a kneeling figure, with bright folds and deep shadows."
+    by: "Leonardo da Vinci"
+    title: "Drapery for a Kneeling Figure"
+    book: leonardo
+    size: [573, 764]
+  leonardo-hands:
+    alt: "Two studies of folded hands and arms with soft shading."
+    by: "Leonardo da Vinci"
+    title: "Studies of Hands"
+    book: leonardo
+    size: [572, 866]
+  leonardo-leg-drapery:
+    alt: "Cloth over a bent knee. Smooth shading makes it look round and heavy."
+    by: "Leonardo da Vinci"
+    title: "Study of Drapery"
+    book: leonardo
+    size: [572, 541]
+  leonardo-old-man:
+    alt: "The head of an old man from the front. The shading follows the planes of the face."
+    by: "Leonardo da Vinci"
+    title: "Head of an Old Man"
+    book: drawings
+    size: [630, 900]
+  leonardo-perspective:
+    alt: "A construction drawing. Ruled floor lines all meet in one point behind stairs, arches and horses."
+    by: "Leonardo da Vinci"
+    title: "Background for The Adoration of the Magi"
+    book: leonardo
+    size: [580, 336]
+  leonardo-red-head:
+    alt: "The head of a man in profile, drawn with red chalk."
+    by: "Leonardo da Vinci"
+    title: "Study of a Man's Head"
+    book: leonardo
+    size: [558, 775]
+  leonardo-self:
+    alt: "An old man with a long beard, drawn in chalk. Thought to be a self-portrait."
+    by: "Leonardo da Vinci"
+    title: "Portrait of Leonardo, by himself"
+    book: leonardo
+    size: [569, 899]
+  leonardo-tree:
+    alt: "A slim tree. The trunk is light and solid, the leaves get loose and thin toward the edges."
+    by: "Leonardo da Vinci"
+    title: "Study of a Tree"
+    book: leonardo
+    size: [566, 854]
+  maginnis-building:
+    alt: "The same building twice: a light construction in thin lines, then the finished ink drawing on top."
+    by: "Charles D. Maginnis"
+    title: "An architectural problem"
+    book: pen-drawing
+    size: [839, 330]
+  maginnis-tones:
+    alt: "Eight patches of pen strokes, marked A to H. Some are even, some are crossed, some are ragged."
+    by: "Charles D. Maginnis"
+    book: pen-drawing
+    size: [541, 414]
+  michelangelo-heads:
+    alt: "A sheet crowded with heads in brown ink, seen from the side, from above and from the front."
+    by: "Michelangelo"
+    title: "Twelve studies of heads"
+    book: michelangelo
+    size: [642, 900]
+  michelangelo-running:
+    alt: "A man runs and throws one arm forward. Pen lines wrap around every muscle."
+    by: "Michelangelo"
+    book: drawings
+    size: [620, 900]
+  michelangelo-woman:
+    alt: "The head of a young woman in profile with braided hair, in soft chalk."
+    by: "Michelangelo"
+    title: "Head of a young woman"
+    book: michelangelo
+    size: [703, 900]
+  morland-cow:
+    alt: "A pencil drawing of a cow that stands in a pond under trees."
+    by: "George Morland"
+    book: drawings
+    size: [679, 536]
+  moth-hawk:
+    alt: "A large moth seen from above, with a striped body and patterned wings."
+    by: "From a book by William S. Furneaux"
+    title: "Death's-head hawk moth"
+    book: butterflies
+    size: [800, 452]
+  muybridge-walk:
+    alt: "Twelve outlines of a walking horse, one step after the other, traced from photographs."
+    by: "Eadweard Muybridge"
+    title: "Some consecutive phases of the walk"
+    book: muybridge
+    size: [900, 720]
+  penfield-calendar:
+    alt: "A poster of a person who draws at a table with a cat. Large flat shapes of black and white."
+    by: "Edward Penfield"
+    title: "Poster Calendar, 1897"
+    book: pen-drawing
+    size: [413, 498]
+  raffaelli-hat:
+    alt: "The head of a bearded man in a wool cap, in rough, strong pen strokes."
+    by: "Jean-François Raffaëlli"
+    book: pen-drawing
+    size: [424, 521]
+  ravenhill-cab:
+    alt: "A horse and cab on a wet street, in quick pen lines. The cab is almost solid black."
+    by: "L. Raven-Hill"
+    book: pen-drawing
+    size: [413, 676]
+  rembrandt-lot:
+    alt: "A group of people walks away together, drawn with a few broad pen lines and some wash."
+    by: "Rembrandt"
+    title: "Lot and His Family Leaving Sodom"
+    book: drawings
+    size: [1000, 725]
+  rembrandt-mother:
+    alt: "An etching of an old woman in a hood. Fine lines are packed tightly in the shadows."
+    by: "Rembrandt"
+    book: rembrandt
+    size: [400, 425]
+  rembrandt-seated:
+    alt: "A person sits in a chair, drawn with a handful of thick and thin pen lines."
+    by: "Rembrandt"
+    book: drawings
+    size: [650, 900]
+  ruskin-leaf:
+    alt: "A dried leaf that curls like a small boat. Its veins show how the surface bends."
+    by: "John Ruskin"
+    book: ruskin
+    size: [400, 144]
+  ruskin-stone:
+    alt: "A round stone twice: once in deep shade and once lightly shaded. There is no outline."
+    by: "John Ruskin"
+    book: ruskin
+    size: [700, 286]
+  ruskin-tree:
+    alt: "On the left, a tree as a simple plan of branches inside a round shape. On the right, a real tree sketched from life."
+    by: "John Ruskin"
+    book: ruskin
+    size: [586, 355]
+  sharaku-actors:
+    alt: "Two actors stand close together against a dark grey background."
+    by: "Tōshūsai Sharaku"
+    title: "Two Actors"
+    book: japan
+    size: [532, 800]
+  steinlen-washerwomen:
+    alt: "A woman bends under a heavy bundle of washing. A child carries a smaller one next to her."
+    by: "Théophile Steinlen"
+    title: "Laveuses"
+    book: drawings
+    size: [740, 900]
+  storey-arcade:
+    alt: "A row of round arches that gets smaller toward one point."
+    by: "G. A. Storey"
+    book: storey
+    size: [328, 417]
+  storey-castle:
+    alt: "A castle on a hill seen from below, with the ruled lines that lead to two far-off points."
+    by: "G. A. Storey"
+    book: storey
+    size: [267, 413]
+  storey-columns:
+    alt: "Rows of columns on a tiled floor, all built from ruled lines."
+    by: "G. A. Storey"
+    book: storey
+    size: [408, 204]
+  storey-pillar:
+    alt: "A pillar with a round top, seen from the side, made of a half ball on a cylinder."
+    by: "G. A. Storey"
+    book: storey
+    size: [210, 397]
+  storey-street:
+    alt: "An old cobbled street that climbs toward an arch."
+    by: "G. A. Storey"
+    book: storey
+    size: [335, 450]
+  turner-lucerne:
+    alt: "A pale watercolor of a town on a lake. The white of the paper shines through every wash."
+    by: "J. M. W. Turner"
+    title: "Lucerne"
+    book: turner
+    size: [1000, 752]
+  turner-stonehenge:
+    alt: "Small stones stand on a dark, empty plain under a glowing evening sky."
+    by: "J. M. W. Turner"
+    title: "Stonehenge: Sunset"
+    book: turner
+    size: [1000, 760]
+  turner-venice:
+    alt: "A watercolor of Venice, made of thin washes. The buildings are pale shapes in warm light."
+    by: "J. M. W. Turner"
+    title: "Venice: The Salute from S. Giorgio Maggiore"
+    book: turner
+    size: [1000, 790]
+  utamaro-toy:
+    alt: "A woman in a checked kimono blows a small glass toy, on a plain yellow background."
+    by: "Kitagawa Utamaro"
+    title: "Woman with a Musical Toy"
+    book: japan
+    size: [535, 800]
+  vangogh-boats:
+    alt: "Fishing boats on a beach, drawn with a few thick pen lines."
+    by: "Vincent van Gogh"
+    book: van-gogh
+    size: [1000, 528]
+  vangogh-orchard:
+    alt: "Trees in an orchard, drawn with a reed pen. The ground, the trunks and the leaves each have their own strokes."
+    by: "Vincent van Gogh"
+    book: van-gogh
+    size: [1000, 744]
+  vangogh-still-life:
+    alt: "A pen sketch of a coffee pot, cups and fruit. The names of the colors are written on it in French."
+    by: "Vincent van Gogh"
+    book: van-gogh
+    size: [1000, 557]
+  veronese-sheet:
+    alt: "One sheet with more than twenty small pen sketches of figures, scattered in all directions."
+    by: "Paolo Veronese"
+    title: "Sheet of Studies"
+    book: drawings
+    size: [653, 1000]
+  brush-strokes:
+    alt: "Five test strokes: a line that swells, a line that fades, a soft wide line, a row of separate dots, and a grainy line."
+    by: "Draw Guild contributors"
+    size: [1000, 560]
+  charcoal-stages:
+    alt: "A ball in three stages: an even grey ground, then dark shadows, then lights wiped out of the grey."
+    by: "Draw Guild contributors"
+    size: [1108, 360]
+  painting-passes:
+    alt: "The same still life in four stages, from a few huge strokes to small, precise ones."
+    by: "Draw Guild contributors"
+    title: "After The Basket of Peaches by Jean-Siméon Chardin"
+    size: [1012, 732]
+  watercolor-washes:
+    alt: "Six watercolor patches: an even wash, a wash that fades, colors that run into each other, streaky dry strokes, two overlapping layers, and a blotch with a dark rim."
+    by: "Draw Guild contributors"
+    size: [990, 600]
+  choose-classic:
+    alt: "Peaches on a table, painted in oil: the original painting."
+    by: "Jean-Siméon Chardin"
+    title: "The Basket of Peaches (detail)"
+    book: chardin
+    size: [640, 400]
+  choose-both:
+    alt: "The same peaches in two halves: the painting on the left, broad digital brush strokes on the right."
+    by: "Jean-Siméon Chardin"
+    title: "The Basket of Peaches (detail)"
+    book: chardin
+    size: [640, 400]
+  choose-digital:
+    alt: "The same peaches in broad digital brush strokes."
+    by: "Draw Guild contributors"
+    title: "After The Basket of Peaches by Jean-Siméon Chardin"
+    size: [640, 400]

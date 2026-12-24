@@ -1,0 +1,75 @@
+quiz:
+  - type: match
+    question: Which tool does what?
+    pairs:
+      - { left: Selection, right: "Limits painting to a marked area, for a short time" }
+      - { left: Alpha lock, right: Only lets you paint where the layer already has paint }
+      - { left: Clipping, right: Ties a layer to the shape of the one below it }
+      - { left: Mask, right: Hides parts of a layer without deleting them }
+    why: Four kinds of masking tape. The last two you can still change tomorrow.
+  - type: choice
+    question: You paint on a mask with black. What happens?
+    options: [The layer turns black, The layer is deleted there, "The layer is hidden there", Nothing]
+    answer: 2
+    why: Black hides, white shows. The picture under it is still complete.
+  - type: truefalse
+    question: Whatever you hide with a mask can be brought back later.
+    answer: true
+    why: Paint over the same spot with white. That is the big advantage over the eraser.
+  - type: choice
+    question: You draw, the right layer is active and visible, and still nothing appears. What do you check next?
+    options: ["Whether a selection is still active somewhere", The battery of the computer, The size of the file, Whether the picture is saved]
+    answer: 0
+    why: Outside a selection you cannot paint. A tiny forgotten one is enough to block the whole picture.
+homework:
+  title: The patterned mug
+  minutes: 60
+  tasks:
+    - kind: drill
+      title: One shape, three clipped layers
+      steps:
+        - Paint a mug or a bag as one solid shape.
+        - Clip three layers to it. Pattern, shadow, light.
+        - Switch them on and off one by one, and save a version of each step.
+    - kind: creative
+      title: Something disappears
+      steps:
+        - Draw a figure, a ship or a tree on its own layer.
+        - Let part of it disappear in fog, water or light with a mask.
+        - Change the mask twice, and choose the best version.
+  rubric:
+    - { id: inside, check: "Pattern and shadow stay inside the shape.", fix: "Check that the layer is really clipped, and that it lies directly above the shape." }
+    - { id: bend, check: "The pattern follows the form.", fix: "Draw two or three ellipses around the mug and bend the stripes along them." }
+    - { id: keep, check: "I didn’t erase anything I might need again.", fix: "Undo the erasing, add a mask, and hide it with black instead." }
+    - { id: edge, check: "The edges fit: hard for things, soft for light and fog.", fix: "Name each edge. A thing needs a hard one. Light, fog and distance need a soft one." }
+  reflect: ["Which of the four tools will you use most?", "Where did you hide something that you would have erased last week?"]
+tutor:
+  welcome: "Masking tape for people who can’t paint carefully. So, for all of us."
+  tips:
+    - "Always start with a solid shape. No holes, no pale spots. Everything else hangs on it."
+    - "Alpha lock for quick things, clipping for things you might change."
+    - "On a mask, press the key that swaps your two colors. In Krita and many others, that’s X."
+  mistakes:
+    - { sign: "The clipped layer isn’t visible at all.", fix: "It lies above the wrong layer, or the shape below it is empty. Move it directly above the shape.", keywords: [invisible, gone, not visible, clipped, disappear] }
+    - { sign: "I painted on the layer instead of the mask.", fix: "Undo. Click on the mask in the layer list first, and check the frame around it.", keywords: [mask, wrong, painted on, black paint] }
+    - { sign: "The edges look cut out.", fix: "Too hard for a soft thing. Feather the selection by a few pixels, or soften the mask with a soft brush.", keywords: [cut out, hard edge, sharp, scissors, sticker] }
+  hints:
+    - about: which tool to use
+      keywords: [which, choose, difference, when, tool]
+      ladder:
+        - "Do you want to be able to change it tomorrow?"
+        - "If not, alpha lock or a selection will do. If yes, it’s clipping or a mask. Do you want to add something, or hide something?"
+        - "Add something that stays inside a shape: a clipped layer. Hide a part of something: a mask. Quickly paint one area: a selection. Quickly recolor something: alpha lock."
+      review: concept
+    - about: clipping in Krita
+      keywords: [krita, clipping, alpha inheritance, group]
+      ladder:
+        - "Are both layers in the same group? Krita looks at everything below it in the group."
+        - "So the group must only hold the shape and the things that belong to it. Then switch on the alpha symbol on the upper layers."
+        - "Mark the shape’s layer. Choose the quick clipping group in the layer menu. Krita makes a group with a new layer that’s already tied to it. Paint on that one."
+      review: demo
+  qa:
+    - { q: "Does GIMP have clipping?", keywords: [gimp], a: "Not as a simple button. The easy way there is a layer mask, or locking the alpha channel of the layer. Both are in the layer window." }
+    - { q: "Is alpha lock the same as clipping?", keywords: [alpha lock, same], a: "No. With alpha lock you paint on the shape itself, so you change it for good. With clipping you paint on a separate layer that you can throw away." }
+    - { q: "Isn’t that cheating?", keywords: [cheat, cheating, real art], a: "People have used stencils for a very long time. It saves you from being careful. It doesn’t save you from knowing where the shadow goes." }
+  praise: ["Nothing erased, everything still there. Your future self says thank you.", "Clean edges, rough hand. That’s how it’s done."]

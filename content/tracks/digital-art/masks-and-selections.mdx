@@ -1,0 +1,119 @@
+---
+title: Masks, clipping and selections
+slug: masks-and-selections
+description: Four ways to paint inside the lines without being careful. What each one does, when to use it, and how to never delete anything again.
+track: digital-art
+medium: digital
+level: intermediate
+duration: 35
+order: 4
+prerequisites: [layers]
+skills: [habits, value]
+tags: [mask, clipping, selection, alpha lock, krita, digital]
+gear: [drawing-software]
+picture: harunobu-stripes
+quiz: masks-and-selections.yaml#quiz
+homework: masks-and-selections.yaml#homework
+aiTutor: masks-and-selections.yaml#tutor
+---
+
+<Concept>
+
+You want to paint a shadow on a mug. On the mug, and not on the table. You could be careful. Or you use masking tape. Anyone who has painted a wall knows which one is faster.
+
+Every drawing program has four kinds of masking tape:
+
+- **<Term id="selection">Selection</Term>.** You mark an area, and you can only paint inside. For a short time, until you cancel it.
+- **Alpha lock.** The layer only accepts paint where there’s paint already. The simplest one of all.
+- **<Term id="clipping">Clipping</Term>.** A whole layer that only shows where the one below it has something.
+- **<Term id="mask">Mask</Term>.** A black and white picture that decides what you see of a layer.
+
+<Fig name="clip-demo">The shadow is the same in both. On the right, it’s clipped to the color below it.</Fig>
+
+<Fig name="mask-demo">A mask is a stencil. The stripes are still complete under the black, only hidden.</Fig>
+
+<Pic name="harunobu-stripes">A stencil in your head: the stripes are one pattern, and they only show where there is cloth. Look at how they bend with the folds. No mask will do that part for you.</Pic>
+
+<Why q="Why hide something with a mask, when you could simply erase it?">
+
+Because in an hour you’ll want it back. Erasing is a decision forever, a mask is a decision until later. With white you bring back what black has hidden, as often as you like. This way of working is called non-destructive, and it’s the biggest difference between a digital picture and one on paper.
+
+</Why>
+
+</Concept>
+
+<Demonstration>
+
+<Video id="WSbgaSWEqks" title="Clipping Masks: Alpha inheritance, Alpha Lock & Groups in Krita" by="Sergio TelleZ" note="Krita does clipping in its own way, so it’s worth watching this once." />
+
+**A shadow on a mug, the usual way**
+
+1. Paint the mug as one flat, solid area on its own layer.
+2. Make a new layer right above it, set to Multiply.
+3. Clip it to the mug.
+4. Paint the shadow as roughly as you like. It can’t get out.
+
+**Where to find clipping**
+
+- **ibisPaint X and MediBang:** a “Clipping” switch on the upper layer.
+- **Krita:** put both layers into a group, and switch on the small **alpha** symbol on the upper one. The menu for layers has a shortcut for this called “quick clipping group”.
+
+**A mask, step by step**
+
+1. Choose the layer and add a mask. In Krita it’s called a **transparency mask**.
+2. Paint on the mask with black: that part disappears.
+3. Paint with white: it comes back.
+4. Grey makes it half see-through. That’s how you get soft transitions into fog, for example.
+
+**Selections, and their edges**
+
+<Fig name="selection-edge">A hard selection for a table edge, a feathered one for a glow. The wrong one looks cut out with scissors, or out of focus.</Fig>
+
+The lasso is good for quick, sharp shapes. Draw around an area, fill it, cancel the selection. Many concept artists paint half a picture like that.
+
+<Watch>
+
+**Nothing happens when you paint?** You’ve probably still got a tiny selection somewhere. Cancel it. In Krita that’s `Ctrl` + `Shift` + `A`, in many other programs `Ctrl` + `D`. It’s the second most common reason for “my pen is broken”.
+
+</Watch>
+
+</Demonstration>
+
+<Think>
+
+<Predict q="You want to change the color of finished line art from black to dark brown. What’s fastest?" options={["Draw all the lines again", "Lock the alpha and paint over them", "Select each line on its own"]} answer={1}>
+
+Lock the alpha of the ink layer, take a huge brush, and paint brown over everything. Only the lines take the color. Five seconds. You can even make the lines on the light side a bit lighter.
+
+</Predict>
+
+<Reflect q="You’re painting a character in front of a window, with patterned trousers and a soft glow around them. Which tool for what?">
+
+The pattern goes on a clipped layer above the trousers, so that you can change it. The shadow goes on another clipped layer above that. The glow is a soft brush, or a feathered selection, on a layer behind the figure. If part of a leg should disappear in the light, use a mask, because you’ll want to change how much.
+
+</Reflect>
+
+</Think>
+
+<Practice>
+
+Our small canvas has no masks, but you can practice the thinking on it: cut out clear shapes, and use a layer for each.
+
+1. Paint a mug as one solid area, without a line.
+2. On the layer above, paint its shadow. Use the eraser like a stencil and cut a clean edge.
+3. Do the same with a pattern of stripes. Bend the stripes around the form.
+
+<PracticeCanvas />
+
+Then in your own program, with all four tools:
+
+<Timer title="Four kinds of tape" steps={[
+  { name: "Selection", seconds: 180, note: "Lasso three shapes and fill them. Cancel the selection each time." },
+  { name: "Alpha lock", seconds: 180, note: "Lock a shape and paint light and shadow right onto it." },
+  { name: "Clipping", seconds: 240, note: "A shape, and two clipped layers above it: pattern and shadow." },
+  { name: "Mask", seconds: 240, note: "Hide half of a layer with black. Bring a part of it back with white." }
+]} />
+
+<Pic name="penfield-calendar">Clear shapes with clean edges. You could make every one of them with a lasso and a fill.</Pic>
+
+</Practice>

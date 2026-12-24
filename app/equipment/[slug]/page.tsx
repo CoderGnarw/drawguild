@@ -19,7 +19,7 @@ export default async function GuidePage({ params }: PageProps<"/equipment/[slug]
   const guide = getGuide((await params).slug);
   if (!guide) notFound();
   const { meta } = guide;
-  const { lessons, glossary } = getLibrary();
+  const { lessons, glossary, pictures } = getLibrary();
   const used = lessons.filter((l) => l.meta.gear.includes(meta.slug));
   const reviewed = new Date(`${meta.reviewed}T12:00:00Z`).toLocaleDateString("en", { year: "numeric", month: "long", timeZone: "UTC" });
   return (
@@ -28,7 +28,7 @@ export default async function GuidePage({ params }: PageProps<"/equipment/[slug]
       <div className="[&>div]:!pt-2"><PageHead title={meta.title}>{meta.description}</PageHead></div>
       {meta.tiers.length > 0 && <Tiers tiers={meta.tiers} />}
       {meta.tiers.length > 0 && <p className="mt-3 text-[0.95rem] text-soft">Prices are rough and change all the time. Last checked in {reviewed}. The advice below lasts longer.</p>}
-      <div className="prose mt-6 [&>table]:max-md:block [&>table]:max-md:overflow-x-auto [&>table]:my-6 [&_td]:min-w-32"><Mdx source={guide.source} glossary={glossary} /></div>
+      <div className="prose mt-6 [&>table]:max-md:block [&>table]:max-md:overflow-x-auto [&>table]:my-6 [&_td]:min-w-32"><Mdx source={guide.source} glossary={glossary} pictures={pictures} /></div>
 
       <section className="mt-14 border-t pt-8">
         <h2 className="text-2xl">Tips from the community</h2>
